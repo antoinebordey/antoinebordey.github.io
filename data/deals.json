@@ -1,12 +1,12 @@
 {
  "meta": {
   "nom": "Paris Deal Monitor",
-  "version": 22,
+  "version": 23,
   "schema": 1,
-  "derniere_mise_a_jour": "2026-11-27T07:15:02+01:00",
+  "derniere_mise_a_jour": "2026-11-30T07:14:36+01:00",
   "perimetre": "Transactions publiques à Paris, La Défense et en Île-de-France, depuis janvier 2024",
   "rythme_veille": "Lundi, mercredi et vendredi, vers 7 h 15 (heure de Paris)",
-  "prochain_id": 99
+  "prochain_id": 103
  },
  "transactions": [
   {
@@ -16977,6 +16977,670 @@
      "evenement": "Fiche créée par la veille (rattrapage de la base)"
     }
    ]
+  },
+  {
+   "id": "pdm-099",
+   "titre": "MIMCO acquiert le 15 rue Fénelon (10e) pour le transformer en résidence para-hôtelière d'une soixantaine d'appartements",
+   "resume": "Le groupe MIMCO a signé l'acquisition de l'immeuble du 15 rue Fénelon, dans le 10e arrondissement, qui totalise 2 583 m² de surface de plancher. Il prévoit une réhabilitation lourde, confiée à l'agence d'architecture DVVD, pour en faire une résidence para-hôtelière d'une soixantaine d'appartements de tourisme, exploitée sous la marque Quartier Libre Collection du groupe JHMH. Les travaux sont prévus en 2026 pour une ouverture visée en 2028 ; le vendeur et le prix ne sont pas communiqués.",
+   "date": {
+    "valeur": "2025-11-18",
+    "precision": "jour",
+    "nature": "annonce"
+   },
+   "date_publication": "2025-11-18",
+   "statut_operation": "realisee",
+   "modalites": [
+    "Réhabilitation lourde en résidence para-hôtelière d'environ 60 appartements de tourisme"
+   ],
+   "classe": "autre",
+   "sous_type": "Immeuble à transformer en résidence para-hôtelière (usage actuel non précisé)",
+   "actif": {
+    "nom": "15 rue Fénelon",
+    "adresse": "15 rue Fénelon",
+    "commune": "Paris",
+    "arrondissements": [
+     10
+    ],
+    "zone": "paris",
+    "note": null
+   },
+   "acquereurs": [
+    {
+     "nom": "MIMCO",
+     "type": "Société de gestion",
+     "precision": "Groupe paneuropéen de gestion d'actifs alternatifs ; véhicule d'acquisition non nommé",
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "vendeurs": [],
+   "conseils": [
+    {
+     "nom": "R&D Notaires",
+     "cote": "acquereur",
+     "role": "Notaires",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Gide",
+     "cote": "acquereur",
+     "role": "Juridique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "JLL",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Mosaic Real Estate Finance",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Audit & Coverage",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Nova Consulting",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Ireo",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Enjea",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "financement": [],
+   "autres_intervenants": [
+    {
+     "nom": "Quartier Libre Collection Paris (groupe JHMH)",
+     "role": "Futur exploitant de la résidence",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "nom": "DVVD",
+     "role": "Architecte du projet",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "chiffres": {
+    "montant": {
+     "valeur": null,
+     "statut": "nc",
+     "sources": [],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix non communiqué."
+    },
+    "surface": {
+     "valeur": 2583,
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "qualificatif": "exact",
+     "unite": "m²",
+     "libelle": "Surface de plancher"
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Projet",
+     "valeur": "Résidence para-hôtelière d'une soixantaine d'appartements de tourisme",
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "libelle": "Calendrier",
+     "valeur": "Permis de construire déposé d'ici fin 2025, travaux en 2026, ouverture visée en 2028",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": "value_add",
+    "indices": [
+     "Réhabilitation lourde de l'immeuble",
+     "Transformation en résidence para-hôtelière",
+     "Stratégie affichée de revalorisation d'actifs de qualité institutionnelle"
+    ],
+    "commentaire": "Aucune catégorie nommée par les sources : « Value-Add » est une hypothèse d'analyste."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "MIMCO — communiqué (Galivel)",
+     "titre": "MIMCO signe l'acquisition du 15 Fénelon (Paris 10e) et lance sa transformation en résidence para-hôtelière premium",
+     "url": "https://www.galivel.com/media/files/25118_mimco_cp15fenelon.pdf",
+     "date": "2025-11-18",
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral"
+    },
+    {
+     "id": "S2",
+     "editeur": "Club Patrimoine (Pierre Papier)",
+     "titre": "MIMCO signe l'acquisition du 15 Fénelon",
+     "url": "https://www.clubpatrimoine.com/contenus/mimco-signe-lacquisition-du-15-fenelon",
+     "date": "2025-11-18",
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral",
+     "note": "Communiqué de MIMCO repris par le site."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "Le vendeur et le prix ne sont pas communiqués.",
+    "Le communiqué indique que MIMCO « signe l'acquisition », sans préciser la nature de l'acte."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-11-30",
+   "verifie_le": "2026-11-30",
+   "historique": [
+    {
+     "date": "2026-11-30",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
+  },
+  {
+   "id": "pdm-100",
+   "titre": "MIMCO acquiert une participation minoritaire dans l'hôtel 5★ Maison Barrière Vendôme, 8 rue de Castiglione (1er)",
+   "resume": "MIMCO a pris une participation minoritaire dans l'hôtel cinq étoiles Maison Barrière Vendôme, installé dans un immeuble mixte d'hôtellerie et de commerces au 8 rue de Castiglione, dans le 1er arrondissement. Le groupe intervient à la fois comme investisseur et comme gestionnaire d'actifs, et a structuré l'opération en fonds propres préférentiels pour le compte d'une famille privée. Il prévoit un espace de bien-être et la commercialisation des surfaces commerciales ; le vendeur et le prix ne sont pas communiqués.",
+   "date": {
+    "valeur": "2026-02-12",
+    "precision": "jour",
+    "nature": "annonce"
+   },
+   "date_publication": "2026-02-12",
+   "statut_operation": "realisee",
+   "modalites": [
+    "Prise de participation minoritaire",
+    "Fonds propres préférentiels (preferred equity) structurés pour le compte d'une famille privée"
+   ],
+   "classe": "hotellerie",
+   "sous_type": "Hôtel 5 étoiles dans un immeuble mixte hôtellerie et commerces",
+   "actif": {
+    "nom": "Maison Barrière Vendôme",
+    "adresse": "8 rue de Castiglione",
+    "commune": "Paris",
+    "arrondissements": [
+     1
+    ],
+    "zone": "paris",
+    "note": "Secteur Vendôme-Tuileries."
+   },
+   "acquereurs": [
+    {
+     "nom": "MIMCO",
+     "type": "Société de gestion",
+     "precision": "Investisseur et gestionnaire d'actifs, pour le compte d'une famille privée (non nommée)",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "vendeurs": [],
+   "conseils": [],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": null,
+     "statut": "nc",
+     "sources": [],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix non communiqué."
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Participation",
+     "valeur": "Minoritaire (taille non communiquée)",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Ouverture de l'hôtel",
+     "valeur": "Janvier 2025",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Projets",
+     "valeur": "Espace de bien-être et spa ; commercialisation des surfaces commerciales",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Aucune stratégie nommée par la source."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "MIMCO — communiqué (Galivel)",
+     "titre": "MIMCO acquiert une participation minoritaire dans l'hôtel 5 étoiles Maison Barrière Vendôme",
+     "url": "https://www.galivel.com/media/files/260212_mimco_operationvendome.pdf",
+     "date": "2026-02-12",
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral"
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "Le communiqué ne précise ni la société dans laquelle la participation est prise, ni sa taille, ni le vendeur, ni le prix."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-11-30",
+   "verifie_le": "2026-11-30",
+   "historique": [
+    {
+     "date": "2026-11-30",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
+  },
+  {
+   "id": "pdm-101",
+   "titre": "Un club deal de MIMCO acquiert un local commercial au 50 avenue des Champs-Élysées (8e)",
+   "resume": "MIMCO a finalisé le 27 novembre 2024 l'acquisition d'un local commercial au 50 avenue des Champs-Élysées, côté sud de l'avenue. L'opération a été montée sous forme de club deal, qui permet à des investisseurs privés de devenir copropriétaires indirects de l'actif. Ni la surface, ni le vendeur, ni le prix ne sont communiqués.",
+   "date": {
+    "valeur": "2024-11-27",
+    "precision": "jour",
+    "nature": "realisation"
+   },
+   "date_publication": "2024-12-02",
+   "statut_operation": "realisee",
+   "modalites": [
+    "Club deal ouvert à des investisseurs privés, copropriétaires indirects de l'actif"
+   ],
+   "classe": "commerces",
+   "sous_type": "Local commercial",
+   "actif": {
+    "nom": "50 avenue des Champs-Élysées",
+    "adresse": "50 avenue des Champs-Élysées",
+    "commune": "Paris",
+    "arrondissements": [
+     8
+    ],
+    "zone": "paris_qca",
+    "note": "Côté sud de l'avenue."
+   },
+   "acquereurs": [
+    {
+     "nom": "Club deal MIMCO (Champs-Élysées)",
+     "type": "Club deal",
+     "gestionnaire": "MIMCO",
+     "precision": "Investisseurs privés, copropriétaires indirects de l'actif",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "vendeurs": [],
+   "conseils": [],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": null,
+     "statut": "nc",
+     "sources": [],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix non communiqué."
+    }
+   },
+   "faits": [],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Aucune stratégie nommée par la source."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "MIMCO — communiqué (Galivel)",
+     "titre": "MIMCO : une nouvelle acquisition stratégique sur les Champs-Élysées",
+     "url": "https://www.galivel.com/media/files/241202_mimco_cp50ce.pdf",
+     "date": "2024-12-02",
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral"
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "La surface, le vendeur et le prix ne sont pas communiqués."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-11-30",
+   "verifie_le": "2026-11-30",
+   "historique": [
+    {
+     "date": "2026-11-30",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
+  },
+  {
+   "id": "pdm-102",
+   "titre": "BNP Paribas Cardif acquiert l'immeuble de bureaux Paris Bourse, 8 place de la Bourse et 5-9 rue Feydeau (2e)",
+   "resume": "BNP Paribas Cardif a acquis auprès d'un investisseur institutionnel français l'immeuble de bureaux Paris Bourse, au 8 place de la Bourse et 5-9 rue Feydeau, dans le 2e arrondissement. Cet ensemble d'environ 6 550 m² sur huit étages, formé de deux bâtiments construits entre 1920 et 1951 pour un centre de télécommunications, a été entièrement rénové en 2021 et est loué en totalité à plusieurs entreprises. L'assureur l'acquiert pour son support immobilier en unités de compte Cardimmo et son fonds en euros dédié à la retraite ; le prix n'est pas communiqué.",
+   "date": {
+    "valeur": "2025-10-15",
+    "precision": "jour",
+    "nature": "annonce"
+   },
+   "date_publication": "2025-10-15",
+   "statut_operation": "realisee",
+   "modalites": [
+    "Acquisition pour le support en unités de compte immobilières Cardimmo et le fonds en euros dédié à la retraite"
+   ],
+   "classe": "bureaux",
+   "sous_type": "Immeuble de bureaux",
+   "actif": {
+    "nom": "Paris Bourse",
+    "adresse": "8 place de la Bourse",
+    "commune": "Paris",
+    "arrondissements": [
+     2
+    ],
+    "zone": "paris",
+    "note": "Double adresse : 8 place de la Bourse et 5-9 rue Feydeau."
+   },
+   "acquereurs": [
+    {
+     "nom": "BNP Paribas Cardif",
+     "type": "Assureur",
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "vendeurs": [
+    {
+     "nom": "Investisseur institutionnel français (non nommé)",
+     "type": "Investisseur institutionnel",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "conseils": [
+    {
+     "nom": "Wargny Katz",
+     "cote": "acquereur",
+     "role": "Notaires",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Jadero",
+     "cote": "acquereur",
+     "role": "Juridique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Opéra Avocats",
+     "cote": "acquereur",
+     "role": "Juridique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Ikory Project Services",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": null,
+     "statut": "nc",
+     "sources": [],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix non communiqué."
+    },
+    "surface": {
+     "valeur": 6550,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "environ",
+     "unite": "m²"
+    },
+    "occupation": {
+     "valeur": 100,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "%",
+     "note": "Immeuble loué en totalité selon le communiqué."
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Niveaux",
+     "valeur": "Huit étages et un sous-sol",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Construction",
+     "valeur": "Deux bâtiments construits entre 1920 et 1951 pour un centre de télécommunications",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Rénovation",
+     "valeur": "Entièrement rénové en 2021",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Protection",
+     "valeur": "Bâtiment de la place de la Bourse protégé",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Stationnement",
+     "valeur": "19 places de voiture, 24 places de moto et des locaux vélos",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Extérieurs",
+     "valeur": "Environ 500 m² d'espaces extérieurs accessibles",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": "core",
+    "indices": [
+     "Immeuble loué en totalité à plusieurs entreprises",
+     "Immeuble entièrement rénové en 2021",
+     "Acquis par un assureur pour un support en unités de compte et un fonds en euros retraite"
+    ],
+    "commentaire": "Aucune catégorie nommée par les sources : « Core » est une hypothèse d'analyste."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "BNP Paribas Cardif — communiqué",
+     "titre": "BNP Paribas Cardif annonce l'acquisition de l'immeuble Paris Bourse, 8 place de la Bourse et 5-9 rue Feydeau, 75002 Paris",
+     "url": "https://www.bnpparibascardif.com/wp-content/uploads/sites/28/2025/10/CP-BNPPC_BNP-Paribas-Cardif-annonce-lacquisition-de-limmeuble-Paris-Bourse_20251015-1.pdf",
+     "date": "2025-10-15",
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral"
+    },
+    {
+     "id": "S2",
+     "editeur": "CoStar",
+     "titre": "Paris 2e : BNP Paribas Cardif reprend l'immeuble de la Bourse",
+     "url": "https://www.costar.com/article/1347377505/paris-2e-bnp-paribas-cardif-takes-over-the-paris-bourse-building",
+     "date": null,
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "extrait",
+     "note": "Article payant : seul le titre a été consulté."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "Le vendeur, un investisseur institutionnel français, n'est pas nommé ; le prix n'est pas communiqué."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-11-30",
+   "verifie_le": "2026-11-30",
+   "historique": [
+    {
+     "date": "2026-11-30",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
   }
  ],
  "contexte": {
@@ -17358,6 +18022,16 @@
    "a_confirmer": 0,
    "sources_consultees": 18,
    "resume": "Une opération ajoutée : la cession par Unibail-Rodamco-Westfield de 80 % de la tour Trinity, à La Défense, à Norges Bank Investment Management, sur une valeur d'environ 450 M€. La fiche pdm-010 est mise à jour (retrait d'un nom de personne, doublon signalé avec pdm-056) ; aucune nouvelle annonce n'a été repérée sur la période."
+  },
+  {
+   "date": "2026-11-30T07:14:36+01:00",
+   "type": "veille_automatique",
+   "statut": "ok",
+   "ajoutees": 4,
+   "mises_a_jour": 0,
+   "a_confirmer": 0,
+   "sources_consultees": 13,
+   "resume": "Quatre opérations ajoutées : trois investissements parisiens de MIMCO (15 rue Fénelon, participation dans l'hôtel Maison Barrière Vendôme, local commercial au 50 avenue des Champs-Élysées) et l'immeuble Paris Bourse acquis par BNP Paribas Cardif. Les deux promesses suivies restent au stade de la promesse, faute de source de niveau A sur leur réalisation."
   }
  ]
 }
