@@ -4,7 +4,7 @@
   "url": "https://geoservices.ign.fr/documentation/services/services-geoplateforme/geocodage",
   "licence": "Licence Ouverte 2.0"
  },
- "maj": "2026-11-25T06:17:47+00:00",
+ "maj": "2026-11-30T06:15:04+00:00",
  "methode": 2,
  "note": "Seules les fiches dont l'adresse est publiée par une source sont géolocalisées ; la première adresse citée est retenue, et seulement si la voie, le numéro et l'arrondissement trouvés correspondent.",
  "fiches": {
@@ -631,6 +631,46 @@
    "precision": "housenumber",
    "score": 0.959,
    "code_insee": "95488"
+  },
+  "pdm-099": {
+   "requete": "15 rue Fénelon 75010 Paris",
+   "trouve": true,
+   "lat": 48.879071,
+   "lon": 2.351413,
+   "libelle": "15 Rue Fénelon 75010 Paris",
+   "precision": "housenumber",
+   "score": 0.968,
+   "code_insee": "75110"
+  },
+  "pdm-100": {
+   "requete": "8 rue de Castiglione 75001 Paris",
+   "trouve": true,
+   "lat": 48.865768,
+   "lon": 2.328006,
+   "libelle": "8 Rue de Castiglione 75001 Paris",
+   "precision": "housenumber",
+   "score": 0.96,
+   "code_insee": "75101"
+  },
+  "pdm-101": {
+   "requete": "50 avenue des Champs-Élysées 75008 Paris",
+   "trouve": true,
+   "lat": 48.870371,
+   "lon": 2.306899,
+   "libelle": "50 Avenue des Champs Élysées 75008 Paris",
+   "precision": "housenumber",
+   "score": 0.973,
+   "code_insee": "75108"
+  },
+  "pdm-102": {
+   "requete": "8 place de la Bourse 75002 Paris",
+   "trouve": true,
+   "lat": 48.869711,
+   "lon": 2.341469,
+   "libelle": "8 Place de la Bourse 75002 Paris",
+   "precision": "housenumber",
+   "score": 0.965,
+   "code_insee": "75102"
   }
  }
 }
