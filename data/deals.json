@@ -1,12 +1,12 @@
 {
  "meta": {
   "nom": "Paris Deal Monitor",
-  "version": 23,
+  "version": 24,
   "schema": 1,
-  "derniere_mise_a_jour": "2026-11-30T07:14:36+01:00",
+  "derniere_mise_a_jour": "2026-12-02T07:22:28+01:00",
   "perimetre": "Transactions publiques à Paris, La Défense et en Île-de-France, depuis janvier 2024",
   "rythme_veille": "Lundi, mercredi et vendredi, vers 7 h 15 (heure de Paris)",
-  "prochain_id": 103
+  "prochain_id": 106
  },
  "transactions": [
   {
@@ -17641,6 +17641,575 @@
      "evenement": "Fiche créée par la veille (rattrapage de la base)"
     }
    ]
+  },
+  {
+   "id": "pdm-103",
+   "titre": "La Française REM acquiert pour l'ERAFP l'immeuble de bureaux du 10 rue de Bassano (16e) auprès de Zaka Investments",
+   "resume": "La Française Real Estate Managers a acheté, pour le compte de l'Établissement de retraite additionnelle de la fonction publique (ERAFP), l'immeuble de bureaux du 10 rue de Bassano, dans le 16e arrondissement, que le communiqué situe dans le quartier central des affaires ; le vendeur est Zaka Investments. Cet ancien central téléphonique entièrement restructuré offre 1 790 m² de bureaux et 540 m² d'espaces extérieurs, dont un jardin de plus de 280 m². Certifié BREEAM Very Good, il est loué en totalité à une société cotée de conseil en stratégie, dans le cadre d'un bail de longue durée. Le prix n'est pas communiqué.",
+   "date": {
+    "valeur": "2024-09-18",
+    "precision": "jour",
+    "nature": "annonce"
+   },
+   "date_publication": "2024-09-18",
+   "statut_operation": "realisee",
+   "modalites": [
+    "Acquisition réalisée par La Française REM pour le compte de l'ERAFP"
+   ],
+   "classe": "bureaux",
+   "sous_type": "Immeuble de bureaux",
+   "actif": {
+    "nom": "10 rue de Bassano",
+    "adresse": "10 rue de Bassano",
+    "commune": "Paris",
+    "arrondissements": [
+     16
+    ],
+    "zone": "paris_qca",
+    "note": "Situé dans le QCA selon le communiqué."
+   },
+   "acquereurs": [
+    {
+     "nom": "ERAFP",
+     "type": "Caisse de retraite",
+     "precision": "Établissement de retraite additionnelle de la fonction publique",
+     "gestionnaire": "La Française Real Estate Managers",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "vendeurs": [
+    {
+     "nom": "Zaka Investments",
+     "type": "Société immobilière",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "conseils": [
+    {
+     "nom": "Attal & Associés",
+     "cote": "acquereur",
+     "role": "Notaires",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "CMS Francis Lefebvre",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "ESSOR",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Burgeap",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Etude 25",
+     "cote": "vendeur",
+     "role": "Notaires",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Strategies and Corp",
+     "cote": "vendeur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Archers",
+     "cote": "vendeur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "CWS Avocat",
+     "cote": "vendeur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": null,
+     "statut": "nc",
+     "sources": [],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix non communiqué."
+    },
+    "surface": {
+     "valeur": 1790,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "m²",
+     "libelle": "Surface de bureaux"
+    },
+    "occupation": {
+     "valeur": 100,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "%",
+     "note": "Immeuble entièrement loué selon le communiqué."
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Espaces extérieurs",
+     "valeur": "540 m², dont un jardin végétalisé de plus de 280 m²",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Locataire",
+     "valeur": "Une société cotée de conseil en stratégie aux entreprises (non nommée), dans le cadre d'un bail de longue durée",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Historique",
+     "valeur": "Ancien central téléphonique entièrement restructuré",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Certification",
+     "valeur": "BREEAM Very Good",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Desserte",
+     "valeur": "Quatre lignes de métro et le RER A",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": "core",
+    "indices": [
+     "Immeuble loué en totalité à une société cotée, dans le cadre d'un bail de longue durée",
+     "Ancien central téléphonique entièrement restructuré, certifié BREEAM Very Good, dans le QCA",
+     "Acquis pour le compte d'un régime de retraite, investisseur institutionnel de long terme"
+    ],
+    "commentaire": "Aucune catégorie nommée par la source : « Core » est une hypothèse d'analyste."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "La Française — communiqué",
+     "titre": "La Française Real Estate Managers (REM) acquiert un immeuble de bureaux situé dans le QCA de Paris",
+     "url": "https://presse.la-francaise.com/assets/180924-cp-lfrem-bassano-paris-pdf-d3f46-61d2f.html?dl=1",
+     "date": "2024-09-18",
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral"
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "Le prix n'est pas communiqué et le locataire n'est pas nommé."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-02",
+   "verifie_le": "2026-12-02",
+   "historique": [
+    {
+     "date": "2026-12-02",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
+  },
+  {
+   "id": "pdm-104",
+   "titre": "La SCPI Immorente acquiert pour 16,5 M€ l'immeuble de bureaux du 19 rue de Provence (9e), une opération value-added",
+   "resume": "Sofidy a acquis pour la SCPI Immorente un immeuble de bureaux de 1 470 m² au 19 rue de Provence, dans le 9e arrondissement, au sein du quartier central des affaires, pour 16,5 M€ financés en partie par un emprunt de 12 M€. Occupé jusque-là par une filiale d'un grand groupe français du numérique, l'immeuble devait être libéré le 30 avril 2026. La société de gestion présente l'opération comme « value-added » : elle prévoit de repositionner l'actif, avec un programme de travaux, pour en augmenter nettement le loyer potentiel. Le vendeur n'est pas nommé.",
+   "date": {
+    "valeur": "2025-11-26",
+    "precision": "jour",
+    "nature": "annonce"
+   },
+   "date_publication": "2025-11-26",
+   "statut_operation": "realisee",
+   "modalites": [
+    "Acquisition financée en partie par un emprunt de 12 M€"
+   ],
+   "classe": "bureaux",
+   "sous_type": "Immeuble de bureaux",
+   "actif": {
+    "nom": "19 rue de Provence",
+    "adresse": "19 rue de Provence",
+    "commune": "Paris",
+    "arrondissements": [
+     9
+    ],
+    "zone": "paris_qca",
+    "note": "Situé dans le QCA selon le communiqué."
+   },
+   "acquereurs": [
+    {
+     "nom": "Immorente",
+     "type": "SCPI",
+     "gestionnaire": "Sofidy",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "vendeurs": [],
+   "conseils": [
+    {
+     "nom": "Avison Young",
+     "cote": "acquereur",
+     "role": "Intermédiaire",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Monceau Notaires",
+     "cote": "acquereur",
+     "role": "Notaires",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": 16500000,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix d'acquisition de 16,5 M€ ; le communiqué ne précise pas s'il s'entend droits inclus ou hors droits."
+    },
+    "surface": {
+     "valeur": 1470,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "m²"
+    },
+    "prix_m2": {
+     "valeur": 11224,
+     "statut": "calcule",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "environ",
+     "unite": "€/m²",
+     "base": "NC",
+     "note": "16 500 000 € / 1 470 m² ≈ 11 224 €/m², base du prix non précisée."
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Financement",
+     "valeur": "Emprunt de 12 M€ (prêteur non nommé)",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Occupant sortant",
+     "valeur": "Filiale d'une grande entreprise française du numérique (non nommée) ; libération prévue le 30 avril 2026",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Projet",
+     "valeur": "Repositionnement de l'actif, avec un programme de travaux en cours de finalisation, pour augmenter le loyer potentiel",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": "value_add",
+    "niveau": "operation",
+    "citation": "« Une opération « value-added » sur un actif idéalement situé »",
+    "sources": [
+     "S1"
+    ],
+    "hypothese": null,
+    "indices": [
+     "Immeuble libéré par son occupant le 30 avril 2026",
+     "Repositionnement et programme de travaux annoncés pour augmenter le loyer potentiel"
+    ],
+    "commentaire": "Stratégie confirmée au niveau de l'opération, nommée par le communiqué de la société de gestion."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "Sofidy — communiqué",
+     "titre": "La SCPI Immorente se renforce à Paris dans le QCA avec l'acquisition d'un immeuble de bureaux",
+     "url": "https://www.sofidy.com/app/uploads/2025/11/CP-IR-112025-FR-2-2648.pdf",
+     "date": "2025-11-26",
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral"
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "Le vendeur et le prêteur ne sont pas nommés ; le communiqué ne date pas la signature."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-02",
+   "verifie_le": "2026-12-02",
+   "historique": [
+    {
+     "date": "2026-12-02",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
+  },
+  {
+   "id": "pdm-105",
+   "titre": "Le prêteur Cale Street Investments reprend la totalité du capital du fonds propriétaire de la tour Hopen, à La Défense",
+   "resume": "Les actionnaires du fonds propriétaire de la tour Hopen, l'ex-tour Adria du faubourg de l'Arche, ont cédé le 8 janvier 2026 l'intégralité de son capital à Cale Street Investments, l'un des prêteurs qui avaient financé la restructuration de l'immeuble, selon la presse locale. Le prêt, qui courait jusqu'en juin 2025, ne respectait plus ses conditions ; la dette garantie par la tour atteindrait environ 455 M€ intérêts compris, d'après Bloomberg cité par la même source. Præmia REIM conserve la gestion du fonds et Générale Continentale Investissements (GCI) assure l'asset management de cette tour de 42 étages et d'environ 65 000 m², encore vide. Aucun prix n'est publié.",
+   "date": {
+    "valeur": "2026-01-08",
+    "precision": "jour",
+    "nature": "realisation"
+   },
+   "date_publication": "2026-02-17",
+   "statut_operation": "realisee",
+   "modalites": [
+    "Cession de la totalité du capital du fonds propriétaire à l'un de ses prêteurs",
+    "Præmia REIM reste gestionnaire du fonds ; GCI assure l'asset management"
+   ],
+   "classe": "bureaux",
+   "sous_type": "Tour de bureaux",
+   "actif": {
+    "nom": "Tour Hopen",
+    "adresse": null,
+    "commune": "La Défense",
+    "arrondissements": [],
+    "zone": "la_defense",
+    "note": "Ex-tour Adria, dans le faubourg de l'Arche, à Courbevoie."
+   },
+   "acquereurs": [
+    {
+     "nom": "Cale Street Investments",
+     "type": "Prêteur",
+     "precision": "L'un des prêteurs ayant financé la restructuration ; devient actionnaire unique du fonds",
+     "statut": "presse",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "vendeurs": [
+    {
+     "nom": "Actionnaires du fonds propriétaire (non nommés)",
+     "type": "Fonds",
+     "gestionnaire": "Præmia REIM",
+     "statut": "presse",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "conseils": [],
+   "financement": [],
+   "autres_intervenants": [
+    {
+     "nom": "Générale Continentale Investissements (GCI)",
+     "role": "Asset management de la tour après l'opération",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "chiffres": {
+    "montant": {
+     "valeur": null,
+     "statut": "nc",
+     "sources": [],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Aucun prix publié ; la dette d'environ 455 M€ citée par la presse n'est pas un prix de cession."
+    },
+    "surface": {
+     "valeur": 65000,
+     "statut": "presse",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "environ",
+     "unite": "m²",
+     "note": "Dont environ 59 000 m² de bureaux, selon la source."
+    },
+    "quote_part": {
+     "valeur": 100,
+     "statut": "presse",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "%",
+     "libelle": "Part du capital du fonds reprise"
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Hauteur",
+     "valeur": "42 étages",
+     "statut": "presse",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Dette garantie par l'immeuble",
+     "valeur": "Environ 455 M€, intérêts compris (selon Bloomberg, cité par la source)",
+     "statut": "presse",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Occupation",
+     "valeur": "Tour restructurée encore vide au moment de l'opération",
+     "statut": "presse",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Ventes précédentes",
+     "valeur": "362,5 M€ en 2003 et 562,5 M€ en 2006",
+     "statut": "presse",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Prise de contrôle d'un actif par son prêteur après le non-respect des conditions du prêt : aucune stratégie nommée par la source, pas d'hypothèse formulée."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "Defense-92",
+     "titre": "La tour Hopen reprise par son prêteur Cale Street Investments",
+     "url": "https://www.defense-92.fr/?p=86517",
+     "date": "2026-02-17",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral",
+     "note": "L'article cite un communiqué de Præmia REIM, qui n'a pas été retrouvé."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "L'opération n'est connue que par un article de presse locale ; le communiqué du gestionnaire qu'il cite n'a pas été retrouvé.",
+    "Les actionnaires cédants du fonds ne sont pas nommés."
+   ],
+   "publication": {
+    "statut": "a_confirmer",
+    "preuve": "faible",
+    "motifs": [
+     "Une seule source de presse consultée en intégralité",
+     "Aucune source de niveau A",
+     "Montant non communiqué"
+    ]
+   },
+   "ajoute_le": "2026-12-02",
+   "verifie_le": "2026-12-02",
+   "historique": [
+    {
+     "date": "2026-12-02",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
   }
  ],
  "contexte": {
@@ -18032,6 +18601,16 @@
    "a_confirmer": 0,
    "sources_consultees": 13,
    "resume": "Quatre opérations ajoutées : trois investissements parisiens de MIMCO (15 rue Fénelon, participation dans l'hôtel Maison Barrière Vendôme, local commercial au 50 avenue des Champs-Élysées) et l'immeuble Paris Bourse acquis par BNP Paribas Cardif. Les deux promesses suivies restent au stade de la promesse, faute de source de niveau A sur leur réalisation."
+  },
+  {
+   "date": "2026-12-02T07:22:28+01:00",
+   "type": "veille_automatique",
+   "statut": "ok",
+   "ajoutees": 3,
+   "mises_a_jour": 0,
+   "a_confirmer": 1,
+   "sources_consultees": 20,
+   "resume": "Trois opérations ajoutées : l'achat par La Française REM, pour l'ERAFP, du 10 rue de Bassano (16e), celui du 19 rue de Provence (9e) par la SCPI Immorente pour 16,5 M€ et la reprise de la tour Hopen, à La Défense, par son prêteur Cale Street Investments, à confirmer. Les rares annonces de la période ne sont pas encore assez sourcées pour être publiées et les documents officiels du mois n'apportent aucune opération à retenir."
   }
  ]
 }
