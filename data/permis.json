@@ -2,15 +2,315 @@
  "source": {
   "editeur": "SDES — liste des permis de construire et autres autorisations d'urbanisme (Sitadel)",
   "jeu": "Liste des permis de construire et autres autorisations d’urbanisme",
-  "fichier": "Liste des autorisations d'urbanisme créant des logements",
+  "fichier": "Liste des autorisations d'urbanisme créant des locaux non résidentiels",
   "url": "https://www.data.gouv.fr/fr/datasets/689c42fa521ccf80ce954f83/",
-  "maj_source": "2026-11-09T10:59:32.244909+00:00",
+  "maj_source": "2026-12-04T02:24:08.018215+00:00",
   "licence": "Licence Ouverte 2.0"
  },
- "maj": "2026-11-26T14:09:10+00:00",
+ "maj": "2026-12-04T05:25:49+00:00",
  "depuis": "2022-01-01",
  "note": "Autorisations rapprochées par numéro et nom de voie de l'adresse publiée de l'actif ; seuls les demandeurs personnes morales sont nommés.",
  "fiches": {
+  "pdm-002": [
+   {
+    "type": "DP",
+    "numero": "07510825V0479",
+    "date_autorisation": "2025-12-27",
+    "etat": "2",
+    "debut_travaux": null,
+    "achevement": null,
+    "adresse": "19 RUE DE VIENNE",
+    "code_commune": "75108",
+    "nature_projet": "6",
+    "surfaces": {
+     "SURF_LOC_AVANT": 33835,
+     "SURF_LOC_CREEE": 19,
+     "SURF_LOC_DEMOLIE": 378,
+     "SURF_BUR_AVANT": 33835,
+     "SURF_BUR_CREEE": 19,
+     "SURF_BUR_DEMOLIE": 378
+    },
+    "demandeur": "SCI ROCHER VIENNE",
+    "siren": "819358201"
+   },
+   {
+    "type": "DP",
+    "numero": "07510824V0531",
+    "date_autorisation": "2024-12-18",
+    "etat": "2",
+    "debut_travaux": null,
+    "achevement": null,
+    "adresse": "19 RUE DE VIENNE",
+    "code_commune": "75108",
+    "nature_projet": "6",
+    "surfaces": {
+     "SURF_LOC_AVANT": 33107,
+     "SURF_LOC_CREEE": 18,
+     "SURF_LOC_DEMOLIE": 337,
+     "SURF_BUR_AVANT": 33107,
+     "SURF_BUR_CREEE": 18,
+     "SURF_BUR_DEMOLIE": 337
+    },
+    "demandeur": "DEKA EQWATER SARL",
+    "siren": "501621338"
+   }
+  ],
+  "pdm-005": [
+   {
+    "type": "PC",
+    "numero": "07510823V0027",
+    "date_autorisation": "2023-12-14",
+    "etat": "5",
+    "debut_travaux": "2025-10-01",
+    "achevement": null,
+    "adresse": "33 AVENUE DES CHAMPS ELYSEES",
+    "code_commune": "75108",
+    "nature_projet": "4",
+    "surfaces": {
+     "SURF_COM_AVANT": 5074,
+     "SURF_COM_CREEE": 1653,
+     "SURF_COM_ISSUE_TRANSFO": 1033,
+     "SURF_COM_DEMOLIE": 2281,
+     "SURF_COM_TRANSFORMEE": 380,
+     "SURF_LOC_AVANT": 12711,
+     "SURF_LOC_CREEE": 2468,
+     "SURF_LOC_ISSUE_TRANSFO": 1413,
+     "SURF_LOC_DEMOLIE": 2528,
+     "SURF_LOC_TRANSFORMEE": 1413,
+     "SURF_BUR_AVANT": 7637,
+     "SURF_BUR_CREEE": 815,
+     "SURF_BUR_ISSUE_TRANSFO": 380,
+     "SURF_BUR_DEMOLIE": 247,
+     "SURF_BUR_TRANSFORMEE": 1033
+    },
+    "demandeur": "MESSINE 2",
+    "siren": "990111775"
+   },
+   {
+    "type": "DP",
+    "numero": "07510822V0626",
+    "date_autorisation": "2023-01-09",
+    "etat": "2",
+    "debut_travaux": null,
+    "achevement": null,
+    "adresse": "33 AVENUE DES CHAMPS ELYSEES",
+    "code_commune": "75108",
+    "nature_projet": "2",
+    "surfaces": {
+     "SURF_HAB_AVANT": 96,
+     "SURF_HAB_TRANSFORMEE": 96,
+     "SURF_COM_AVANT": 5074,
+     "SURF_LOC_AVANT": 12595,
+     "SURF_LOC_ISSUE_TRANSFO": 96,
+     "SURF_BUR_AVANT": 7521,
+     "SURF_BUR_ISSUE_TRANSFO": 96
+    }
+   }
+  ],
+  "pdm-029": [
+   {
+    "type": "PC",
+    "numero": "09204422D0015",
+    "date_autorisation": "2023-06-16",
+    "etat": "5",
+    "debut_travaux": "2026-02-09",
+    "achevement": null,
+    "adresse": "77 RUE ANATOLE FRANCE",
+    "code_commune": "92044",
+    "nature_projet": "5",
+    "surfaces": {
+     "SURF_LOC_AVANT": 5893,
+     "SURF_LOC_CREEE": 1723,
+     "SURF_LOC_DEMOLIE": 1474,
+     "SURF_BUR_AVANT": 5893,
+     "SURF_BUR_CREEE": 1723,
+     "SURF_BUR_DEMOLIE": 1474
+    },
+    "demandeur": "NEXIMMO 132",
+    "siren": "895333102"
+   }
+  ],
+  "pdm-037": [
+   {
+    "type": "PC",
+    "numero": "07510822V0057",
+    "date_autorisation": "2023-01-12",
+    "etat": "6",
+    "debut_travaux": "2023-11-14",
+    "achevement": "2026-03-31",
+    "adresse": "56 AVENUE MONTAIGNE",
+    "code_commune": "75108",
+    "nature_projet": "3",
+    "surfaces": {
+     "SURF_HAB_AVANT": 1636,
+     "SURF_HAB_CREEE": 54,
+     "SURF_HAB_DEMOLIE": 28,
+     "SURF_HAB_TRANSFORMEE": 340,
+     "SURF_COM_AVANT": 626,
+     "SURF_COM_CREEE": 517,
+     "SURF_COM_ISSUE_TRANSFO": 18,
+     "SURF_COM_DEMOLIE": 39,
+     "SURF_LOC_AVANT": 626,
+     "SURF_LOC_CREEE": 562,
+     "SURF_LOC_ISSUE_TRANSFO": 340,
+     "SURF_LOC_DEMOLIE": 39,
+     "SURF_BUR_CREEE": 45,
+     "SURF_BUR_ISSUE_TRANSFO": 322
+    }
+   }
+  ],
+  "pdm-038": [
+   {
+    "type": "PC",
+    "numero": "07511125V0005",
+    "date_autorisation": "2025-07-28",
+    "etat": "5",
+    "debut_travaux": "2025-12-08",
+    "achevement": null,
+    "adresse": "7 RUE DE LA PIERRE LEVEE",
+    "code_commune": "75111",
+    "nature_projet": "5",
+    "surfaces": {
+     "SURF_LOC_AVANT": 1970,
+     "SURF_LOC_CREEE": 797,
+     "SURF_LOC_DEMOLIE": 117,
+     "SURF_BUR_AVANT": 1970,
+     "SURF_BUR_CREEE": 797,
+     "SURF_BUR_DEMOLIE": 117
+    },
+    "demandeur": "BRET SQUARE 1829",
+    "siren": "940241938"
+   }
+  ],
+  "pdm-049": [
+   {
+    "type": "PC",
+    "numero": "07511821V0041",
+    "date_autorisation": "2022-05-11",
+    "etat": "5",
+    "debut_travaux": "2025-03-10",
+    "achevement": null,
+    "adresse": "62 RUE MARCADET",
+    "code_commune": "75118",
+    "nature_projet": "3",
+    "surfaces": {
+     "SURF_HAB_AVANT": 96,
+     "SURF_HAB_TRANSFORMEE": 96,
+     "SURF_COM_AVANT": 4965,
+     "SURF_COM_DEMOLIE": 116,
+     "SURF_COM_TRANSFORMEE": 4849,
+     "SURF_LOC_AVANT": 4965,
+     "SURF_LOC_CREEE": 278,
+     "SURF_LOC_ISSUE_TRANSFO": 4945,
+     "SURF_LOC_DEMOLIE": 116,
+     "SURF_LOC_TRANSFORMEE": 4849,
+     "SURF_BUR_CREEE": 278,
+     "SURF_BUR_ISSUE_TRANSFO": 4945
+    },
+    "demandeur": "SNC AG RE CLIMA",
+    "siren": "930223433"
+   }
+  ],
+  "pdm-050": [
+   {
+    "type": "DP",
+    "numero": "07511826V0279",
+    "date_autorisation": "2026-06-03",
+    "etat": "2",
+    "debut_travaux": null,
+    "achevement": null,
+    "adresse": "17 RUE JOSEPH DE MAISTRE",
+    "code_commune": "75118",
+    "nature_projet": "2",
+    "surfaces": {
+     "SURF_LOC_AVANT": 1863,
+     "SURF_LOC_ISSUE_TRANSFO": 20,
+     "SURF_LOC_TRANSFORMEE": 20,
+     "SURF_BUR_AVANT": 1863,
+     "SURF_BUR_ISSUE_TRANSFO": 20,
+     "SURF_BUR_TRANSFORMEE": 20
+    },
+    "demandeur": "IMMOVAL 11",
+    "siren": "981751621"
+   }
+  ],
+  "pdm-055": [
+   {
+    "type": "PC",
+    "numero": "07510123V0054",
+    "date_autorisation": "2024-07-22",
+    "etat": "6",
+    "debut_travaux": "2025-01-08",
+    "achevement": "2025-02-06",
+    "adresse": "336 RUE SAINT-HONORE",
+    "code_commune": "75101",
+    "nature_projet": "4",
+    "surfaces": {
+     "SURF_COM_AVANT": 437,
+     "SURF_COM_ISSUE_TRANSFO": 158,
+     "SURF_COM_DEMOLIE": 4,
+     "SURF_LOC_AVANT": 609,
+     "SURF_LOC_ISSUE_TRANSFO": 158,
+     "SURF_LOC_DEMOLIE": 18,
+     "SURF_LOC_TRANSFORMEE": 158,
+     "SURF_BUR_AVANT": 172,
+     "SURF_BUR_DEMOLIE": 14,
+     "SURF_BUR_TRANSFORMEE": 158
+    },
+    "demandeur": "FONCIERE SESH",
+    "siren": "850439506"
+   },
+   {
+    "type": "DP",
+    "numero": "07510124V0085",
+    "date_autorisation": "2024-04-27",
+    "etat": "2",
+    "debut_travaux": null,
+    "achevement": null,
+    "adresse": "336 RUE SAINT-HONORE",
+    "code_commune": "75101",
+    "nature_projet": "2",
+    "surfaces": {
+     "SURF_COM_ISSUE_TRANSFO": 241,
+     "SURF_LOC_AVANT": 241,
+     "SURF_LOC_ISSUE_TRANSFO": 241,
+     "SURF_LOC_TRANSFORMEE": 241,
+     "SURF_HEB_ISSUE_TRANSFO": 241,
+     "SURF_BUR_AVANT": 241,
+     "SURF_BUR_TRANSFORMEE": 241
+    },
+    "demandeur": "SKYSTONE",
+    "siren": "839502101"
+   }
+  ],
+  "pdm-056": [
+   {
+    "type": "PC",
+    "numero": "07510821V0050",
+    "date_autorisation": "2022-09-06",
+    "etat": "5",
+    "debut_travaux": "2023-01-02",
+    "achevement": null,
+    "adresse": "32 RUE MONCEAU",
+    "code_commune": "75108",
+    "nature_projet": "3",
+    "surfaces": {
+     "SURF_COM_CREEE": 27,
+     "SURF_COM_ISSUE_TRANSFO": 307,
+     "SURF_LOC_AVANT": 49963,
+     "SURF_LOC_CREEE": 1855,
+     "SURF_LOC_ISSUE_TRANSFO": 307,
+     "SURF_LOC_DEMOLIE": 1634,
+     "SURF_LOC_TRANSFORMEE": 307,
+     "SURF_BUR_AVANT": 49963,
+     "SURF_BUR_CREEE": 1828,
+     "SURF_BUR_DEMOLIE": 1634,
+     "SURF_BUR_TRANSFORMEE": 307
+    },
+    "demandeur": "CAPITAL 8",
+    "siren": "451391411"
+   }
+  ],
   "pdm-064": [
    {
     "type": "PC",
@@ -26,14 +326,158 @@
      "SURF_HAB_AVANT": 67,
      "SURF_HAB_CREEE": 296,
      "SURF_HAB_ISSUE_TRANSFO": 1052,
+     "SURF_PUB_AVANT": 3530,
+     "SURF_PUB_CREEE": 457,
+     "SURF_PUB_DEMOLIE": 194,
+     "SURF_PUB_TRANSFORMEE": 1052,
      "SURF_LOC_AVANT": 3530,
      "SURF_LOC_CREEE": 457,
      "SURF_LOC_DEMOLIE": 194,
-     "SURF_LOC_TRANSFORMEE": 1052,
-     "SURF_PUB_TRANSFORMEE": 1052
+     "SURF_LOC_TRANSFORMEE": 1052
     },
     "demandeur": "GDG CAPITAL 7",
     "siren": "892262551"
+   }
+  ],
+  "pdm-066": [
+   {
+    "type": "DP",
+    "numero": "07510822V0389",
+    "date_autorisation": "2022-09-12",
+    "etat": "2",
+    "debut_travaux": null,
+    "achevement": null,
+    "adresse": "91 AVENUE DES CHAMPS ELYSEES",
+    "code_commune": "75108",
+    "nature_projet": "6",
+    "surfaces": {
+     "SURF_COM_AVANT": 523,
+     "SURF_COM_CREEE": 12,
+     "SURF_COM_DEMOLIE": 47,
+     "SURF_LOC_AVANT": 523,
+     "SURF_LOC_CREEE": 12,
+     "SURF_LOC_DEMOLIE": 47
+    },
+    "demandeur": "SANDRO ANDY",
+    "siren": "319427316"
+   }
+  ],
+  "pdm-067": [
+   {
+    "type": "DP",
+    "numero": "07510123V0182",
+    "date_autorisation": "2023-06-20",
+    "etat": "2",
+    "debut_travaux": null,
+    "achevement": null,
+    "adresse": "223 RUE SAINT-HONORE",
+    "code_commune": "75101",
+    "nature_projet": "2",
+    "surfaces": {
+     "SURF_COM_ISSUE_TRANSFO": 177,
+     "SURF_LOC_AVANT": 177,
+     "SURF_LOC_ISSUE_TRANSFO": 177,
+     "SURF_LOC_TRANSFORMEE": 177,
+     "SURF_BUR_AVANT": 177,
+     "SURF_BUR_TRANSFORMEE": 177
+    }
+   },
+   {
+    "type": "PC",
+    "numero": "07510122V0030",
+    "date_autorisation": "2023-02-16",
+    "etat": "6",
+    "debut_travaux": "2023-02-20",
+    "achevement": "2023-07-04",
+    "adresse": "223 RUE SAINT HONORE",
+    "code_commune": "75101",
+    "nature_projet": "3",
+    "surfaces": {
+     "SURF_COM_AVANT": 473,
+     "SURF_COM_CREEE": 40,
+     "SURF_COM_ISSUE_TRANSFO": 285,
+     "SURF_COM_DEMOLIE": 19,
+     "SURF_LOC_AVANT": 758,
+     "SURF_LOC_CREEE": 40,
+     "SURF_LOC_ISSUE_TRANSFO": 285,
+     "SURF_LOC_DEMOLIE": 19,
+     "SURF_LOC_TRANSFORMEE": 285,
+     "SURF_BUR_AVANT": 285,
+     "SURF_BUR_TRANSFORMEE": 285
+    },
+    "demandeur": "DIESEL FRANCE",
+    "siren": "382837268"
+   }
+  ],
+  "pdm-074": [
+   {
+    "type": "PC",
+    "numero": "07511726V0003",
+    "date_autorisation": "2026-10-02",
+    "etat": "2",
+    "debut_travaux": null,
+    "achevement": null,
+    "adresse": "22 RUE BAYEN",
+    "code_commune": "75117",
+    "nature_projet": "4",
+    "surfaces": {
+     "SURF_COM_ISSUE_TRANSFO": 2347,
+     "SURF_LOC_AVANT": 2389,
+     "SURF_LOC_ISSUE_TRANSFO": 2347,
+     "SURF_LOC_DEMOLIE": 42,
+     "SURF_LOC_TRANSFORMEE": 2347,
+     "SURF_HEB_ISSUE_TRANSFO": 2347,
+     "SURF_BUR_AVANT": 2389,
+     "SURF_BUR_DEMOLIE": 42,
+     "SURF_BUR_TRANSFORMEE": 2347
+    },
+    "demandeur": "VALUE INVEST IMMO #5",
+    "siren": "852635796"
+   },
+   {
+    "type": "DP",
+    "numero": "07511723V0816",
+    "date_autorisation": "2024-01-03",
+    "etat": "2",
+    "debut_travaux": null,
+    "achevement": null,
+    "adresse": "22 RUE BAYEN",
+    "code_commune": "75117",
+    "nature_projet": "6",
+    "surfaces": {
+     "SURF_LOC_AVANT": 2390,
+     "SURF_LOC_CREEE": 17,
+     "SURF_LOC_DEMOLIE": 71,
+     "SURF_BUR_AVANT": 2390,
+     "SURF_BUR_CREEE": 17,
+     "SURF_BUR_DEMOLIE": 71
+    },
+    "demandeur": "VALUE INVEST IMMO #5",
+    "siren": "852635796"
+   }
+  ],
+  "pdm-099": [
+   {
+    "type": "DP",
+    "numero": "07511026V0084",
+    "date_autorisation": "2026-03-18",
+    "etat": "2",
+    "debut_travaux": null,
+    "achevement": null,
+    "adresse": "15 RUE FENELON",
+    "code_commune": "75110",
+    "nature_projet": "2",
+    "surfaces": {
+     "SURF_COM_ISSUE_TRANSFO": 3257,
+     "SURF_LOC_AVANT": 3257,
+     "SURF_LOC_ISSUE_TRANSFO": 3257,
+     "SURF_LOC_TRANSFORMEE": 3257,
+     "SURF_HEB_ISSUE_TRANSFO": 3257,
+     "SURF_BUR_AVANT": 3257,
+     "SURF_BUR_TRANSFORMEE": 3257
+    },
+    "demandeur": "MIMCO FENELON PROPCO SCI",
+    "siren": "991164310"
    }
   ]
  }
