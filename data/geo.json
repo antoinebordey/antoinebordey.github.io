@@ -4,7 +4,7 @@
   "url": "https://geoservices.ign.fr/documentation/services/services-geoplateforme/geocodage",
   "licence": "Licence Ouverte 2.0"
  },
- "maj": "2026-12-02T06:22:53+00:00",
+ "maj": "2026-12-04T06:19:33+00:00",
  "methode": 2,
  "note": "Seules les fiches dont l'adresse est publiée par une source sont géolocalisées ; la première adresse citée est retenue, et seulement si la voie, le numéro et l'arrondissement trouvés correspondent.",
  "fiches": {
@@ -572,6 +572,16 @@
    "score": 0.968,
    "code_insee": "75109"
   },
+  "pdm-089": {
+   "requete": "36 quai du Point-du-Jour Boulogne-Billancourt",
+   "trouve": true,
+   "lat": 48.831803,
+   "lon": 2.25844,
+   "libelle": "36 Quai du Point du Jour 92100 Boulogne-Billancourt",
+   "precision": "housenumber",
+   "score": 0.975,
+   "code_insee": "92012"
+  },
   "pdm-091": {
    "requete": "35 avenue de Suffren 75007 Paris",
    "trouve": true,
@@ -691,6 +701,26 @@
    "precision": "housenumber",
    "score": 0.976,
    "code_insee": "75109"
+  },
+  "pdm-108": {
+   "requete": "24 boulevard de l'Hôpital 75005 Paris",
+   "trouve": true,
+   "lat": 48.841375,
+   "lon": 2.362514,
+   "libelle": "24 Boulevard de l'Hôpital 75005 Paris",
+   "precision": "housenumber",
+   "score": 0.968,
+   "code_insee": "75105"
+  },
+  "pdm-109": {
+   "requete": "2 rue Lucien-Bossoutrot 75015 Paris",
+   "trouve": true,
+   "lat": 48.837161,
+   "lon": 2.270689,
+   "libelle": "2 Rue Lucien Bossoutrot 75015 Paris",
+   "precision": "housenumber",
+   "score": 0.973,
+   "code_insee": "75115"
   }
  }
 }
