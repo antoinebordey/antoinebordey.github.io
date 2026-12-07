@@ -4,7 +4,7 @@
   "url": "https://geoservices.ign.fr/documentation/services/services-geoplateforme/geocodage",
   "licence": "Licence Ouverte 2.0"
  },
- "maj": "2026-12-04T06:19:33+00:00",
+ "maj": "2026-12-07T06:13:53+00:00",
  "methode": 2,
  "note": "Seules les fiches dont l'adresse est publiée par une source sont géolocalisées ; la première adresse citée est retenue, et seulement si la voie, le numéro et l'arrondissement trouvés correspondent.",
  "fiches": {
@@ -721,6 +721,23 @@
    "precision": "housenumber",
    "score": 0.973,
    "code_insee": "75115"
+  },
+  "pdm-110": {
+   "requete": "60 cours Valmy La Défense",
+   "trouve": false,
+   "motif": "score insuffisant",
+   "meilleur": "60 Cours Valmy 92800 Puteaux",
+   "score": 0.499
+  },
+  "pdm-112": {
+   "requete": "5 rue Françoise-Dolto 75013 Paris",
+   "trouve": true,
+   "lat": 48.829225,
+   "lon": 2.382581,
+   "libelle": "5 Rue Françoise Dolto 75013 Paris",
+   "precision": "housenumber",
+   "score": 0.976,
+   "code_insee": "75113"
   }
  }
 }
