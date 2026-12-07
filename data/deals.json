@@ -1,12 +1,12 @@
 {
  "meta": {
   "nom": "Paris Deal Monitor",
-  "version": 25,
+  "version": 26,
   "schema": 1,
-  "derniere_mise_a_jour": "2026-12-04T07:19:07+01:00",
+  "derniere_mise_a_jour": "2026-12-07T07:13:33+01:00",
   "perimetre": "Transactions publiques à Paris, La Défense et en Île-de-France, depuis janvier 2024",
   "rythme_veille": "Lundi, mercredi et vendredi, vers 7 h 15 (heure de Paris)",
-  "prochain_id": 110
+  "prochain_id": 113
  },
  "transactions": [
   {
@@ -18873,6 +18873,581 @@
      "evenement": "Fiche créée par la veille (rattrapage de la base)"
     }
    ]
+  },
+  {
+   "id": "pdm-110",
+   "titre": "Le groupe Fattal achève l'acquisition des murs de l'hôtel Renaissance Paris La Défense (environ 330 chambres) auprès d'Archer Hotel Capital pour 87 M€",
+   "resume": "Fattal Hotel Group a finalisé le 1er décembre 2026 l'achat des murs de l'hôtel Renaissance Paris La Défense, un quatre étoiles d'environ 330 chambres situé cours Valmy face à la Grande Arche, pour 87 M€ selon la presse spécialisée. Le vendeur, Archer Hotel Capital, est un véhicule détenu par GIC et APG qui exploitait l'établissement sous franchise Marriott. L'hôtel doit passer sous l'enseigne Leonardo Royal le 1er janvier 2027, avant une rénovation.",
+   "date": {
+    "valeur": "2026-12-01",
+    "precision": "jour",
+    "nature": "realisation"
+   },
+   "date_publication": "2026-12-02",
+   "statut_operation": "realisee",
+   "modalites": [
+    "Acquisition des murs de l'hôtel",
+    "Changement d'enseigne prévu le 1er janvier 2027 : Renaissance (Marriott) remplacée par Leonardo Royal"
+   ],
+   "classe": "hotellerie",
+   "sous_type": "Hôtel quatre étoiles",
+   "actif": {
+    "nom": "Hôtel Renaissance Paris La Défense",
+    "adresse": "60 cours Valmy",
+    "commune": "La Défense",
+    "arrondissements": [],
+    "zone": "la_defense",
+    "note": "Quartier Valmy, face à la Grande Arche."
+   },
+   "acquereurs": [
+    {
+     "nom": "Fattal Hotel Group",
+     "type": "Groupe hôtelier",
+     "precision": "Groupe de la marque Leonardo Hotels ; une source attribue le rachat à Leonardo Hotels Central Europe",
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "vendeurs": [
+    {
+     "nom": "Archer Hotel Capital",
+     "type": "Société d'investissement",
+     "precision": "Véhicule détenu conjointement par GIC et APG",
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "conseils": [
+    {
+     "nom": "HVS Hodges Ward Elliott",
+     "cote": "non_precise",
+     "role": "Intermédiaire",
+     "sources": [
+      "S2"
+     ]
+    }
+   ],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": 87000000,
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix des murs selon la presse spécialisée ; base non précisée."
+    },
+    "cles": {
+     "valeur": 330,
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ],
+     "qualificatif": "environ",
+     "unite": "chambres"
+    },
+    "prix_cle": {
+     "valeur": 264000,
+     "statut": "presse",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "environ",
+     "unite": "€/clé",
+     "base": "NC",
+     "note": "Environ 264 000 € par chambre selon S1."
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Enseigne future",
+     "valeur": "Leonardo Royal Paris La Défense, à partir du 1er janvier 2027",
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S4"
+     ]
+    },
+    {
+     "libelle": "Exploitation avant la vente",
+     "valeur": "Franchise Marriott, sous l'enseigne Renaissance, depuis l'ouverture en 1996",
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "libelle": "Travaux",
+     "valeur": "Rénovation prévue en 2027",
+     "statut": "presse",
+     "sources": [
+      "S2"
+     ]
+    },
+    {
+     "libelle": "Espaces de réunion",
+     "valeur": "Environ 1 000 m², avec 15 salles modulables",
+     "statut": "presse",
+     "sources": [
+      "S4"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Acquisition par un groupe hôtelier pour sa propre enseigne ; aucune stratégie d'investissement nommée par les sources."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "Hospitality ON",
+     "titre": "Fattal finalises the purchase of the Renaissance Paris La Défense for €87 million",
+     "url": "https://hospitality-on.com/en/hospitality/fattal-finalises-purchase-renaissance-paris-la-defense-eu87-million",
+     "date": "2026-12-02",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral",
+     "note": "La version française de l'article n'a pas pu être consultée."
+    },
+    {
+     "id": "S2",
+     "editeur": "TOP HOTEL NEWS",
+     "titre": "Fattal Seals €87M Paris Hotel Deal",
+     "url": "https://tophotel.news/?p=598302",
+     "date": "2026-12-03",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral"
+    },
+    {
+     "id": "S3",
+     "editeur": "Defense-92",
+     "titre": "Passé sous pavillon israélien, l'hôtel Renaissance de La Défense devrait changer d'enseigne",
+     "url": "https://www.defense-92.fr/?p=89066",
+     "date": "2026-10-30",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral",
+     "note": "L'article s'appuie sur Business Immo et présente alors le rachat au conditionnel."
+    },
+    {
+     "id": "S4",
+     "editeur": "Voyages d'Affaires",
+     "titre": "Leonardo Hotels : une arrivée royale à La Défense",
+     "url": "https://www.voyages-d-affaires.com/?p=232697",
+     "date": "2026-11-12",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral",
+     "note": "L'article présente alors le rachat comme en cours, sous conditions suspensives."
+    }
+   ],
+   "contradictions": [
+    {
+     "champ": "acquereurs",
+     "libelle": "Entité acquéreuse",
+     "valeurs": [
+      {
+       "valeur": "Fattal Hotel Group",
+       "sources": [
+        "S1",
+        "S2",
+        "S3"
+       ]
+      },
+      {
+       "valeur": "Leonardo Hotels Central Europe",
+       "sources": [
+        "S4"
+       ]
+      }
+     ],
+     "note": "Leonardo Royal est une enseigne du groupe Fattal selon S3 ; les sources ne précisent pas la société signataire."
+    }
+   ],
+   "notes": [
+    "Aucun communiqué des parties n'a été trouvé ; l'opération est connue par la presse spécialisée."
+   ],
+   "publication": {
+    "statut": "a_confirmer",
+    "preuve": "moyen",
+    "motifs": [
+     "Aucune source de niveau A",
+     "Plusieurs sources de presse concordantes sur le prix et le vendeur",
+     "Contradiction entre sources : entité acquéreuse"
+    ]
+   },
+   "ajoute_le": "2026-12-07",
+   "verifie_le": "2026-12-07",
+   "historique": [
+    {
+     "date": "2026-12-07",
+     "evenement": "Fiche créée par la veille"
+    }
+   ]
+  },
+  {
+   "id": "pdm-111",
+   "titre": "Valor Real Estate Partners acquiert pour sa coentreprise avec QuadReal une plateforme de cross-dock vacante à Fleury-Mérogis (91), à rénover et agrandir",
+   "resume": "Valor Real Estate Partners a acquis, pour la coentreprise qu'il forme avec QuadReal, un terrain de 10 acres comprenant une plateforme de cross-dock vacante de 6 500 m² à Fleury-Mérogis, au sud de Paris, à proximité d'Orly et du marché de Rungis. Dans le cadre de la stratégie value-add de la coentreprise, le bâtiment doit être entièrement rénové et complété d'une extension de 3 500 m², pour atteindre 10 000 m². Le vendeur et le prix ne sont pas communiqués.",
+   "date": {
+    "valeur": "2026-01-15",
+    "precision": "jour",
+    "nature": "annonce"
+   },
+   "date_publication": "2026-01-15",
+   "statut_operation": "realisee",
+   "modalites": [
+    "Acquisition réalisée par Valor Real Estate Partners pour le compte de sa coentreprise avec QuadReal"
+   ],
+   "classe": "activites",
+   "sous_type": "Plateforme logistique de cross-dock",
+   "actif": {
+    "nom": "Plateforme de cross-dock de Fleury-Mérogis",
+    "adresse": null,
+    "commune": "Fleury-Mérogis (91)",
+    "arrondissements": [],
+    "zone": "idf",
+    "note": "Au sud de Paris, à proximité d'Orly et du marché de Rungis selon le communiqué."
+   },
+   "acquereurs": [
+    {
+     "nom": "Coentreprise Valor Real Estate Partners et QuadReal",
+     "type": "Coentreprise",
+     "gestionnaire": "Valor Real Estate Partners",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "vendeurs": [],
+   "conseils": [
+    {
+     "nom": "Oudot",
+     "cote": "acquereur",
+     "role": "Notaires",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Simmons & Simmons",
+     "cote": "acquereur",
+     "role": "Juridique et fiscal",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Les Ateliers4+ / CEMR",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "CBRE",
+     "cote": "acquereur",
+     "role": "Intermédiaire",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": null,
+     "statut": "nc",
+     "sources": [],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix non communiqué."
+    },
+    "surface": {
+     "valeur": 6500,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "m²",
+     "libelle": "Bâtiment existant",
+     "note": "10 000 m² prévus après l'extension de 3 500 m²."
+    },
+    "occupation": {
+     "valeur": 0,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "%",
+     "note": "Bâtiment vacant à l'acquisition."
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Terrain",
+     "valeur": "10 acres",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Projet",
+     "valeur": "Rénovation complète et extension de 3 500 m², pour un total de 10 000 m²",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Caractéristiques",
+     "valeur": "Une porte pour 109 m², 9 m de hauteur libre, cours de manœuvre de 33 à 53 m",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": "value_add",
+    "niveau": "vehicule",
+    "citation": "« In line with the JV's value-add strategy »",
+    "sources": [
+     "S1"
+    ],
+    "hypothese": null,
+    "indices": [
+     "Bâtiment vacant à l'acquisition",
+     "Rénovation complète et extension annoncées"
+    ],
+    "commentaire": "Stratégie value-add de la coentreprise acquéreuse, nommée par le communiqué."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "QuadReal — communiqué",
+     "titre": "Valor and QuadReal commit to deliver 10,000 sqm cross-dock logistics hub in South Paris",
+     "url": "https://quadreal.com/valor-and-quadreal-commit-to-deliver-10000-sqm-cross-dock-logistics-hub-in-south-paris/",
+     "date": "2026-01-15",
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral"
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "Le vendeur et le prix ne sont pas communiqués."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-07",
+   "verifie_le": "2026-12-07",
+   "historique": [
+    {
+     "date": "2026-12-07",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
+  },
+  {
+   "id": "pdm-112",
+   "titre": "La SCPI Urban Cœur Commerce acquiert deux commerces au 5-7 rue Françoise-Dolto (13e) pour 1,3 M€",
+   "resume": "Urban Premium a acquis le 4 septembre 2025, pour sa SCPI Urban Cœur Commerce, deux locaux commerciaux en pied d'immeuble au 5-7 rue Françoise-Dolto, dans le 13e arrondissement. Les deux cellules, de 75 m² et 80 m², sont louées à deux enseignes de restauration, Maji et Hello You. L'opération représente 1,3 M€ au total, pour un rendement acte en main de 7,08 %.",
+   "date": {
+    "valeur": "2025-09-04",
+    "precision": "jour",
+    "nature": "realisation"
+   },
+   "date_publication": "2025-09-23",
+   "statut_operation": "realisee",
+   "modalites": [
+    "Acquisition de deux locaux commerciaux en pied d'immeuble"
+   ],
+   "classe": "commerces",
+   "sous_type": "Commerces de pied d'immeuble",
+   "actif": {
+    "nom": "5-7 rue Françoise-Dolto",
+    "adresse": "5-7 rue Françoise-Dolto",
+    "commune": "Paris",
+    "arrondissements": [
+     13
+    ],
+    "zone": "paris",
+    "note": null
+   },
+   "acquereurs": [
+    {
+     "nom": "Urban Cœur Commerce",
+     "type": "SCPI",
+     "gestionnaire": "Urban Premium",
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "vendeurs": [],
+   "conseils": [
+    {
+     "nom": "Letulle Deloison Drilhon-Jourdain",
+     "cote": "non_precise",
+     "role": "Notaires",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": 1300000,
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Montant global de l'acquisition ; le communiqué ne précise pas s'il s'entend acte en main."
+    },
+    "surface": {
+     "valeur": 155,
+     "statut": "calcule",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "m²",
+     "note": "Calcul : 75 m² + 80 m²."
+    },
+    "rendement": {
+     "valeur": 7.08,
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "qualificatif": "exact",
+     "unite": "%",
+     "note": "Taux de rendement acte en main."
+    },
+    "locataires": {
+     "valeur": 2,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "locataires"
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Locataires",
+     "valeur": "Maji (75 m²) et Hello You (80 m²), deux enseignes de restauration",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": "core",
+    "indices": [
+     "Deux commerces loués à des enseignes de restauration dès l'acquisition",
+     "Rendement acte en main de 7,08 % annoncé à l'acquisition"
+    ],
+    "commentaire": "Aucune catégorie nommée par les sources : « Core » est une hypothèse d'analyste."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "Urban Premium — communiqué (repris par Pierre Papier)",
+     "titre": "URBAN PREMIUM acquiert deux commerces de proximité à Paris pour le compte de sa SCPI URBAN CŒUR COMMERCE",
+     "url": "https://www.pierrepapier.fr/wp-content/uploads/2025/09/2025_09_23_Urban_Coeur_Commerce_Paris.pdf",
+     "date": "2025-09-23",
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral",
+     "note": "Communiqué d'Urban Premium repris par le site Pierre Papier."
+    },
+    {
+     "id": "S2",
+     "editeur": "MeilleureSCPI.com",
+     "titre": "SCPI Urban Cœur Commerce : deux commerces de proximité acquis à Paris",
+     "url": "https://www.meilleurescpi.com/actualites/scpi-urban-coeur-commerce-deux-commerces-de-proximite-acquis-a-paris/",
+     "date": "2025-09-26",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral",
+     "note": "Date de mise à jour de l'article."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "Le vendeur n'est pas nommé."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-07",
+   "verifie_le": "2026-12-07",
+   "historique": [
+    {
+     "date": "2026-12-07",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
   }
  ],
  "contexte": {
@@ -19284,6 +19859,16 @@
    "a_confirmer": 2,
    "sources_consultees": 15,
    "resume": "Quatre opérations ajoutées : les cessions par Primopierre du 24-26 boulevard de l'Hôpital (38,4 M€) et, par la SCI Quadrans Nord, de l'immeuble Quadrans Nord, ainsi que, à confirmer, l'achat de lots de la tour Franklin par Elior et du portefeuille de commerces « Dionysos » par Groupama Immobilier. La fiche de l'immeuble Alpha à Boulogne-Billancourt est complétée (vente du 3 juillet 2026 pour 22 M€)."
+  },
+  {
+   "date": "2026-12-07T07:13:33+01:00",
+   "type": "veille_automatique",
+   "statut": "ok",
+   "ajoutees": 3,
+   "mises_a_jour": 0,
+   "a_confirmer": 1,
+   "sources_consultees": 11,
+   "resume": "Trois opérations ajoutées : l'achat des murs de l'hôtel Renaissance Paris La Défense par le groupe Fattal pour 87 M€, à confirmer, l'acquisition d'une plateforme de cross-dock à Fleury-Mérogis par Valor et QuadReal et celle de deux commerces rue Françoise-Dolto (13e) par la SCPI Urban Cœur Commerce. Les deux promesses suivies restent sans confirmation de leur réalisation."
   }
  ]
 }
