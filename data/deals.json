@@ -1,12 +1,12 @@
 {
  "meta": {
   "nom": "Paris Deal Monitor",
-  "version": 26,
+  "version": 27,
   "schema": 1,
-  "derniere_mise_a_jour": "2026-12-07T07:13:33+01:00",
+  "derniere_mise_a_jour": "2026-12-09T07:12:45+01:00",
   "perimetre": "Transactions publiques à Paris, La Défense et en Île-de-France, depuis janvier 2024",
   "rythme_veille": "Lundi, mercredi et vendredi, vers 7 h 15 (heure de Paris)",
-  "prochain_id": 113
+  "prochain_id": 116
  },
  "transactions": [
   {
@@ -19448,6 +19448,515 @@
      "evenement": "Fiche créée par la veille (rattrapage de la base)"
     }
    ]
+  },
+  {
+   "id": "pdm-113",
+   "titre": "Un investisseur privé acquiert auprès de Generali Real Estate l'immeuble de bureaux et de commerces du 17-21 rue Saint-Fiacre (2e)",
+   "resume": "Un investisseur privé, accompagné par Financière Saint-James, a acquis auprès de Generali Real Estate l'immeuble mixte du 17-21 rue Saint-Fiacre, dans le 2e arrondissement. L'ensemble de 4 550 m² réunit 3 400 m² de bureaux loués à Spaces et 1 150 m² de commerces loués à Mon Marché, sous baux commerciaux. Le prix n'est pas communiqué ; la presse avait signalé l'immeuble sous promesse de vente.",
+   "date": {
+    "valeur": "2026-12-07",
+    "precision": "jour",
+    "nature": "annonce"
+   },
+   "date_publication": "2026-12-07",
+   "statut_operation": "realisee",
+   "modalites": [
+    "Acquisition par un investisseur privé accompagné par Financière Saint-James"
+   ],
+   "classe": "mixte",
+   "sous_type": "Immeuble de bureaux et de commerces",
+   "actif": {
+    "nom": "17-21 rue Saint-Fiacre",
+    "adresse": "17-21 rue Saint-Fiacre",
+    "commune": "Paris",
+    "arrondissements": [
+     2
+    ],
+    "zone": "paris",
+    "note": null
+   },
+   "acquereurs": [
+    {
+     "nom": "Investisseur privé (non nommé)",
+     "type": "Investisseur privé",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "anonyme": true
+    }
+   ],
+   "vendeurs": [
+    {
+     "nom": "Generali Real Estate",
+     "type": "Société de gestion",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "conseils": [
+    {
+     "nom": "CMS Francis Lefebvre",
+     "cote": "acquereur",
+     "role": "Juridique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "financement": [],
+   "autres_intervenants": [
+    {
+     "nom": "Financière Saint-James",
+     "role": "Accompagnement de l'acquéreur",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "chiffres": {
+    "montant": {
+     "valeur": null,
+     "statut": "nc",
+     "sources": [],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix non communiqué."
+    },
+    "surface": {
+     "valeur": 4550,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "m²"
+    },
+    "locataires": {
+     "valeur": 2,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "locataires"
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Répartition",
+     "valeur": "3 400 m² de bureaux loués à Spaces et 1 150 m² de commerces loués à Mon Marché, sous baux commerciaux",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Aucune stratégie nommée par les sources ; pas d'hypothèse formulée."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "CMS Francis Lefebvre Avocats (annonce)",
+     "titre": "CMS Francis Lefebvre conseille un investisseur privé accompagné par Financière Saint-James dans le cadre de l'acquisition de l'immeuble situé au 17-21 rue Saint-Fiacre",
+     "url": "https://cms.law/en/fra/news-information/cms-francis-lefebvre-conseille-un-investisseur-prive-accompagne-par-financiere-saint-james-dans-le-cadre-de-l-acquisition-de-l-immeuble-situe-au-17",
+     "date": "2026-12-07",
+     "niveau": "A",
+     "nature": "communique_conseil",
+     "acces": "integral"
+    },
+    {
+     "id": "S2",
+     "editeur": "CoStar",
+     "titre": "Exclusif : Paris 2e, le 17-21 rue Saint-Fiacre sous promesse",
+     "url": "https://www.costar.com/article/1693955269/exclusif-paris-2e-le-17-21-rue-saint-fiacre-sous-promesse",
+     "date": null,
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "extrait",
+     "note": "Article payant : seul le titre a été consulté."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "L'acquéreur, un investisseur privé, n'est pas nommé.",
+    "Le prix et la date de signature ne sont pas publiés."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-09",
+   "verifie_le": "2026-12-09",
+   "historique": [
+    {
+     "date": "2026-12-09",
+     "evenement": "Fiche créée par la veille"
+    }
+   ]
+  },
+  {
+   "id": "pdm-114",
+   "titre": "Corum acquiert auprès de GCI et de son partenaire l'immeuble de bureaux The Place, à Montrouge, loué à STMicroelectronics",
+   "resume": "Corum a acquis l'immeuble de bureaux The Place, au 134-136 avenue Aristide-Briand à Montrouge, cédé par Générale Continentale Investissements (GCI) et un partenaire non nommé. L'immeuble est entièrement loué à STMicroelectronics dans le cadre d'un bail commercial. L'annonce du conseil des vendeurs ne précise ni la surface, ni le prix, ni le véhicule acquéreur.",
+   "date": {
+    "valeur": "2026-11-30",
+    "precision": "jour",
+    "nature": "annonce"
+   },
+   "date_publication": "2026-11-30",
+   "statut_operation": "realisee",
+   "modalites": [
+    "Cession par GCI et un partenaire non nommé"
+   ],
+   "classe": "bureaux",
+   "sous_type": "Immeuble de bureaux",
+   "actif": {
+    "nom": "The Place",
+    "adresse": "134-136 avenue Aristide-Briand",
+    "commune": "Montrouge (92)",
+    "arrondissements": [],
+    "zone": "idf",
+    "note": null
+   },
+   "acquereurs": [
+    {
+     "nom": "Corum",
+     "type": "Société de gestion",
+     "precision": "Véhicule acquéreur non précisé",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "vendeurs": [
+    {
+     "nom": "Générale Continentale Investissements (GCI)",
+     "type": "Société d'investissement",
+     "precision": "Avec un partenaire non nommé",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "conseils": [
+    {
+     "nom": "CMS Francis Lefebvre",
+     "cote": "vendeur",
+     "role": "Juridique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": null,
+     "statut": "nc",
+     "sources": [],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix non communiqué."
+    },
+    "occupation": {
+     "valeur": 100,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "%",
+     "note": "Immeuble entièrement loué selon l'annonce."
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Locataire",
+     "valeur": "STMicroelectronics, dans le cadre d'un bail commercial",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Aucune stratégie nommée par les sources ; pas d'hypothèse formulée."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "CMS Francis Lefebvre Avocats (annonce)",
+     "titre": "CMS Francis Lefebvre conseille Générale Continentale Investissements (GCI) et son partenaire dans le cadre de la vente de l'immeuble The Place",
+     "url": "https://cms.law/en/fra/news-information/cms-francis-lefebvre-conseille-generale-continentale-investissements-gci-et-son-partenaire-dans-le-cadre-de-la-vente-de-l-immeuble-the-place",
+     "date": "2026-11-30",
+     "niveau": "A",
+     "nature": "communique_conseil",
+     "acces": "integral"
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "La surface, le prix et le véhicule acquéreur ne sont pas publiés ; le partenaire de GCI n'est pas nommé."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-09",
+   "verifie_le": "2026-12-09",
+   "historique": [
+    {
+     "date": "2026-12-09",
+     "evenement": "Fiche créée par la veille"
+    }
+   ]
+  },
+  {
+   "id": "pdm-115",
+   "titre": "AEW acquiert pour un client institutionnel français le commerce loué à Five Guys place Joachim-du-Bellay (1er)",
+   "resume": "AEW Europe a acquis, pour le compte d'un client institutionnel français non nommé, un commerce de 565 m² sur trois niveaux, place Joachim-du-Bellay dans le 1er arrondissement, à côté du Forum des Halles et à 120 m du pôle Châtelet-Les Halles. L'actif est entièrement loué à l'enseigne Five Guys. Le prix et le vendeur ne sont pas communiqués ; la société de gestion présente l'opération comme un investissement « core ».",
+   "date": {
+    "valeur": "2025-10-13",
+    "precision": "jour",
+    "nature": "publication"
+   },
+   "date_publication": "2025-10-13",
+   "statut_operation": "realisee",
+   "modalites": [
+    "Acquisition pour le compte d'un client institutionnel"
+   ],
+   "classe": "commerces",
+   "sous_type": "Commerce de pied d'immeuble",
+   "actif": {
+    "nom": "Commerce de la place Joachim-du-Bellay",
+    "adresse": "1 place Joachim-du-Bellay",
+    "commune": "Paris",
+    "arrondissements": [
+     1
+    ],
+    "zone": "paris",
+    "note": "Numéro indiqué par la presse (S2) ; le communiqué cite la place sans numéro."
+   },
+   "acquereurs": [
+    {
+     "nom": "Client institutionnel français d'AEW (non nommé)",
+     "type": "Investisseur institutionnel",
+     "gestionnaire": "AEW Europe",
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "vendeurs": [],
+   "conseils": [
+    {
+     "nom": "Baum Notaires",
+     "cote": "acquereur",
+     "role": "Notaires",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "BG2V",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Elan",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "ICF",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Knight Frank",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "JLL",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": null,
+     "statut": "nc",
+     "sources": [],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix non communiqué."
+    },
+    "surface": {
+     "valeur": 565,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "m²"
+    },
+    "occupation": {
+     "valeur": 100,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "%",
+     "note": "Actif entièrement loué selon le communiqué."
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Locataire",
+     "valeur": "Five Guys",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Niveaux",
+     "valeur": "Rez-de-chaussée, étage et sous-sol",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Situation",
+     "valeur": "À côté du Forum des Halles, à 120 m du pôle Châtelet-Les Halles",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": "core",
+    "niveau": "operation",
+    "citation": "« underpinning the long-term sustainable income profile of this core investment »",
+    "sources": [
+     "S1"
+    ],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Catégorie « core » nommée par la société de gestion pour l'opération."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "AEW — communiqué",
+     "titre": "AEW Europe acquires prime high street retail asset let to Five Guys in the centre of Paris, France",
+     "url": "https://www.aew.com/news/aew-europe-acquires-prime-high-street-retail-asset-let-to-five-guys-in-the-centre-of-paris-france",
+     "date": null,
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral",
+     "note": "Page non datée."
+    },
+    {
+     "id": "S2",
+     "editeur": "CoStar",
+     "titre": "Paris 1st: Five Guys on place Joachim du Bellay changes hands",
+     "url": "https://www.costar.com/article/108092951/paris-1st-five-guys-on-place-joachim-du-bellay-changes-hands",
+     "date": "2025-10-13",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "extrait",
+     "note": "Article payant : seuls le titre, la date et la légende de la photo ont été consultés."
+    },
+    {
+     "id": "S3",
+     "editeur": "IPE Real Assets",
+     "titre": "AEW adds 565sqm retail asset to French portfolio",
+     "url": "https://realassets.ipe.com/news/aew-adds-565sqm-retail-asset-to-french-portfolio/10133135.article",
+     "date": null,
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "extrait",
+     "note": "Article payant : seul le chapeau a été consulté."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "Le prix, le vendeur et le client d'AEW ne sont pas nommés ; la date retenue est celle des premières publications de presse."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-09",
+   "verifie_le": "2026-12-09",
+   "historique": [
+    {
+     "date": "2026-12-09",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
   }
  ],
  "contexte": {
@@ -19869,6 +20378,16 @@
    "a_confirmer": 1,
    "sources_consultees": 11,
    "resume": "Trois opérations ajoutées : l'achat des murs de l'hôtel Renaissance Paris La Défense par le groupe Fattal pour 87 M€, à confirmer, l'acquisition d'une plateforme de cross-dock à Fleury-Mérogis par Valor et QuadReal et celle de deux commerces rue Françoise-Dolto (13e) par la SCPI Urban Cœur Commerce. Les deux promesses suivies restent sans confirmation de leur réalisation."
+  },
+  {
+   "date": "2026-12-09T07:12:45+01:00",
+   "type": "veille_automatique",
+   "statut": "ok",
+   "ajoutees": 3,
+   "mises_a_jour": 0,
+   "a_confirmer": 0,
+   "sources_consultees": 13,
+   "resume": "Trois opérations ajoutées : la cession par Generali Real Estate du 17-21 rue Saint-Fiacre (2e) à un investisseur privé, celle de l'immeuble The Place, à Montrouge, par GCI à Corum, et l'achat par AEW d'un commerce loué à Five Guys place Joachim-du-Bellay (1er). Aucune autre annonce assez sourcée sur la période."
   }
  ]
 }
