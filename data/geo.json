@@ -4,7 +4,7 @@
   "url": "https://geoservices.ign.fr/documentation/services/services-geoplateforme/geocodage",
   "licence": "Licence Ouverte 2.0"
  },
- "maj": "2026-12-07T06:13:53+00:00",
+ "maj": "2026-12-09T06:13:07+00:00",
  "methode": 2,
  "note": "Seules les fiches dont l'adresse est publiée par une source sont géolocalisées ; la première adresse citée est retenue, et seulement si la voie, le numéro et l'arrondissement trouvés correspondent.",
  "fiches": {
@@ -738,6 +738,33 @@
    "precision": "housenumber",
    "score": 0.976,
    "code_insee": "75113"
+  },
+  "pdm-113": {
+   "requete": "17 rue Saint-Fiacre 75002 Paris",
+   "trouve": true,
+   "lat": 48.87053,
+   "lon": 2.345634,
+   "libelle": "17 Rue Saint-Fiacre 75002 Paris",
+   "precision": "housenumber",
+   "score": 0.963,
+   "code_insee": "75102"
+  },
+  "pdm-114": {
+   "requete": "134 avenue Aristide-Briand Montrouge",
+   "trouve": true,
+   "lat": 48.811108,
+   "lon": 2.326258,
+   "libelle": "134 Avenue Aristide Briand 92120 Montrouge",
+   "precision": "housenumber",
+   "score": 0.974,
+   "code_insee": "92049"
+  },
+  "pdm-115": {
+   "requete": "1 place Joachim-du-Bellay 75001 Paris",
+   "trouve": false,
+   "motif": "score insuffisant",
+   "meilleur": "1 Place du Carrousel 75001 Paris",
+   "score": 0.453
   }
  }
 }
