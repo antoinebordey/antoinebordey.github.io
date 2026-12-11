@@ -1,12 +1,12 @@
 {
  "meta": {
   "nom": "Paris Deal Monitor",
-  "version": 27,
+  "version": 28,
   "schema": 1,
-  "derniere_mise_a_jour": "2026-12-09T07:12:45+01:00",
+  "derniere_mise_a_jour": "2026-12-11T07:21:53+01:00",
   "perimetre": "Transactions publiques à Paris, La Défense et en Île-de-France, depuis janvier 2024",
   "rythme_veille": "Lundi, mercredi et vendredi, vers 7 h 15 (heure de Paris)",
-  "prochain_id": 116
+  "prochain_id": 121
  },
  "transactions": [
   {
@@ -1495,7 +1495,32 @@
     }
    ],
    "vendeurs": [],
-   "conseils": [],
+   "conseils": [
+    {
+     "nom": "Cushman & Wakefield",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S2"
+     ]
+    },
+    {
+     "nom": "GMH Notaires",
+     "cote": "acquereur",
+     "role": "Notaires",
+     "sources": [
+      "S2"
+     ]
+    },
+    {
+     "nom": "BG2V",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S2"
+     ]
+    }
+   ],
    "financement": [],
    "autres_intervenants": [],
    "chiffres": {
@@ -1517,7 +1542,7 @@
      ],
      "qualificatif": "exact",
      "unite": "m²",
-     "note": "La rubrique « À la une » du bulletin indique « près de 300 m² »."
+     "note": "Surface selon le bulletin de la SCPI, dont la rubrique « À la une » indique « près de 300 m² » ; le communiqué d'AEW donne environ 200 m² (voir les contradictions)."
     },
     "prix_m2": {
      "valeur": 20619,
@@ -1527,7 +1552,7 @@
      ],
      "qualificatif": "exact",
      "unite": "€/m²",
-     "note": "Calcul : 6 M€ ÷ 291 m²."
+     "note": "Calcul : 6 M€ ÷ 291 m², sur la surface indiquée par le bulletin."
     }
    },
    "faits": [
@@ -1536,7 +1561,8 @@
      "valeur": "Bolia (mobilier et design haut de gamme)",
      "statut": "communique",
      "sources": [
-      "S1"
+      "S1",
+      "S2"
      ]
     },
     {
@@ -1545,6 +1571,14 @@
      "statut": "communique",
      "sources": [
       "S1"
+     ]
+    },
+    {
+     "libelle": "Mode d'acquisition",
+     "valeur": "Hors marché (off-market)",
+     "statut": "communique",
+     "sources": [
+      "S2"
      ]
     }
    ],
@@ -1572,24 +1606,60 @@
      "nature": "document_financier",
      "acces": "integral",
      "note": "Document daté par sa période d'analyse (S1 2026)."
+    },
+    {
+     "id": "S2",
+     "editeur": "AEW — communiqué",
+     "titre": "AEW Europe acquires prime high street retail asset let to Danish brand Bolia in Paris's 8th district",
+     "url": "https://www.aew.com/news/aew-europe-acquires-prime-high-street-retail-asset-let-to-danish-brand-bolia-in-pariss-8th-district",
+     "date": null,
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral",
+     "note": "Page non datée ; le communiqué joint en PDF porte la date du 19 mai 2026 dans son nom de fichier."
     }
    ],
-   "contradictions": [],
-   "notes": [],
+   "contradictions": [
+    {
+     "champ": "surface",
+     "libelle": "Surface de la boutique",
+     "valeurs": [
+      {
+       "valeur": "291 m² sur deux niveaux (« près de 300 m² » dans la rubrique « À la une »)",
+       "sources": [
+        "S1"
+       ]
+      },
+      {
+       "valeur": "Environ 200 m² de surface commerciale sur deux niveaux",
+       "sources": [
+        "S2"
+       ]
+      }
+     ],
+     "note": "Les sources ne précisent pas la nature des surfaces citées ; les deux valeurs sont conservées."
+    }
+   ],
+   "notes": [
+    "Le communiqué d'AEW Europe (S2) ne nomme pas la SCPI acquéreuse."
+   ],
    "publication": {
-    "statut": "publie_auto",
-    "preuve": "fort",
+    "statut": "a_confirmer",
+    "preuve": "moyen",
     "motifs": [
-     "Source de niveau A consultée en intégralité",
-     "Aucune contradiction entre sources"
+     "Contradiction entre sources : surface"
     ]
    },
    "ajoute_le": "2026-10-25",
-   "verifie_le": "2026-10-25",
+   "verifie_le": "2026-12-11",
    "historique": [
     {
      "date": "2026-10-25",
      "evenement": "Fiche créée lors de l'initialisation de la veille"
+    },
+    {
+     "date": "2026-12-11",
+     "evenement": "Communiqué d'AEW ajouté (conseils, acquisition hors marché) ; contradiction relevée sur la surface, fiche à confirmer"
     }
    ]
   },
@@ -12980,17 +13050,17 @@
   },
   {
    "id": "pdm-074",
-   "titre": "MIMCO signe une promesse pour acquérir le 22 rue Bayen (17e) et le transformer en résidence para-hôtelière",
-   "resume": "Le groupe MIMCO a signé en avril 2026 une promesse de vente portant sur l'immeuble de bureaux du 22 rue Bayen, dans le 17e arrondissement, près de la place des Ternes. D'une surface de plancher de 2 367 m² sur sept niveaux et un rez-de-chaussée, il doit être entièrement transformé en 47 appartements de tourisme haut de gamme, exploités par OptiGuest sous la marque Quartier Libre Collection, pour une mise en exploitation prévue au second semestre 2029. Le vendeur et le prix ne sont pas publiés.",
+   "titre": "MIMCO acquiert auprès de Weinberg Capital Partners le 22 rue Bayen (17e) pour le transformer en résidence para-hôtelière",
+   "resume": "Le groupe MIMCO a finalisé le 28 octobre 2026 l'acquisition de l'immeuble de bureaux du 22 rue Bayen, dans le 17e arrondissement, près de la place des Ternes, sur lequel il avait signé une promesse fin avril 2026. Selon la presse hôtelière, le vendeur est Weinberg Capital Partners et le prix s'élève à 28 M€ net vendeur. L'immeuble de 2 367 m² doit être transformé en 47 appartements de tourisme haut de gamme, exploités par OptiGuest sous la marque Quartier Libre Collection, pour une mise en exploitation prévue au second semestre 2029.",
    "date": {
-    "valeur": "2026-05-04",
+    "valeur": "2026-10-28",
     "precision": "jour",
-    "nature": "annonce"
+    "nature": "realisation"
    },
-   "date_publication": "2026-05-04",
-   "statut_operation": "promesse",
+   "date_publication": "2026-11-16",
+   "statut_operation": "realisee",
    "modalites": [
-    "Promesse de vente signée en avril 2026"
+    "Promesse de vente signée le 30 avril 2026, acquisition finalisée le 28 octobre 2026"
    ],
    "classe": "bureaux",
    "sous_type": "Immeuble de bureaux à transformer en résidence para-hôtelière",
@@ -13015,7 +13085,16 @@
      ]
     }
    ],
-   "vendeurs": [],
+   "vendeurs": [
+    {
+     "nom": "Weinberg Capital Partners",
+     "type": "Société d'investissement",
+     "statut": "presse",
+     "sources": [
+      "S2"
+     ]
+    }
+   ],
    "conseils": [],
    "financement": [],
    "autres_intervenants": [
@@ -13025,17 +13104,26 @@
      "sources": [
       "S1"
      ]
+    },
+    {
+     "nom": "Caisse d'Épargne Hauts-de-France (filiale non nommée)",
+     "role": "Actionnaire minoritaire de l'opération",
+     "sources": [
+      "S2"
+     ]
     }
    ],
    "chiffres": {
     "montant": {
-     "valeur": null,
-     "statut": "nc",
-     "sources": [],
+     "valeur": 28000000,
+     "statut": "presse",
+     "sources": [
+      "S2"
+     ],
      "qualificatif": "exact",
      "unite": "EUR",
      "base": "NC",
-     "note": "Prix non publié."
+     "note": "Prix net vendeur selon la presse hôtelière ; non communiqué par les parties."
     },
     "surface": {
      "valeur": 2367,
@@ -13056,6 +13144,17 @@
      "qualificatif": "exact",
      "unite": null,
      "libelle": "Appartements de tourisme prévus"
+    },
+    "prix_m2": {
+     "valeur": 11800,
+     "statut": "presse",
+     "sources": [
+      "S2"
+     ],
+     "qualificatif": "environ",
+     "unite": "€/m²",
+     "base": "NC",
+     "note": "Prix au m² indiqué par l'article, sur la base de 2 367 m²."
     }
    },
    "faits": [
@@ -13073,6 +13172,14 @@
      "statut": "communique",
      "sources": [
       "S1"
+     ]
+    },
+    {
+     "libelle": "Promesse de vente",
+     "valeur": "Signée le 30 avril 2026",
+     "statut": "presse",
+     "sources": [
+      "S2"
      ]
     }
    ],
@@ -13104,17 +13211,15 @@
      "editeur": "Hospitality ON",
      "titre": "MIMCO boucle le rachat du 22 rue Bayen pour en faire 47 appartements para-hôteliers",
      "url": "https://hospitality-on.com/fr/hotellerie/mimco-boucle-le-rachat-du-22-rue-bayen-pour-en-faire-47-appartements-para-hoteliers",
-     "date": null,
+     "date": "2026-11-16",
      "niveau": "B",
      "nature": "presse",
-     "acces": "extrait",
-     "note": "Article non consultable : seul le titre a été lu."
+     "acces": "integral"
     }
    ],
    "contradictions": [],
    "notes": [
-    "La presse hôtelière titre ensuite sur la finalisation du rachat ; faute d'avoir pu lire l'article, la fiche reste au stade de la promesse.",
-    "Le vendeur n'est pas nommé par le communiqué."
+    "La finalisation de l'acquisition, le vendeur et le prix ne sont connus que par la presse hôtelière (S2) ; le communiqué de MIMCO (S1) portait sur la promesse et ne nommait ni le vendeur ni le prix."
    ],
    "publication": {
     "statut": "publie_auto",
@@ -13126,11 +13231,15 @@
     ]
    },
    "ajoute_le": "2026-11-18",
-   "verifie_le": "2026-11-18",
+   "verifie_le": "2026-12-11",
    "historique": [
     {
      "date": "2026-11-18",
      "evenement": "Fiche créée par la veille"
+    },
+    {
+     "date": "2026-12-11",
+     "evenement": "Promesse réalisée : acquisition finalisée le 28 octobre 2026 selon la presse hôtelière ; vendeur et prix ajoutés"
     }
    ]
   },
@@ -19957,6 +20066,802 @@
      "evenement": "Fiche créée par la veille (rattrapage de la base)"
     }
    ]
+  },
+  {
+   "id": "pdm-116",
+   "titre": "EXTENDAM cède le Solly Hotel Paris, hôtel 4★ de 51 chambres du quartier des Arts-et-Métiers (3e)",
+   "resume": "EXTENDAM a annoncé le 4 décembre 2026 la cession du Solly Hotel Paris, un hôtel 4★ de 51 chambres et suites situé rue Salomon-de-Caus, face à la Gaîté Lyrique. Acquis en 2022 sous le nom de Little Palace Hôtel, l'établissement a été rénové avec son exploitant partenaire Younight Hospitality, filiale du groupe Vicartem. Ni l'acquéreur ni le prix ne sont publiés ; EXTENDAM fait seulement état d'un TRI supérieur à celui de son business plan.",
+   "date": {
+    "valeur": "2026-12-04",
+    "precision": "jour",
+    "nature": "annonce"
+   },
+   "date_publication": "2026-12-04",
+   "statut_operation": "realisee",
+   "modalites": [],
+   "classe": "hotellerie",
+   "sous_type": "Hôtel 4★ (51 chambres et suites)",
+   "actif": {
+    "nom": "Solly Hotel Paris",
+    "adresse": "4 rue Salomon de Caus",
+    "commune": "Paris",
+    "arrondissements": [
+     3
+    ],
+    "zone": "paris",
+    "note": "Ancien Little Palace Hôtel ; arrondissement indiqué par le bulletin HVS (S2), cohérent avec l'adresse."
+   },
+   "acquereurs": [],
+   "vendeurs": [
+    {
+     "nom": "EXTENDAM",
+     "type": "Société de gestion",
+     "precision": "Capital-investissement dédié à l'hôtellerie",
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "nom": "Younight Hospitality",
+     "type": "Exploitant hôtelier",
+     "precision": "Filiale du groupe Vicartem, exploitant partenaire d'EXTENDAM (S1) ; citée comme co-vendeuse par S2",
+     "statut": "presse",
+     "sources": [
+      "S2"
+     ]
+    }
+   ],
+   "conseils": [],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": null,
+     "statut": "nc",
+     "sources": [],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix non communiqué."
+    },
+    "cles": {
+     "valeur": 51,
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "qualificatif": "exact",
+     "unite": "chambres",
+     "libelle": "Chambres et suites"
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Classement",
+     "valeur": "4 étoiles",
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "libelle": "Historique",
+     "valeur": "Acquis par EXTENDAM en 2022 sous le nom de Little Palace Hôtel, puis rénové (deux suites créées)",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Performance annoncée",
+     "valeur": "TRI supérieur aux attentes du business plan, sans chiffre publié",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Sortie d'un investisseur en capital-investissement hôtelier après rénovation ; l'acquéreur et sa stratégie ne sont pas connus."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "TendanceHotellerie — communiqué d'EXTENDAM",
+     "titre": "Extendam cède le Solly Hotel Paris, hôtel emblématique du quartier Arts et Métiers",
+     "url": "https://www.tendancehotellerie.fr/articles-breves/communique-de-presse/26261-article/extendam-cede-le-solly-hotel-paris-hotel-emblematique-du-quartier-arts-et-metiers",
+     "date": "2026-12-04",
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral",
+     "note": "Communiqué d'EXTENDAM repris par le site TendanceHotellerie."
+    },
+    {
+     "id": "S2",
+     "editeur": "HVS (Hospitality Net)",
+     "titre": "HVS Europe Hotel Transactions Bulletin - Week Ending 04 December 2026",
+     "url": "https://www.hospitalitynet.org/news/4135902/hvs-europe-hotel-transactions-bulletin-week-ending-04-december-2026",
+     "date": "2026-12-08",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral"
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "L'acquéreur et le prix ne sont pas communiqués.",
+    "Le communiqué ne précise pas si la cession porte sur les murs, sur le fonds ou sur les titres de la société propriétaire."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-11",
+   "verifie_le": "2026-12-11",
+   "historique": [
+    {
+     "date": "2026-12-11",
+     "evenement": "Fiche créée par la veille"
+    }
+   ]
+  },
+  {
+   "id": "pdm-117",
+   "titre": "Eternam acquiert, via le FPCI Moulin Plaza, les murs et le fonds de l'hôtel Moulin Plaza (9e)",
+   "resume": "Eternam a acquis fin juillet 2024, au travers du FPCI Moulin Plaza constitué en club deal avec une trentaine d'investisseurs privés et institutionnels, les murs et le fonds du Moulin Plaza, hôtel 3★ de 50 chambres situé au pied du Moulin Rouge, dans le 9e arrondissement. L'établissement doit être rénové et monter en gamme pour passer en 4★, avec l'opérateur hôtelier Honotel. Le prix n'est pas communiqué par les parties ; un bulletin spécialisé indique environ 17,5 M€.",
+   "date": {
+    "valeur": "2024-07",
+    "precision": "mois",
+    "nature": "realisation"
+   },
+   "date_publication": "2024-09-20",
+   "statut_operation": "realisee",
+   "modalites": [
+    "Murs et fonds",
+    "Véhicule : FPCI",
+    "Club deal"
+   ],
+   "classe": "hotellerie",
+   "sous_type": "Hôtel 3★ (montée en gamme prévue en 4★)",
+   "actif": {
+    "nom": "Hôtel Moulin Plaza",
+    "adresse": null,
+    "commune": "Paris",
+    "arrondissements": [
+     9
+    ],
+    "zone": "paris",
+    "note": "Adresse non publiée ; le communiqué situe l'hôtel au pied du Moulin Rouge, dans le 9e arrondissement."
+   },
+   "acquereurs": [
+    {
+     "nom": "FPCI Moulin Plaza",
+     "type": "FPCI",
+     "gestionnaire": "Eternam",
+     "precision": "Club deal d'une trentaine d'investisseurs privés et institutionnels",
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "vendeurs": [],
+   "conseils": [
+    {
+     "nom": "Belay Avocats",
+     "cote": "acquereur",
+     "role": "Juridique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "JLL",
+     "cote": "acquereur",
+     "role": "Intermédiaire",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Versant Avocats",
+     "cote": "acquereur",
+     "role": "Juridique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "GALM",
+     "cote": "acquereur",
+     "role": "Juridique et fiscal",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Mazars",
+     "cote": "acquereur",
+     "role": "Conseil",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "N9 Notaires",
+     "cote": "acquereur",
+     "role": "Notaires",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Artélia",
+     "cote": "acquereur",
+     "role": "Conseil",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Étude KL",
+     "cote": "vendeur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "financement": [],
+   "autres_intervenants": [
+    {
+     "nom": "Honotel",
+     "role": "Opérateur hôtelier d'Eternam (programme de travaux et exploitation)",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "chiffres": {
+    "montant": {
+     "valeur": 17500000,
+     "statut": "presse",
+     "sources": [
+      "S3"
+     ],
+     "qualificatif": "environ",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Montant indiqué par le bulletin HVS ; non communiqué par les parties."
+    },
+    "cles": {
+     "valeur": 50,
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2",
+      "S3"
+     ],
+     "qualificatif": "exact",
+     "unite": "chambres"
+    },
+    "prix_cle": {
+     "valeur": 350000,
+     "statut": "presse",
+     "sources": [
+      "S3"
+     ],
+     "qualificatif": "environ",
+     "unite": "€/clé",
+     "base": "NC",
+     "note": "Prix par chambre indiqué par le bulletin HVS."
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Projet",
+     "valeur": "Programme de rénovation et de montée en gamme, avec passage prévu de 3 à 4 étoiles",
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "libelle": "Véhicule",
+     "valeur": "FPCI géré par Eternam, structuré en club deal d'une trentaine d'investisseurs privés et institutionnels",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": "value_add",
+    "indices": [
+     "Programme de rénovation et de montée en gamme",
+     "Passage prévu de 3 à 4 étoiles",
+     "Acquisition des murs et du fonds par un FPCI hôtelier en club deal"
+    ],
+    "commentaire": "Les sources ne nomment pas de catégorie de stratégie : « Value-Add » est une hypothèse."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "TendanceHotellerie — communiqué d'Eternam",
+     "titre": "ETERNAM acquiert l'hôtel Moulin Plaza au cœur du 9e arrondissement de Paris",
+     "url": "https://www.tendancehotellerie.fr/articles-breves/communique-de-presse/22762-article/eternam-acquiert-l-hotel-moulin-plaza-au-coeur-du-9eme-arrondissement-de-paris",
+     "date": "2024-09-20",
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral"
+    },
+    {
+     "id": "S2",
+     "editeur": "Hospitality ON",
+     "titre": "Eternam acquiert l'hôtel Moulin Plaza et confie la rénovation et l'exploitation à Honotel",
+     "url": "https://hospitality-on.com/fr/fusionacquisition/eternam-acquiert-lhotel-moulin-plaza-et-confie-la-renovation-et-lexploitation",
+     "date": "2024-09-19",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral"
+    },
+    {
+     "id": "S3",
+     "editeur": "HVS (Hospitality Net)",
+     "titre": "HVS Europe Hotel Transactions Bulletin - Week Ending 20 September 2024",
+     "url": "https://www.hospitalitynet.org/news/4123819/hvs-europe-hotel-transactions-bulletin-week-ending-20-september-2024",
+     "date": "2024-09-24",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral"
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "Les vendeurs ne sont pas nommés par les sources.",
+    "Rôles détaillés par le communiqué : conseil juridique et transactionnel et audit juridique (Belay Avocats), mandat d'acquisition (JLL), audit social (Versant Avocats), audit fiscal et structuration du FPCI (GALM), audit financier (Mazars), audit notarial (N9 Notaires), audit technique (Artélia) ; les vendeurs étaient assistés par l'étude KL."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au mois"
+    ]
+   },
+   "ajoute_le": "2026-12-11",
+   "verifie_le": "2026-12-11",
+   "historique": [
+    {
+     "date": "2026-12-11",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
+  },
+  {
+   "id": "pdm-118",
+   "titre": "La SCPI Allianz Pierre cède deux ensembles de bureaux rue des Sablons (16e) pour 10 M€ net vendeur au total",
+   "resume": "La SCPI Allianz Pierre, gérée par Allianz Immovalor, a cédé le 30 septembre 2026 deux ensembles de bureaux rue des Sablons, dans le 16e arrondissement : 635 m² au 15 pour 5,105 M€ et 545 m² aux 13-15 pour 4,895 M€, prix nets vendeur. Les deux ventes sont présentées séparément par le bulletin, qui ne nomme pas l'acquéreur et ne dit pas s'il s'agit d'un même acheteur.",
+   "date": {
+    "valeur": "2026-09-30",
+    "precision": "jour",
+    "nature": "realisation"
+   },
+   "statut_operation": "realisee",
+   "modalites": [],
+   "classe": "bureaux",
+   "sous_type": "Bureaux",
+   "actif": {
+    "nom": "13-15 rue des Sablons",
+    "adresse": "13-15 rue des Sablons",
+    "commune": "Paris",
+    "arrondissements": [
+     16
+    ],
+    "zone": "paris",
+    "note": "Le bulletin distingue un lot au 15 rue des Sablons (635 m²) et un lot aux 13-15 rue des Sablons (545 m²)."
+   },
+   "acquereurs": [],
+   "vendeurs": [
+    {
+     "nom": "Allianz Pierre",
+     "type": "SCPI",
+     "gestionnaire": "Allianz Immovalor",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "conseils": [],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": 10000000,
+     "statut": "calcule",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Calcul : 5 105 000 € + 4 895 000 € = 10 000 000 €, somme des deux prix de vente nets vendeur publiés."
+    },
+    "surface": {
+     "valeur": 1180,
+     "statut": "calcule",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "m²",
+     "note": "Calcul : 635 m² + 545 m²."
+    },
+    "prix_m2": {
+     "valeur": 8475,
+     "statut": "calcule",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "environ",
+     "unite": "€/m²",
+     "base": "NC",
+     "note": "Calcul : 10 000 000 € ÷ 1 180 m² ≈ 8 475 €/m², net vendeur."
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Lot du 15 rue des Sablons",
+     "valeur": "635 m² de bureaux cédés 5 105 000 € net vendeur (dernière valeur vénale : 5 660 000 € ; plus-value nette : 865 067 €)",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Lot des 13-15 rue des Sablons",
+     "valeur": "545 m² de bureaux cédés 4 895 000 € net vendeur (dernière valeur vénale : 5 400 000 € ; plus-value nette : 3 078 006 €)",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Arbitrage d'une SCPI ; aucune stratégie nommée et acquéreur non connu."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "Allianz Immovalor — bulletin trimestriel d'Allianz Pierre (copie publiée par France SCPI)",
+     "titre": "Allianz Pierre — bulletin trimestriel d'information du 3e trimestre 2026",
+     "url": "https://francescpi.com/scpi-de-rendement/allianz-pierre/bi/allianz-pierre-bulletin-2026-t3.pdf",
+     "date": null,
+     "niveau": "A",
+     "nature": "document_financier",
+     "acces": "integral",
+     "note": "Chiffres arrêtés au 30 septembre 2026."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "L'acquéreur n'est pas précisé par la source.",
+    "Le bulletin indique quatre cessions au trimestre, dont une partielle, sans préciser laquelle."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-11",
+   "verifie_le": "2026-12-11",
+   "historique": [
+    {
+     "date": "2026-12-11",
+     "evenement": "Fiche créée par la veille"
+    }
+   ]
+  },
+  {
+   "id": "pdm-119",
+   "titre": "La SCPI Allianz Pierre cède un commerce de 70 m² au 82 boulevard Raspail (6e) pour 680 000 €",
+   "resume": "La SCPI Allianz Pierre, gérée par Allianz Immovalor, a cédé le 30 septembre 2026 un commerce de 70 m² au 82 boulevard Raspail, dans le 6e arrondissement, pour 680 000 € net vendeur, en deçà de sa dernière valeur vénale de 800 000 €. La vente lui procure une plus-value nette de 270 704 €. L'acquéreur n'est pas précisé.",
+   "date": {
+    "valeur": "2026-09-30",
+    "precision": "jour",
+    "nature": "realisation"
+   },
+   "statut_operation": "realisee",
+   "modalites": [],
+   "classe": "commerces",
+   "sous_type": "Commerce",
+   "actif": {
+    "nom": "82 boulevard Raspail",
+    "adresse": "82 boulevard Raspail",
+    "commune": "Paris",
+    "arrondissements": [
+     6
+    ],
+    "zone": "paris",
+    "note": null
+   },
+   "acquereurs": [],
+   "vendeurs": [
+    {
+     "nom": "Allianz Pierre",
+     "type": "SCPI",
+     "gestionnaire": "Allianz Immovalor",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "conseils": [],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": 680000,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix de vente net vendeur."
+    },
+    "surface": {
+     "valeur": 70,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "m²"
+    },
+    "prix_m2": {
+     "valeur": 9714,
+     "statut": "calcule",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "environ",
+     "unite": "€/m²",
+     "base": "NC",
+     "note": "Calcul : 680 000 € ÷ 70 m² ≈ 9 714 €/m², net vendeur."
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Dernière valeur vénale",
+     "valeur": "800 000 €",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Plus-value nette",
+     "valeur": "270 704 €",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Arbitrage d'une SCPI ; aucune stratégie nommée et acquéreur non connu."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "Allianz Immovalor — bulletin trimestriel d'Allianz Pierre (copie publiée par France SCPI)",
+     "titre": "Allianz Pierre — bulletin trimestriel d'information du 3e trimestre 2026",
+     "url": "https://francescpi.com/scpi-de-rendement/allianz-pierre/bi/allianz-pierre-bulletin-2026-t3.pdf",
+     "date": null,
+     "niveau": "A",
+     "nature": "document_financier",
+     "acces": "integral",
+     "note": "Chiffres arrêtés au 30 septembre 2026."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "L'acquéreur n'est pas précisé par la source.",
+    "Le bulletin indique quatre cessions au trimestre, dont une partielle, sans préciser laquelle."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-11",
+   "verifie_le": "2026-12-11",
+   "historique": [
+    {
+     "date": "2026-12-11",
+     "evenement": "Fiche créée par la veille"
+    }
+   ]
+  },
+  {
+   "id": "pdm-120",
+   "titre": "La SCPI Allianz Pierre cède un commerce de 81 m² au 53 rue de la Paroisse, à Versailles (78), pour 510 000 €",
+   "resume": "La SCPI Allianz Pierre, gérée par Allianz Immovalor, a cédé le 15 septembre 2026 un commerce de 81 m² au 53 rue de la Paroisse, à Versailles, pour 510 000 € net vendeur, pour une dernière valeur vénale de 550 000 €. La vente dégage une plus-value nette de 404 154 €. L'acquéreur n'est pas précisé.",
+   "date": {
+    "valeur": "2026-09-15",
+    "precision": "jour",
+    "nature": "realisation"
+   },
+   "statut_operation": "realisee",
+   "modalites": [],
+   "classe": "commerces",
+   "sous_type": "Commerce",
+   "actif": {
+    "nom": "53 rue de la Paroisse",
+    "adresse": "53 rue de la Paroisse",
+    "commune": "Versailles (78)",
+    "arrondissements": [],
+    "zone": "idf",
+    "note": null
+   },
+   "acquereurs": [],
+   "vendeurs": [
+    {
+     "nom": "Allianz Pierre",
+     "type": "SCPI",
+     "gestionnaire": "Allianz Immovalor",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "conseils": [],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": 510000,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix de vente net vendeur."
+    },
+    "surface": {
+     "valeur": 81,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "m²"
+    },
+    "prix_m2": {
+     "valeur": 6296,
+     "statut": "calcule",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "environ",
+     "unite": "€/m²",
+     "base": "NC",
+     "note": "Calcul : 510 000 € ÷ 81 m² ≈ 6 296 €/m², net vendeur."
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Dernière valeur vénale",
+     "valeur": "550 000 €",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Plus-value nette",
+     "valeur": "404 154 €",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Arbitrage d'une SCPI ; aucune stratégie nommée et acquéreur non connu."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "Allianz Immovalor — bulletin trimestriel d'Allianz Pierre (copie publiée par France SCPI)",
+     "titre": "Allianz Pierre — bulletin trimestriel d'information du 3e trimestre 2026",
+     "url": "https://francescpi.com/scpi-de-rendement/allianz-pierre/bi/allianz-pierre-bulletin-2026-t3.pdf",
+     "date": null,
+     "niveau": "A",
+     "nature": "document_financier",
+     "acces": "integral",
+     "note": "Chiffres arrêtés au 30 septembre 2026."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "L'acquéreur n'est pas précisé par la source.",
+    "Le bulletin indique quatre cessions au trimestre, dont une partielle, sans préciser laquelle."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-11",
+   "verifie_le": "2026-12-11",
+   "historique": [
+    {
+     "date": "2026-12-11",
+     "evenement": "Fiche créée par la veille"
+    }
+   ]
   }
  ],
  "contexte": {
@@ -20388,6 +21293,16 @@
    "a_confirmer": 0,
    "sources_consultees": 13,
    "resume": "Trois opérations ajoutées : la cession par Generali Real Estate du 17-21 rue Saint-Fiacre (2e) à un investisseur privé, celle de l'immeuble The Place, à Montrouge, par GCI à Corum, et l'achat par AEW d'un commerce loué à Five Guys place Joachim-du-Bellay (1er). Aucune autre annonce assez sourcée sur la période."
+  },
+  {
+   "date": "2026-12-11T07:21:53+01:00",
+   "type": "veille_automatique",
+   "statut": "ok",
+   "ajoutees": 5,
+   "mises_a_jour": 2,
+   "a_confirmer": 1,
+   "sources_consultees": 16,
+   "resume": "Cinq opérations ajoutées : la cession du Solly Hotel Paris (3e) par EXTENDAM, trois cessions franciliennes de la SCPI Allianz Pierre (rue des Sablons, boulevard Raspail, Versailles) et, en rattrapage, l'achat en 2024 de l'hôtel Moulin Plaza (9e) par un FPCI géré par Eternam. Les fiches du 22 rue Bayen (acquisition finalisée par MIMCO pour 28 M€) et du 20 rue Tronchet (surface contradictoire, à confirmer) sont mises à jour."
   }
  ]
 }
