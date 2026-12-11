@@ -4,7 +4,7 @@
   "url": "https://geoservices.ign.fr/documentation/services/services-geoplateforme/geocodage",
   "licence": "Licence Ouverte 2.0"
  },
- "maj": "2026-12-09T06:13:07+00:00",
+ "maj": "2026-12-11T06:22:53+00:00",
  "methode": 2,
  "note": "Seules les fiches dont l'adresse est publiée par une source sont géolocalisées ; la première adresse citée est retenue, et seulement si la voie, le numéro et l'arrondissement trouvés correspondent.",
  "fiches": {
@@ -765,6 +765,46 @@
    "motif": "score insuffisant",
    "meilleur": "1 Place du Carrousel 75001 Paris",
    "score": 0.453
+  },
+  "pdm-116": {
+   "requete": "4 rue Salomon de Caus 75003 Paris",
+   "trouve": true,
+   "lat": 48.867508,
+   "lon": 2.353997,
+   "libelle": "4 Rue Salomon de Caus 75003 Paris",
+   "precision": "housenumber",
+   "score": 0.959,
+   "code_insee": "75103"
+  },
+  "pdm-118": {
+   "requete": "13 rue des Sablons Paris",
+   "trouve": true,
+   "lat": 48.865997,
+   "lon": 2.283763,
+   "libelle": "13 Rue des Sablons 75116 Paris",
+   "precision": "housenumber",
+   "score": 0.975,
+   "code_insee": "75116"
+  },
+  "pdm-119": {
+   "requete": "82 boulevard Raspail 75006 Paris",
+   "trouve": true,
+   "lat": 48.847451,
+   "lon": 2.327784,
+   "libelle": "82 Boulevard Raspail 75006 Paris",
+   "precision": "housenumber",
+   "score": 0.973,
+   "code_insee": "75106"
+  },
+  "pdm-120": {
+   "requete": "53 rue de la Paroisse Versailles",
+   "trouve": true,
+   "lat": 48.807003,
+   "lon": 2.130823,
+   "libelle": "53 Rue de la Paroisse 78000 Versailles",
+   "precision": "housenumber",
+   "score": 0.977,
+   "code_insee": "78646"
   }
  }
 }

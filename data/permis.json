@@ -7,7 +7,7 @@
   "maj_source": "2026-12-04T02:24:08.018215+00:00",
   "licence": "Licence Ouverte 2.0"
  },
- "maj": "2026-12-04T05:25:49+00:00",
+ "maj": "2026-12-11T06:24:59+00:00",
  "depuis": "2022-01-01",
  "note": "Autorisations rapprochées par numéro et nom de voie de l'adresse publiée de l'actif ; seuls les demandeurs personnes morales sont nommés.",
  "fiches": {
@@ -456,6 +456,35 @@
     "siren": "852635796"
    }
   ],
+  "pdm-089": [
+   {
+    "type": "PC",
+    "numero": "0920122600007",
+    "date_autorisation": "2026-07-09",
+    "etat": "2",
+    "debut_travaux": null,
+    "achevement": null,
+    "adresse": "36 DU POINT DU JOUR",
+    "code_commune": "92012",
+    "nature_projet": "3",
+    "surfaces": {
+     "SURF_COM_AVANT": 1,
+     "SURF_COM_ISSUE_TRANSFO": 202,
+     "SURF_COM_TRANSFORMEE": 1,
+     "SURF_LOC_AVANT": 7901,
+     "SURF_LOC_CREEE": 575,
+     "SURF_LOC_ISSUE_TRANSFO": 202,
+     "SURF_LOC_DEMOLIE": 396,
+     "SURF_LOC_TRANSFORMEE": 202,
+     "SURF_BUR_AVANT": 7900,
+     "SURF_BUR_CREEE": 575,
+     "SURF_BUR_DEMOLIE": 396,
+     "SURF_BUR_TRANSFORMEE": 201
+    },
+    "demandeur": "BOUYGUES IMMOBILIER",
+    "siren": "562091546"
+   }
+  ],
   "pdm-099": [
    {
     "type": "DP",
@@ -478,6 +507,28 @@
     },
     "demandeur": "MIMCO FENELON PROPCO SCI",
     "siren": "991164310"
+   }
+  ],
+  "pdm-113": [
+   {
+    "type": "DP",
+    "numero": "07510222V0274",
+    "date_autorisation": "2022-11-25",
+    "etat": "2",
+    "debut_travaux": null,
+    "achevement": null,
+    "adresse": "20 RUE SAINT-FIACRE",
+    "code_commune": "75102",
+    "nature_projet": "2",
+    "surfaces": {
+     "SURF_COM_AVANT": 86,
+     "SURF_COM_ISSUE_TRANSFO": 86,
+     "SURF_COM_TRANSFORMEE": 86,
+     "SURF_LOC_AVANT": 86,
+     "SURF_LOC_ISSUE_TRANSFO": 86,
+     "SURF_LOC_TRANSFORMEE": 86,
+     "SURF_HEB_ISSUE_TRANSFO": 86
+    }
    }
   ]
  }
