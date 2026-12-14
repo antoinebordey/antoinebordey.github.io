@@ -1,12 +1,12 @@
 {
  "meta": {
   "nom": "Paris Deal Monitor",
-  "version": 28,
+  "version": 29,
   "schema": 1,
-  "derniere_mise_a_jour": "2026-12-11T07:21:53+01:00",
+  "derniere_mise_a_jour": "2026-12-14T07:13:11+01:00",
   "perimetre": "Transactions publiques à Paris, La Défense et en Île-de-France, depuis janvier 2024",
   "rythme_veille": "Lundi, mercredi et vendredi, vers 7 h 15 (heure de Paris)",
-  "prochain_id": 121
+  "prochain_id": 122
  },
  "transactions": [
   {
@@ -20862,6 +20862,165 @@
      "evenement": "Fiche créée par la veille"
     }
    ]
+  },
+  {
+   "id": "pdm-121",
+   "titre": "Le groupe Galeries Lafayette cède les murs du BHV Marais (4e), à Brookfield selon la presse",
+   "resume": "Le groupe Galeries Lafayette a finalisé le 28 janvier 2026 la vente des murs du grand magasin BHV Marais, dans le 4e arrondissement, à l'investisseur auquel il avait accordé une exclusivité en décembre 2025, sans le nommer. La presse désigne Brookfield Asset Management comme acquéreur et cite un prix d'environ 300 M€. Selon FashionUnited, l'opération comprend aussi les murs du BHV de Parly 2 (Yvelines), la Société des grands magasins restant locataire.",
+   "date": {
+    "valeur": "2026-01-28",
+    "precision": "jour",
+    "nature": "realisation"
+   },
+   "date_publication": "2026-01-28",
+   "statut_operation": "realisee",
+   "modalites": [],
+   "classe": "commerces",
+   "sous_type": "Grand magasin",
+   "actif": {
+    "nom": "BHV Marais",
+    "adresse": null,
+    "commune": "Paris",
+    "arrondissements": [
+     4
+    ],
+    "zone": "paris",
+    "note": "Adresse non reprise par les sources consultées ; arrondissement indiqué par le titre de l'article de CoStar (S4)."
+   },
+   "acquereurs": [
+    {
+     "nom": "Brookfield Asset Management",
+     "type": "Gestionnaire d'actifs",
+     "precision": "Désigné par la presse ; le vendeur ne l'a pas nommé",
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "vendeurs": [
+    {
+     "nom": "Groupe Galeries Lafayette",
+     "type": "Groupe de grands magasins",
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "conseils": [],
+   "financement": [],
+   "autres_intervenants": [
+    {
+     "nom": "Société des grands magasins (SGM)",
+     "role": "Exploitant du grand magasin, locataire des murs au moment de la vente",
+     "sources": [
+      "S2"
+     ]
+    }
+   ],
+   "chiffres": {
+    "montant": {
+     "valeur": 300000000,
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "qualificatif": "environ",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Montant cité par la presse financière ; non communiqué par les parties."
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Périmètre",
+     "valeur": "La vente comprend aussi les murs du BHV de Parly 2 (Yvelines), selon FashionUnited",
+     "statut": "presse",
+     "sources": [
+      "S2"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Aucune stratégie n'est nommée par les sources."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "CB News (dépêche AFP)",
+     "titre": "Les murs du BHV sont vendus",
+     "url": "https://www.cbnews.fr/node/98332",
+     "date": "2026-01-28",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral",
+     "note": "La dépêche cite le communiqué du groupe Galeries Lafayette, qui ne nomme pas l'acquéreur ; Brookfield y est désigné par une source proche du dossier."
+    },
+    {
+     "id": "S2",
+     "editeur": "FashionUnited",
+     "titre": "Brookfield Asset Management acquires BHV Marais",
+     "url": "https://fashionunited.com/news/retail/brookfield-asset-management-acquires-bhv-marais/2026012970298",
+     "date": "2026-01-29",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral"
+    },
+    {
+     "id": "S3",
+     "editeur": "Boursorama (dépêche AFP)",
+     "titre": "Le BHV Marais cédé à un nouvel exploitant qui va arrêter la collaboration avec Shein",
+     "url": "https://www.boursorama.com/actualite-economique/actualites-amp/le-bhv-marais-cede-a-un-nouvel-exploitant-qui-va-arreter-la-collaboration-avec-shein-097bb25f792b79fe67ce5de114f2b291",
+     "date": "2026-06-16",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral",
+     "note": "La dépêche indique que les murs du BHV Marais appartiennent depuis janvier au fonds canadien Brookfield."
+    },
+    {
+     "id": "S4",
+     "editeur": "CoStar",
+     "titre": "Paris 4th arrondissement: the walls of BHV Marais finally sold",
+     "url": "https://www.costar.com/article/1707299731/paris-4th-arrondissement-the-walls-of-bhv-marais-finally-sold",
+     "date": null,
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "extrait",
+     "note": "Article payant : seul le titre a été consulté."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "Le communiqué du groupe Galeries Lafayette, cité par l'AFP, ne nomme pas l'acquéreur ; aucun communiqué de Brookfield n'a été trouvé."
+   ],
+   "publication": {
+    "statut": "a_confirmer",
+    "preuve": "moyen",
+    "motifs": [
+     "Aucune source de niveau A",
+     "Plusieurs sources de presse lues en intégralité",
+     "Acquéreur non confirmé par les parties"
+    ]
+   },
+   "ajoute_le": "2026-12-14",
+   "verifie_le": "2026-12-14",
+   "historique": [
+    {
+     "date": "2026-12-14",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
   }
  ],
  "contexte": {
@@ -21303,6 +21462,16 @@
    "a_confirmer": 1,
    "sources_consultees": 16,
    "resume": "Cinq opérations ajoutées : la cession du Solly Hotel Paris (3e) par EXTENDAM, trois cessions franciliennes de la SCPI Allianz Pierre (rue des Sablons, boulevard Raspail, Versailles) et, en rattrapage, l'achat en 2024 de l'hôtel Moulin Plaza (9e) par un FPCI géré par Eternam. Les fiches du 22 rue Bayen (acquisition finalisée par MIMCO pour 28 M€) et du 20 rue Tronchet (surface contradictoire, à confirmer) sont mises à jour."
+  },
+  {
+   "date": "2026-12-14T07:13:11+01:00",
+   "type": "veille_automatique",
+   "statut": "ok",
+   "ajoutees": 1,
+   "mises_a_jour": 0,
+   "a_confirmer": 1,
+   "sources_consultees": 12,
+   "resume": "Une opération ajoutée en rattrapage : la vente des murs du BHV Marais (4e) par le groupe Galeries Lafayette, finalisée en janvier 2026, à confirmer faute de communiqué nommant l'acquéreur. La promesse en cours à Aubervilliers n'a pas encore de réalisation publiée."
   }
  ]
 }
