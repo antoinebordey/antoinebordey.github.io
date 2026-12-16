@@ -1,9 +1,9 @@
 {
  "meta": {
   "nom": "Paris Deal Monitor",
-  "version": 29,
+  "version": 30,
   "schema": 1,
-  "derniere_mise_a_jour": "2026-12-14T07:13:11+01:00",
+  "derniere_mise_a_jour": "2026-12-16T07:12:54+01:00",
   "perimetre": "Transactions publiques à Paris, La Défense et en Île-de-France, depuis janvier 2024",
   "rythme_veille": "Lundi, mercredi et vendredi, vers 7 h 15 (heure de Paris)",
   "prochain_id": 122
@@ -2333,15 +2333,15 @@
   },
   {
    "id": "pdm-013",
-   "titre": "La SCPI Upêka achète deux commerces parisiens pour près de 7 M€",
-   "resume": "Selon France SCPI, la SCPI Upêka, gérée par Axipit Real Estate Partners (filiale de Catella Aquila IM France), finalise en octobre 2026 l'achat de deux boutiques en pied d'immeuble à Paris, pour environ 7 M€ et près de 450 m², louées à Silvera et John Taylor. L'opération est financée en partie par un emprunt bancaire de près de 3 M€.",
+   "titre": "La SCPI Upêka achète deux commerces parisiens loués à Silvera et John Taylor pour 7 M€ acte en main",
+   "resume": "La SCPI Upêka, gérée par Axipit Real Estate Partners, a finalisé en octobre 2026 l'achat de deux commerces en pied d'immeuble à Paris pour 7 M€ acte en main, selon son bulletin du 3e trimestre. D'après France SCPI, les deux boutiques totalisent près de 450 m² et sont louées à Silvera et à John Taylor ; l'opération est financée en partie par un emprunt bancaire de près de 3 M€. Les adresses et le vendeur ne sont pas publiés.",
    "date": {
     "valeur": "2026-10",
     "precision": "mois",
     "nature": "realisation"
    },
    "date_publication": "2026-10-21",
-   "statut_operation": "en_cours",
+   "statut_operation": "realisee",
    "modalites": [
     "Portefeuille de 2 commerces",
     "Financement bancaire partiel"
@@ -2362,9 +2362,10 @@
      "type": "SCPI",
      "precision": "Gérée par Axipit Real Estate Partners, filiale de Catella Aquila IM France",
      "gestionnaire": "Axipit Real Estate Partners",
-     "statut": "presse",
+     "statut": "communique",
      "sources": [
-      "S1"
+      "S1",
+      "S2"
      ]
     }
    ],
@@ -2375,13 +2376,15 @@
    "chiffres": {
     "montant": {
      "valeur": 7000000,
-     "statut": "presse",
+     "statut": "communique",
      "sources": [
+      "S2",
       "S1"
      ],
      "qualificatif": "environ",
      "unite": "EUR",
-     "base": "NC"
+     "base": "DI",
+     "note": "Montant total des deux commerces, acte en main, selon le bulletin de la SCPI (S2) ; France SCPI indique « environ 7 M€ »."
     },
     "surface": {
      "valeur": 450,
@@ -2396,11 +2399,13 @@
      "valeur": 15556,
      "statut": "calcule",
      "sources": [
+      "S2",
       "S1"
      ],
      "qualificatif": "environ",
      "unite": "€/m²",
-     "note": "Calcul sur valeurs arrondies : ≈ 7 M€ ÷ ≈ 450 m²."
+     "base": "DI",
+     "note": "Calcul sur valeurs arrondies : 7 M€ acte en main ÷ près de 450 m² ≈ 15 556 €/m²."
     }
    },
    "faits": [
@@ -2426,6 +2431,14 @@
      "statut": "presse",
      "sources": [
       "S1"
+     ]
+    },
+    {
+     "libelle": "Comptabilisation",
+     "valeur": "Acquisition finalisée en octobre 2026, après la clôture du trimestre, hors des indicateurs au 30 septembre",
+     "statut": "communique",
+     "sources": [
+      "S2"
      ]
     }
    ],
@@ -2453,23 +2466,42 @@
      "nature": "presse",
      "acces": "integral",
      "note": "Média spécialisé ; le site signale ses articles comme communications publicitaires."
+    },
+    {
+     "id": "S2",
+     "editeur": "Axipit Real Estate Partners — bulletin trimestriel d'Upêka (copie publiée par France SCPI)",
+     "titre": "Upêka — bulletin trimestriel d'information du 3e trimestre 2026",
+     "url": "https://francescpi.com/scpi-de-rendement/upeka/bi/upeka-bulletin-2026-t3.pdf",
+     "date": null,
+     "niveau": "A",
+     "nature": "document_financier",
+     "acces": "integral",
+     "note": "Bulletin valable du 1er octobre au 31 décembre 2026."
     }
    ],
    "contradictions": [],
-   "notes": [],
+   "notes": [
+    "Les adresses, le vendeur et le rendement propre aux deux commerces ne sont pas publiés."
+   ],
    "publication": {
-    "statut": "a_confirmer",
-    "preuve": "faible",
+    "statut": "publie_auto",
+    "preuve": "fort",
     "motifs": [
-     "Une seule source de presse consultée en intégralité"
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au mois"
     ]
    },
    "ajoute_le": "2026-10-25",
-   "verifie_le": "2026-10-25",
+   "verifie_le": "2026-12-16",
    "historique": [
     {
      "date": "2026-10-25",
      "evenement": "Fiche créée lors de l'initialisation de la veille"
+    },
+    {
+     "date": "2026-12-16",
+     "evenement": "Bulletin du 3e trimestre 2026 d'Upêka ajouté : acquisition finalisée en octobre pour 7 M€ acte en main, fiche publiée"
     }
    ]
   },
@@ -18985,8 +19017,8 @@
   },
   {
    "id": "pdm-110",
-   "titre": "Le groupe Fattal achève l'acquisition des murs de l'hôtel Renaissance Paris La Défense (environ 330 chambres) auprès d'Archer Hotel Capital pour 87 M€",
-   "resume": "Fattal Hotel Group a finalisé le 1er décembre 2026 l'achat des murs de l'hôtel Renaissance Paris La Défense, un quatre étoiles d'environ 330 chambres situé cours Valmy face à la Grande Arche, pour 87 M€ selon la presse spécialisée. Le vendeur, Archer Hotel Capital, est un véhicule détenu par GIC et APG qui exploitait l'établissement sous franchise Marriott. L'hôtel doit passer sous l'enseigne Leonardo Royal le 1er janvier 2027, avant une rénovation.",
+   "titre": "Leonardo Hotels (groupe Fattal) achève l'acquisition de l'hôtel Renaissance Paris La Défense (330 chambres) auprès d'Archer Hotel Capital, pour 87 M€ selon la presse",
+   "resume": "Leonardo Hotels, enseigne du groupe Fattal, a confirmé par communiqué avoir repris le 1er décembre 2026 l'ancien hôtel Renaissance Paris La Défense, un quatre étoiles de 330 chambres et suites situé cours Valmy, face à la Grande Arche. Selon la presse spécialisée, l'opération porte sur les murs, pour 87 M€, et le vendeur est Archer Hotel Capital, véhicule de GIC et d'APG qui exploitait l'hôtel sous franchise Marriott. L'établissement deviendra le Leonardo Royal Paris La Défense le 1er janvier 2027, avant la rénovation des chambres et des salles de bains.",
    "date": {
     "valeur": "2026-12-01",
     "precision": "jour",
@@ -19010,14 +19042,17 @@
    },
    "acquereurs": [
     {
-     "nom": "Fattal Hotel Group",
+     "nom": "Leonardo Hotels (Fattal Hotel Group)",
      "type": "Groupe hôtelier",
-     "precision": "Groupe de la marque Leonardo Hotels ; une source attribue le rachat à Leonardo Hotels Central Europe",
-     "statut": "presse",
+     "precision": "Communiqué émis par Leonardo Hotels Central Europe (S5, S6) ; la presse attribue le rachat au groupe Fattal, dont Leonardo est l'enseigne (S3)",
+     "statut": "communique",
      "sources": [
       "S1",
       "S2",
-      "S3"
+      "S3",
+      "S4",
+      "S5",
+      "S6"
      ]
     }
    ],
@@ -19061,15 +19096,18 @@
     },
     "cles": {
      "valeur": 330,
-     "statut": "presse",
+     "statut": "communique",
      "sources": [
+      "S5",
+      "S6",
       "S1",
       "S2",
       "S3",
       "S4"
      ],
-     "qualificatif": "environ",
-     "unite": "chambres"
+     "qualificatif": "exact",
+     "unite": "chambres",
+     "libelle": "Chambres et suites"
     },
     "prix_cle": {
      "valeur": 264000,
@@ -19087,8 +19125,10 @@
     {
      "libelle": "Enseigne future",
      "valeur": "Leonardo Royal Paris La Défense, à partir du 1er janvier 2027",
-     "statut": "presse",
+     "statut": "communique",
      "sources": [
+      "S5",
+      "S6",
       "S1",
       "S4"
      ]
@@ -19116,6 +19156,15 @@
      "statut": "presse",
      "sources": [
       "S4"
+     ]
+    },
+    {
+     "libelle": "Programme de travaux",
+     "valeur": "Rénovation de toutes les salles de bains et modernisation des chambres",
+     "statut": "communique",
+     "sources": [
+      "S5",
+      "S6"
      ]
     }
    ],
@@ -19171,49 +19220,54 @@
      "nature": "presse",
      "acces": "integral",
      "note": "L'article présente alors le rachat comme en cours, sous conditions suspensives."
-    }
-   ],
-   "contradictions": [
+    },
     {
-     "champ": "acquereurs",
-     "libelle": "Entité acquéreuse",
-     "valeurs": [
-      {
-       "valeur": "Fattal Hotel Group",
-       "sources": [
-        "S1",
-        "S2",
-        "S3"
-       ]
-      },
-      {
-       "valeur": "Leonardo Hotels Central Europe",
-       "sources": [
-        "S4"
-       ]
-      }
-     ],
-     "note": "Leonardo Royal est une enseigne du groupe Fattal selon S3 ; les sources ne précisent pas la société signataire."
+     "id": "S5",
+     "editeur": "Leonardo Hotels — communiqué",
+     "titre": "Leonardo Hotels acquires prestigious hotel in the La Défense district of Paris",
+     "url": "https://www.leonardo-hotels.com/press/leonardo-hotels-acquires-prestigious-hotel-in-the-la-defense-district-of-paris",
+     "date": "2026-12-08",
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral",
+     "note": "Communiqué publié à Berlin ; il ne nomme ni le vendeur ni le prix."
+    },
+    {
+     "id": "S6",
+     "editeur": "TendanceHotellerie — communiqué de Leonardo Hotels",
+     "titre": "Leonardo Hotels fait l'acquisition d'un hôtel emblématique à Paris-La Défense",
+     "url": "https://www.tendancehotellerie.fr/articles-breves/communique-de-presse/26311-article/leonardo-hotels-fait-l-acquisition-d-un-hotel-emblematique-a-paris-la-defense",
+     "date": "2026-12-08",
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral",
+     "note": "Version française du communiqué de Leonardo Hotels Central Europe, reprise par le site TendanceHotellerie."
     }
    ],
+   "contradictions": [],
    "notes": [
-    "Aucun communiqué des parties n'a été trouvé ; l'opération est connue par la presse spécialisée."
+    "Le communiqué de Leonardo Hotels (S5, S6) confirme la reprise de l'hôtel le 1er décembre 2026 sans nommer le vendeur ni donner de prix ; le vendeur, le prix et la nature des droits acquis (murs) ne sont connus que par la presse.",
+    "La presse désignait l'acquéreur tantôt comme Fattal Hotel Group (S1 à S3), tantôt comme Leonardo Hotels Central Europe (S4) ; le communiqué, émis par Leonardo Hotels Central Europe, et le rattachement de l'enseigne Leonardo au groupe Fattal (S3) lèvent cette divergence."
    ],
    "publication": {
-    "statut": "a_confirmer",
-    "preuve": "moyen",
+    "statut": "publie_auto",
+    "preuve": "fort",
     "motifs": [
-     "Aucune source de niveau A",
-     "Plusieurs sources de presse concordantes sur le prix et le vendeur",
-     "Contradiction entre sources : entité acquéreuse"
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
     ]
    },
    "ajoute_le": "2026-12-07",
-   "verifie_le": "2026-12-07",
+   "verifie_le": "2026-12-16",
    "historique": [
     {
      "date": "2026-12-07",
      "evenement": "Fiche créée par la veille"
+    },
+    {
+     "date": "2026-12-16",
+     "evenement": "Communiqué de Leonardo Hotels ajouté : reprise confirmée au 1er décembre 2026 (330 chambres) ; divergence sur l'entité acquéreuse levée, fiche publiée"
     }
    ]
   },
@@ -21472,6 +21526,16 @@
    "a_confirmer": 1,
    "sources_consultees": 12,
    "resume": "Une opération ajoutée en rattrapage : la vente des murs du BHV Marais (4e) par le groupe Galeries Lafayette, finalisée en janvier 2026, à confirmer faute de communiqué nommant l'acquéreur. La promesse en cours à Aubervilliers n'a pas encore de réalisation publiée."
+  },
+  {
+   "date": "2026-12-16T07:12:54+01:00",
+   "type": "veille_automatique",
+   "statut": "ok",
+   "ajoutees": 0,
+   "mises_a_jour": 2,
+   "a_confirmer": 0,
+   "sources_consultees": 8,
+   "resume": "Aucune nouvelle opération retenue ; deux fiches passent en publication grâce à des sources de niveau A : l'achat de deux commerces parisiens par la SCPI Upêka (7 M€ acte en main, bulletin trimestriel) et la reprise de l'hôtel Renaissance Paris La Défense par Leonardo Hotels (communiqué du groupe)."
   }
  ]
 }
