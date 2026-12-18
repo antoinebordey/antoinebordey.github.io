@@ -4,7 +4,7 @@
   "url": "https://geoservices.ign.fr/documentation/services/services-geoplateforme/geocodage",
   "licence": "Licence Ouverte 2.0"
  },
- "maj": "2026-12-11T06:22:53+00:00",
+ "maj": "2026-12-18T06:12:44+00:00",
  "methode": 2,
  "note": "Seules les fiches dont l'adresse est publiée par une source sont géolocalisées ; la première adresse citée est retenue, et seulement si la voie, le numéro et l'arrondissement trouvés correspondent.",
  "fiches": {
@@ -805,6 +805,16 @@
    "precision": "housenumber",
    "score": 0.977,
    "code_insee": "78646"
+  },
+  "pdm-122": {
+   "requete": "26 bis rue François-Ier 75008 Paris",
+   "trouve": true,
+   "lat": 48.867724,
+   "lon": 2.305402,
+   "libelle": "26B Rue François Ier 75008 Paris",
+   "precision": "housenumber",
+   "score": 0.721,
+   "code_insee": "75108"
   }
  }
 }
