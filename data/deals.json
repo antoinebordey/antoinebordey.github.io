@@ -1,12 +1,12 @@
 {
  "meta": {
   "nom": "Paris Deal Monitor",
-  "version": 30,
+  "version": 31,
   "schema": 1,
-  "derniere_mise_a_jour": "2026-12-16T07:12:54+01:00",
+  "derniere_mise_a_jour": "2026-12-18T07:11:50+01:00",
   "perimetre": "Transactions publiques à Paris, La Défense et en Île-de-France, depuis janvier 2024",
   "rythme_veille": "Lundi, mercredi et vendredi, vers 7 h 15 (heure de Paris)",
-  "prochain_id": 122
+  "prochain_id": 123
  },
  "transactions": [
   {
@@ -21075,6 +21075,149 @@
      "evenement": "Fiche créée par la veille (rattrapage de la base)"
     }
    ]
+  },
+  {
+   "id": "pdm-122",
+   "titre": "Ardian cède l'immeuble Renaissance, ancien siège d'Europe 1, au 26 bis-32 rue François-Ier (8e)",
+   "resume": "Ardian a finalisé la vente de l'immeuble Renaissance, ancien siège d'Europe 1 situé au 26 bis-32 rue François-Ier, dans le Triangle d'Or, selon l'annonce de son conseil fiscal publiée le 9 juillet 2025. Acquis en mai 2018 par le fonds Ardian Real Estate European Fund I, l'ensemble a été restructuré en bureaux et en commerces de luxe ; ses bureaux sont loués à A&O Shearman et ses commerces notamment à Hauser & Wirth, Issey Miyake et Jaguar Land Rover. L'acquéreur et le prix ne sont pas publiés.",
+   "date": {
+    "valeur": "2025-07-09",
+    "precision": "jour",
+    "nature": "annonce"
+   },
+   "date_publication": "2025-07-09",
+   "statut_operation": "realisee",
+   "modalites": [],
+   "classe": "mixte",
+   "sous_type": "Bureaux et commerces de luxe",
+   "actif": {
+    "nom": "Immeuble Renaissance",
+    "adresse": "26 bis-32 rue François-Ier",
+    "commune": "Paris",
+    "arrondissements": [
+     8
+    ],
+    "zone": "paris_qca",
+    "note": "Arrondissement déduit de l'adresse ; ancien siège d'Europe 1, dans le Triangle d'Or."
+   },
+   "acquereurs": [],
+   "vendeurs": [
+    {
+     "nom": "Ardian Real Estate European Fund I",
+     "type": "Fonds d'investissement",
+     "gestionnaire": "Ardian",
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "conseils": [
+    {
+     "nom": "Arsene",
+     "cote": "vendeur",
+     "role": "Fiscal",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": null,
+     "statut": "nc",
+     "sources": [],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix non communiqué."
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Locataires",
+     "valeur": "A&O Shearman (bureaux), Hauser & Wirth, Issey Miyake et Jaguar Land Rover (commerces)",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Historique",
+     "valeur": "Acquis en mai 2018 par Ardian Real Estate European Fund I, puis restructuré",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Sortie d'Ardian après restructuration de l'immeuble ; l'acquéreur et sa stratégie ne sont pas connus."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "Le Monde du Droit (annonce d'Arsene)",
+     "titre": "Arsene conseille Ardian dans le cadre de la cession de l'immeuble Renaissance",
+     "url": "https://www.lemondedudroit.fr/deals/99879-arsene-conseille-ardian-immeuble-renaissance.html",
+     "date": "2025-07-09",
+     "niveau": "A",
+     "nature": "communique_conseil",
+     "acces": "integral"
+    },
+    {
+     "id": "S2",
+     "editeur": "PE Insights",
+     "titre": "Ardian exits landmark Paris asset following successful repositioning strategy",
+     "url": "https://peinsights.substack.com/p/ardian-exits-landmark-paris-asset",
+     "date": "2025-07-09",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "extrait",
+     "note": "Article en partie payant : seul le début a été consulté."
+    },
+    {
+     "id": "S3",
+     "editeur": "CoStar",
+     "titre": "Ardian sells iconic Renaissance building in Paris's golden triangle",
+     "url": "https://www.costar.com/article/1822564610/ardian-sells-iconic-renaissance-building-in-pariss-golden-triangle",
+     "date": null,
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "extrait",
+     "note": "Article payant : seul le titre a été consulté."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "L'acquéreur, le prix, la surface et la date exacte de l'acte ne sont pas publiés."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-18",
+   "verifie_le": "2026-12-18",
+   "historique": [
+    {
+     "date": "2026-12-18",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
   }
  ],
  "contexte": {
@@ -21536,6 +21679,16 @@
    "a_confirmer": 0,
    "sources_consultees": 8,
    "resume": "Aucune nouvelle opération retenue ; deux fiches passent en publication grâce à des sources de niveau A : l'achat de deux commerces parisiens par la SCPI Upêka (7 M€ acte en main, bulletin trimestriel) et la reprise de l'hôtel Renaissance Paris La Défense par Leonardo Hotels (communiqué du groupe)."
+  },
+  {
+   "date": "2026-12-18T07:11:50+01:00",
+   "type": "veille_automatique",
+   "statut": "ok",
+   "ajoutees": 1,
+   "mises_a_jour": 0,
+   "a_confirmer": 0,
+   "sources_consultees": 7,
+   "resume": "Une opération ajoutée en rattrapage : la cession par Ardian de l'immeuble Renaissance, rue François-Ier (8e), annoncée en juillet 2025 par son conseil. Aucune nouvelle annonce retenue sur la période ; trois pistes anciennes sont écartées car antérieures à 2024."
   }
  ]
 }
