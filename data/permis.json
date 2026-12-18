@@ -7,7 +7,7 @@
   "maj_source": "2026-12-04T02:24:08.018215+00:00",
   "licence": "Licence Ouverte 2.0"
  },
- "maj": "2026-12-11T06:24:59+00:00",
+ "maj": "2026-12-18T10:43:54+00:00",
  "depuis": "2022-01-01",
  "note": "Autorisations rapprochées par numéro et nom de voie de l'adresse publiée de l'actif ; seuls les demandeurs personnes morales sont nommés.",
  "fiches": {
@@ -529,6 +529,30 @@
      "SURF_LOC_TRANSFORMEE": 86,
      "SURF_HEB_ISSUE_TRANSFO": 86
     }
+   }
+  ],
+  "pdm-122": [
+   {
+    "type": "PC",
+    "numero": "07510821V0028",
+    "date_autorisation": "2022-06-15",
+    "etat": "5",
+    "debut_travaux": "2022-11-15",
+    "achevement": null,
+    "adresse": "26 RUE FRANCOIS IER",
+    "code_commune": "75108",
+    "nature_projet": "2",
+    "surfaces": {
+     "SURF_HAB_AVANT": 47,
+     "SURF_COM_ISSUE_TRANSFO": 445,
+     "SURF_LOC_AVANT": 445,
+     "SURF_LOC_ISSUE_TRANSFO": 445,
+     "SURF_LOC_TRANSFORMEE": 445,
+     "SURF_BUR_AVANT": 445,
+     "SURF_BUR_TRANSFORMEE": 445
+    },
+    "demandeur": "SCI PARDES PATRIMOINE",
+    "siren": "447748286"
    }
   ]
  }
