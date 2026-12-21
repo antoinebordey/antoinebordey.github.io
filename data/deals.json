@@ -1,12 +1,12 @@
 {
  "meta": {
   "nom": "Paris Deal Monitor",
-  "version": 31,
+  "version": 32,
   "schema": 1,
-  "derniere_mise_a_jour": "2026-12-18T07:11:50+01:00",
+  "derniere_mise_a_jour": "2026-12-21T07:22:55+01:00",
   "perimetre": "Transactions publiques à Paris, La Défense et en Île-de-France, depuis janvier 2024",
   "rythme_veille": "Lundi, mercredi et vendredi, vers 7 h 15 (heure de Paris)",
-  "prochain_id": 123
+  "prochain_id": 127
  },
  "transactions": [
   {
@@ -19644,7 +19644,8 @@
      "type": "Investisseur privé",
      "statut": "communique",
      "sources": [
-      "S1"
+      "S1",
+      "S3"
      ],
      "anonyme": true
     }
@@ -19655,7 +19656,8 @@
      "type": "Société de gestion",
      "statut": "communique",
      "sources": [
-      "S1"
+      "S1",
+      "S3"
      ]
     }
    ],
@@ -19665,7 +19667,8 @@
      "cote": "acquereur",
      "role": "Juridique",
      "sources": [
-      "S1"
+      "S1",
+      "S3"
      ]
     }
    ],
@@ -19675,7 +19678,8 @@
      "nom": "Financière Saint-James",
      "role": "Accompagnement de l'acquéreur",
      "sources": [
-      "S1"
+      "S1",
+      "S3"
      ]
     }
    ],
@@ -19693,7 +19697,8 @@
      "valeur": 4550,
      "statut": "communique",
      "sources": [
-      "S1"
+      "S1",
+      "S3"
      ],
      "qualificatif": "exact",
      "unite": "m²"
@@ -19702,7 +19707,8 @@
      "valeur": 2,
      "statut": "communique",
      "sources": [
-      "S1"
+      "S1",
+      "S3"
      ],
      "qualificatif": "exact",
      "unite": "locataires"
@@ -19714,7 +19720,8 @@
      "valeur": "3 400 m² de bureaux loués à Spaces et 1 150 m² de commerces loués à Mon Marché, sous baux commerciaux",
      "statut": "communique",
      "sources": [
-      "S1"
+      "S1",
+      "S3"
      ]
     }
    ],
@@ -19748,6 +19755,16 @@
      "nature": "presse",
      "acces": "extrait",
      "note": "Article payant : seul le titre a été consulté."
+    },
+    {
+     "id": "S3",
+     "editeur": "Le Monde du Droit (annonce de CMS Francis Lefebvre)",
+     "titre": "CMS Francis Lefebvre conseille un investisseur privé accompagné par Financière Saint-James",
+     "url": "https://www.lemondedudroit.fr/deals/106974-cms-francis-lefebvre-conseille-un-investisseur-prive-accompagne-par-financiere-saint-james.html",
+     "date": "2026-12-12",
+     "niveau": "A",
+     "nature": "communique_conseil",
+     "acces": "integral"
     }
    ],
    "contradictions": [],
@@ -19765,11 +19782,15 @@
     ]
    },
    "ajoute_le": "2026-12-09",
-   "verifie_le": "2026-12-09",
+   "verifie_le": "2026-12-21",
    "historique": [
     {
      "date": "2026-12-09",
      "evenement": "Fiche créée par la veille"
+    },
+    {
+     "date": "2026-12-21",
+     "evenement": "Annonce du conseil de l'acquéreur reprise par Le Monde du Droit le 12 décembre 2026, ajoutée en source"
     }
    ]
   },
@@ -21218,6 +21239,818 @@
      "evenement": "Fiche créée par la veille (rattrapage de la base)"
     }
    ]
+  },
+  {
+   "id": "pdm-123",
+   "titre": "Le FPCI Perial Suites Value acquiert deux plateaux de bureaux au 17 quai de Grenelle (15e) pour créer des suites hôtelières",
+   "resume": "Le FPCI Perial Suites Value, géré par Perial Asset Management, a finalisé le 15 décembre 2026 sa première acquisition : deux plateaux de bureaux de 529 m² au total, au rez-de-chaussée et au premier étage du 17 quai de Grenelle. Signée sous promesse en septembre, l'opération doit permettre de créer trois unités totalisant 22 suites hôtelières. Le vendeur et le prix ne sont pas publiés ; l'achat est financé par la Socfim.",
+   "date": {
+    "valeur": "2026-12-15",
+    "precision": "jour",
+    "nature": "realisation"
+   },
+   "date_publication": "2026-12-18",
+   "statut_operation": "realisee",
+   "modalites": [
+    "Véhicule : FPCI",
+    "Promesse en septembre 2026, acquisition finalisée le 15 décembre 2026",
+    "Financement bancaire"
+   ],
+   "classe": "bureaux",
+   "sous_type": "Plateaux de bureaux à transformer en suites hôtelières",
+   "actif": {
+    "nom": "Deux plateaux de bureaux du 17 quai de Grenelle",
+    "adresse": "17 quai de Grenelle",
+    "commune": "Paris",
+    "arrondissements": [
+     15
+    ],
+    "zone": "paris",
+    "note": "Lots situés au rez-de-chaussée et au premier étage de l'immeuble."
+   },
+   "acquereurs": [
+    {
+     "nom": "Perial Suites Value",
+     "type": "FPCI",
+     "gestionnaire": "Perial Asset Management",
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "vendeurs": [],
+   "conseils": [],
+   "financement": [
+    {
+     "nom": "Socfim",
+     "role": "Financement",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": null,
+     "statut": "nc",
+     "sources": [],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix non communiqué."
+    },
+    "surface": {
+     "valeur": 529,
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2",
+      "S3"
+     ],
+     "qualificatif": "exact",
+     "unite": "m²",
+     "libelle": "Surface de bureaux acquise"
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Projet",
+     "valeur": "Transformation en trois unités totalisant 22 suites hôtelières, après environ huit mois de travaux ; ouverture prévue au troisième trimestre 2027 (en août 2027 selon S3)",
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "libelle": "État des lots",
+     "valeur": "Plateaux vendus vides de leurs aménagements",
+     "statut": "presse",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Fonds",
+     "valeur": "FPCI d'une durée de six ans, prolongeable deux fois un an ; première acquisition du fonds",
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": "value_add",
+    "indices": [
+     "Bureaux acquis pour être transformés en suites hôtelières",
+     "Stratégie du fonds décrite en quatre étapes : acheter, transformer, exploiter puis vendre"
+    ],
+    "commentaire": "Aucune catégorie nommée par les sources : « Value-Add » est une hypothèse d'analyste, cohérente avec la stratégie de création de valeur décrite pour le fonds."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "Hospitality ON",
+     "titre": "Perial AM lance un fonds pour transformer des bureaux parisiens en résidences de suites hôtelières",
+     "url": "https://hospitality-on.com/fr/investisseurs/perial-am-lance-un-fonds-pour-transformer-des-bureaux-parisiens-en-residences-de",
+     "date": "2026-12-18",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral"
+    },
+    {
+     "id": "S2",
+     "editeur": "La Tribune de l'Hôtellerie",
+     "titre": "Paris : PERIAL transforme des bureaux en trois hôtels",
+     "url": "https://latribunedelhotellerie.com/perial-suites-value-transformation-bureaux-hotels-paris/",
+     "date": "2026-12-18",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral"
+    },
+    {
+     "id": "S3",
+     "editeur": "Hospitality ON",
+     "titre": "Perial AM lance un fonds dédié à la conversion d'immeubles parisiens en suites hôtelières",
+     "url": "https://hospitality-on.com/fr/investisseurs/perial-am-lance-un-fonds-dedie-la-conversion-dimmeubles-parisiens-en-suites",
+     "date": "2026-09-23",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral",
+     "note": "Article sur le lancement du fonds : l'opération du quai de Grenelle y est présentée comme signée sous promesse."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "Le vendeur, le prix et le montant du prêt ne sont pas publiés.",
+    "Aucun communiqué de Perial Asset Management n'a été trouvé : l'opération repose sur la presse spécialisée."
+   ],
+   "publication": {
+    "statut": "a_confirmer",
+    "preuve": "moyen",
+    "motifs": [
+     "Aucune source de niveau A",
+     "Plusieurs sources de presse lues en intégralité",
+     "Opération non confirmée par un communiqué des parties"
+    ]
+   },
+   "ajoute_le": "2026-12-21",
+   "verifie_le": "2026-12-21",
+   "historique": [
+    {
+     "date": "2026-12-21",
+     "evenement": "Fiche créée par la veille"
+    }
+   ]
+  },
+  {
+   "id": "pdm-124",
+   "titre": "Retail Estates signe un accord sous conditions pour acquérir le retail park My Place à Sarcelles (95) pour 53,6 M€",
+   "resume": "La foncière belge cotée Retail Estates a signé le 14 décembre 2026 un accord conditionnel pour acquérir le parc commercial My Place, à Sarcelles, dans le Val-d'Oise. Le parc de 21 cellules, soit 21 656 m² de surface de vente, est loué à 100 %, notamment à Action, Boulanger, Kiabi, La Halle et Electro Depot, pour 3,7 M€ de loyers annuels. Le prix de base de 53,6 M€ peut être porté à 57,6 M€ avec deux compléments ; la réalisation reste soumise à des conditions administratives.",
+   "date": {
+    "valeur": "2026-12-14",
+    "precision": "jour",
+    "nature": "annonce"
+   },
+   "date_publication": "2026-12-15",
+   "statut_operation": "promesse",
+   "modalites": [
+    "Accord sous conditions suspensives administratives",
+    "Compléments de prix possibles",
+    "Financement bancaire"
+   ],
+   "classe": "commerces",
+   "sous_type": "Retail park",
+   "actif": {
+    "nom": "Retail park My Place",
+    "adresse": null,
+    "commune": "Sarcelles (95)",
+    "arrondissements": [],
+    "zone": "idf",
+    "note": "Adresse non communiquée ; parc voisin d'un centre commercial (H&M, Mango, New Yorker)."
+   },
+   "acquereurs": [
+    {
+     "nom": "Retail Estates",
+     "type": "Foncière cotée",
+     "precision": "Société immobilière réglementée belge, cotée à Bruxelles et à Amsterdam",
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "vendeurs": [],
+   "conseils": [],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": 53600000,
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix de base ; il peut atteindre 57,6 M€ avec un complément de prix de 2 M€ et une cellule de 443 m² valorisée environ 2 M€."
+    },
+    "prix_m2": {
+     "valeur": 2475,
+     "statut": "calcule",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "qualificatif": "environ",
+     "unite": "€/m²",
+     "base": "NC",
+     "note": "53 600 000 € (prix de base) / 21 656 m² de surface de vente ≈ 2 475 €/m²."
+    },
+    "surface": {
+     "valeur": 21656,
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "qualificatif": "exact",
+     "unite": "m²",
+     "libelle": "Surface de vente"
+    },
+    "loyer": {
+     "valeur": 3700000,
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "qualificatif": "exact",
+     "unite": "EUR/an",
+     "note": "Loyers contractuels annuels."
+    },
+    "rendement": {
+     "valeur": 6.65,
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "qualificatif": "exact",
+     "unite": "%",
+     "libelle": "Rendement initial brut",
+     "note": "Sur le prix de base ; 6,41 % avec les deux compléments de prix."
+    },
+    "occupation": {
+     "valeur": 100,
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "qualificatif": "exact",
+     "unite": "%"
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Cellules et stationnement",
+     "valeur": "21 cellules commerciales et 446 places de stationnement",
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "libelle": "Enseignes",
+     "valeur": "Action, Boulanger, Kiabi, La Halle et Electro Depot",
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "libelle": "Compléments de prix",
+     "valeur": "2 M€ si, dans les trois ans, le vendeur attire un hypermarché ou plusieurs supermarchés dans le centre commercial voisin ; cellule de 443 m² (environ 2 M€) payable après travaux et location",
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "libelle": "Financement",
+     "valeur": "Emprunts bancaires ; ratio d'endettement pro forma porté à 43,67 % (42,11 % au 30 septembre 2026)",
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Aucune catégorie de stratégie nommée par les sources."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "Idéal Investisseur",
+     "titre": "Retail Estates signe un accord pour acquérir le parc commercial My Place à Sarcelles pour 53,6 M€",
+     "url": "https://www.ideal-investisseur.fr/actions-b/retail-estates-signe-un-accord-pour-acquerir-le-parc-commercial-my-place-a-sarcelles-pour-536-m/31670.html",
+     "date": "2026-12-15",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral",
+     "note": "Article fondé sur le communiqué de Retail Estates, qui n'a pas été consulté directement."
+    },
+    {
+     "id": "S2",
+     "editeur": "Europe Real Estate",
+     "titre": "Retail Estates buys fully let Paris-region retail park for €53.6m",
+     "url": "https://europe-re.com/retail-estates-buys-fully-let-paris-region-retail-park-for-53-6m/74881",
+     "date": "2026-12-15",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral",
+     "note": "Malgré son titre, l'article précise que la réalisation dépend de conditions suspensives administratives."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "Le vendeur n'est pas nommé.",
+    "La réalisation reste soumise à des conditions suspensives administratives ; la date prévue n'est pas publiée.",
+    "Deuxième retail park de Retail Estates en France selon S1, après L'Oseraie à Osny (fiche pdm-126)."
+   ],
+   "publication": {
+    "statut": "a_confirmer",
+    "preuve": "moyen",
+    "motifs": [
+     "Aucune source de niveau A",
+     "Plusieurs sources de presse lues en intégralité",
+     "Communiqué de l'acquéreur non consulté directement"
+    ]
+   },
+   "ajoute_le": "2026-12-21",
+   "verifie_le": "2026-12-21",
+   "historique": [
+    {
+     "date": "2026-12-21",
+     "evenement": "Fiche créée par la veille"
+    }
+   ]
+  },
+  {
+   "id": "pdm-125",
+   "titre": "Redevco acquiert auprès d'un fonds de Tikehau Capital le retail park Pont-de-Pierre, à Garges-lès-Gonesse (95)",
+   "resume": "Redevco a annoncé le 11 juin 2026 l'acquisition, pour son fonds Redevco European Retail Parks, du retail park Pont-de-Pierre, à Garges-lès-Gonesse, détenu depuis 2015 par un fonds géré par Tikehau Capital. Ouvert en 2002, le parc de plus de 32 000 m² SHON sur un terrain de 103 000 m² est loué à 100 %, avec Brico Dépôt pour locomotive. Le prix n'est pas publié ; le financement bancaire de l'acquisition, accordé par Deutsche Pfandbriefbank, a été finalisé en septembre 2026.",
+   "date": {
+    "valeur": "2026-06-11",
+    "precision": "jour",
+    "nature": "annonce"
+   },
+   "date_publication": "2026-06-11",
+   "statut_operation": "realisee",
+   "modalites": [
+    "Acquisition",
+    "Financement bancaire finalisé en septembre 2026"
+   ],
+   "classe": "commerces",
+   "sous_type": "Retail park",
+   "actif": {
+    "nom": "Retail park Pont-de-Pierre",
+    "adresse": null,
+    "commune": "Garges-lès-Gonesse (95)",
+    "arrondissements": [],
+    "zone": "idf",
+    "note": "Adresse non communiquée ; à environ 12 km au nord de Paris."
+   },
+   "acquereurs": [
+    {
+     "nom": "Redevco European Retail Parks",
+     "type": "Fonds d'investissement",
+     "gestionnaire": "Redevco",
+     "precision": "Fonds RERP (Redevco European Retail Parks SCSp)",
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "vendeurs": [
+    {
+     "nom": "Fonds géré par Tikehau Capital",
+     "type": "Fonds d'investissement",
+     "gestionnaire": "Tikehau Investment Management",
+     "precision": "Propriétaire du parc depuis 2015",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "conseils": [
+    {
+     "nom": "Oudot & Associés",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Brun Cessac",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Arcadis",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Mall Partners",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "K&L Gates",
+     "cote": "non_precise",
+     "role": "Conseil du prêteur",
+     "sources": [
+      "S2"
+     ]
+    }
+   ],
+   "financement": [
+    {
+     "nom": "Deutsche Pfandbriefbank (pbb)",
+     "role": "Prêteur",
+     "sources": [
+      "S2"
+     ]
+    }
+   ],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": null,
+     "statut": "nc",
+     "sources": [],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix non communiqué."
+    },
+    "surface": {
+     "valeur": 32000,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "plus_de",
+     "unite": "m²",
+     "libelle": "Surface (SHON)"
+    },
+    "occupation": {
+     "valeur": 100,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "%"
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Terrain et stationnement",
+     "valeur": "Emprise foncière de 103 000 m² ; 1 000 places de stationnement",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Ouverture",
+     "valeur": "2002",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Enseignes",
+     "valeur": "Brico Dépôt (locomotive), Centrakor, Lidl, Action, C&A, Chaussea et Fitness Park",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Travaux annoncés",
+     "valeur": "Modernisation du parking, des espaces verts et de la signalétique ; certifications BREEAM et GRESB visées",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Financement",
+     "valeur": "Prêt de Deutsche Pfandbriefbank finalisé en septembre 2026",
+     "statut": "communique",
+     "sources": [
+      "S2"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Le communiqué décrit un fonds dédié à des retail parks résilients, axés sur les achats du quotidien ; aucune catégorie de stratégie n'est nommée."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "Redevco — communiqué",
+     "titre": "Redevco acquiert le retail park Pont-de-Pierre",
+     "url": "https://www.redevco.com/wp-content/uploads/2026/06/CP-Redevco-acquiert-le-retail-park-Pont-de-Pierre.pdf",
+     "date": "2026-06-11",
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral"
+    },
+    {
+     "id": "S2",
+     "editeur": "Le Monde du Droit (annonce de K&L Gates)",
+     "titre": "K&L Gates conseille Deutsche Pfandbriefbank AG",
+     "url": "https://www.lemondedudroit.fr/deals/106457-k-l-gates-conseille-deutsche-pfandbriefbank-ag-financement-redevco.html",
+     "date": "2026-11-03",
+     "niveau": "A",
+     "nature": "communique_conseil",
+     "acces": "integral",
+     "note": "Annonce du financement de l'acquisition par Redevco d'un retail park à Garges-lès-Gonesse."
+    },
+    {
+     "id": "S3",
+     "editeur": "CoStar",
+     "titre": "Exclusive: the Redevco European Retail Parks fund completes its first acquisition in France",
+     "url": "https://www.costar.com/article/1640414157/exclusive-the-redevco-european-retail-parks-fund-completes-its-first-acquisition-in-france",
+     "date": null,
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "extrait",
+     "note": "Article payant : seul le titre a été consulté."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "Le prix et la date de l'acte ne sont pas publiés.",
+    "Le communiqué ne précise pas le rôle de chacun des conseils de Redevco."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-21",
+   "verifie_le": "2026-12-21",
+   "historique": [
+    {
+     "date": "2026-12-21",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
+  },
+  {
+   "id": "pdm-126",
+   "titre": "Retail Estates acquiert le retail park L'Oseraie à Osny (95), sa première acquisition en France",
+   "resume": "La foncière belge Retail Estates a acquis le retail park L'Oseraie, ouvert en 2019 dans la zone commerciale d'Osny-l'Oseraie, dans le Val-d'Oise, selon l'annonce de son conseil publiée le 2 mai 2026. Le parc d'environ 12 734 m² compte dix cellules entièrement louées, notamment à Action, Gémo, Maxi Zoo, Chaussea, Centrakor et La Halle, pour environ 1,95 M€ de loyers annuels. Retail Estates s'est aussi engagée à acquérir une extension d'environ 2 800 m² à construire ; le vendeur et le prix ne sont pas publiés.",
+   "date": {
+    "valeur": "2026-05-02",
+    "precision": "jour",
+    "nature": "publication"
+   },
+   "date_publication": "2026-05-02",
+   "statut_operation": "realisee",
+   "modalites": [
+    "Acquisition",
+    "Engagement d'acquérir une extension à construire"
+   ],
+   "classe": "commerces",
+   "sous_type": "Retail park",
+   "actif": {
+    "nom": "Retail park L'Oseraie",
+    "adresse": null,
+    "commune": "Osny (95)",
+    "arrondissements": [],
+    "zone": "idf",
+    "note": "Zone d'aménagement concerté d'Osny-l'Oseraie ; adresse non communiquée."
+   },
+   "acquereurs": [
+    {
+     "nom": "Retail Estates",
+     "type": "Foncière cotée",
+     "precision": "Société immobilière réglementée belge",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "vendeurs": [],
+   "conseils": [
+    {
+     "nom": "CMS Francis Lefebvre",
+     "cote": "acquereur",
+     "role": "Juridique et fiscal",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Attal & Associés",
+     "cote": "acquereur",
+     "role": "Notaires",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": null,
+     "statut": "nc",
+     "sources": [],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix non communiqué."
+    },
+    "surface": {
+     "valeur": 12734,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "environ",
+     "unite": "m²"
+    },
+    "loyer": {
+     "valeur": 1950000,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "environ",
+     "unite": "EUR/an",
+     "note": "Loyers contractuels annuels."
+    },
+    "occupation": {
+     "valeur": 100,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "%"
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Cellules",
+     "valeur": "10",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Enseignes",
+     "valeur": "Action, Gémo, Maxi Zoo, Chaussea, Centrakor et La Halle, entre autres",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Ouverture",
+     "valeur": "2019",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Extension",
+     "valeur": "Environ 2 800 m² non encore construits, permis de construire obtenu",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Contexte",
+     "valeur": "Premier investissement de Retail Estates en France",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Aucune catégorie de stratégie nommée par la source."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "Le Monde du Droit (annonce de CMS Francis Lefebvre)",
+     "titre": "CMS Francis Lefebvre conseille Retail Estates dans le cadre de l'acquisition du retail park L'Oseraie situé à Osny (Val-d'Oise)",
+     "url": "https://www.lemondedudroit.fr/deals/104096-cms-francis-lefebvre-conseille-retail-estates-dans-le-cadre-de-lacquisition-du-retail-park-loseraie-situe-a-osny-val-doise.html",
+     "date": "2026-05-02",
+     "niveau": "A",
+     "nature": "communique_conseil",
+     "acces": "integral"
+    },
+    {
+     "id": "S2",
+     "editeur": "Idéal Investisseur",
+     "titre": "Retail Estates signe un accord pour acquérir le parc commercial My Place à Sarcelles pour 53,6 M€",
+     "url": "https://www.ideal-investisseur.fr/actions-b/retail-estates-signe-un-accord-pour-acquerir-le-parc-commercial-my-place-a-sarcelles-pour-536-m/31670.html",
+     "date": "2026-12-15",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral",
+     "note": "Article sur l'opération de Sarcelles, qui situe en avril 2026 la première acquisition française de Retail Estates."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "Le vendeur, le prix et la date de l'acte ne sont pas publiés ; S2 situe l'acquisition en avril 2026.",
+    "Retail Estates a ensuite signé un accord pour le retail park My Place à Sarcelles (fiche pdm-124)."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-21",
+   "verifie_le": "2026-12-21",
+   "historique": [
+    {
+     "date": "2026-12-21",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
   }
  ],
  "contexte": {
@@ -21689,6 +22522,16 @@
    "a_confirmer": 0,
    "sources_consultees": 7,
    "resume": "Une opération ajoutée en rattrapage : la cession par Ardian de l'immeuble Renaissance, rue François-Ier (8e), annoncée en juillet 2025 par son conseil. Aucune nouvelle annonce retenue sur la période ; trois pistes anciennes sont écartées car antérieures à 2024."
+  },
+  {
+   "date": "2026-12-21T07:22:55+01:00",
+   "type": "veille_automatique",
+   "statut": "ok",
+   "ajoutees": 4,
+   "mises_a_jour": 1,
+   "a_confirmer": 2,
+   "sources_consultees": 23,
+   "resume": "Quatre opérations ajoutées : la première acquisition du FPCI Perial Suites Value au 17 quai de Grenelle (15e) et l'accord de Retail Estates sur le retail park My Place à Sarcelles (53,6 M€), toutes deux à confirmer, puis, en rattrapage, les retail parks Pont-de-Pierre à Garges-lès-Gonesse (Redevco) et L'Oseraie à Osny (Retail Estates). La fiche du 17-21 rue Saint-Fiacre reçoit une nouvelle source ; trois pistes anciennes sont traitées."
   }
  ]
 }
