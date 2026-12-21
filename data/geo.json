@@ -4,7 +4,7 @@
   "url": "https://geoservices.ign.fr/documentation/services/services-geoplateforme/geocodage",
   "licence": "Licence Ouverte 2.0"
  },
- "maj": "2026-12-18T06:12:44+00:00",
+ "maj": "2026-12-21T06:24:05+00:00",
  "methode": 2,
  "note": "Seules les fiches dont l'adresse est publiée par une source sont géolocalisées ; la première adresse citée est retenue, et seulement si la voie, le numéro et l'arrondissement trouvés correspondent.",
  "fiches": {
@@ -815,6 +815,16 @@
    "precision": "housenumber",
    "score": 0.721,
    "code_insee": "75108"
+  },
+  "pdm-123": {
+   "requete": "17 quai de Grenelle 75015 Paris",
+   "trouve": true,
+   "lat": 48.85348,
+   "lon": 2.287544,
+   "libelle": "17 Quai de Grenelle 75015 Paris",
+   "precision": "housenumber",
+   "score": 0.98,
+   "code_insee": "75115"
   }
  }
 }
