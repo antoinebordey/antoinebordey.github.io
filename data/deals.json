@@ -1,12 +1,12 @@
 {
  "meta": {
   "nom": "Paris Deal Monitor",
-  "version": 32,
+  "version": 33,
   "schema": 1,
-  "derniere_mise_a_jour": "2026-12-21T07:22:55+01:00",
+  "derniere_mise_a_jour": "2026-12-23T07:17:01+01:00",
   "perimetre": "Transactions publiques à Paris, La Défense et en Île-de-France, depuis janvier 2024",
   "rythme_veille": "Lundi, mercredi et vendredi, vers 7 h 15 (heure de Paris)",
-  "prochain_id": 127
+  "prochain_id": 129
  },
  "transactions": [
   {
@@ -22051,6 +22051,312 @@
      "evenement": "Fiche créée par la veille (rattrapage de la base)"
     }
    ]
+  },
+  {
+   "id": "pdm-127",
+   "titre": "EXTENDAM et son partenaire Valotel cèdent le Mercure Paris Alésia, hôtel 4★ de 91 chambres (14e)",
+   "resume": "EXTENDAM a annoncé le 22 décembre 2026 la cession du Mercure Paris Alésia, un hôtel 4★ de 91 chambres situé boulevard Brune, près de la porte d'Orléans. Acquis en 2022 au travers d'une PME hôtelière avec son partenaire Valotel, l'établissement avait ensuite fait l'objet d'un remembrement des murs et du fonds de commerce. Ni l'acquéreur ni le prix ne sont publiés ; EXTENDAM fait seulement état d'un TRI supérieur à ses objectifs initiaux.",
+   "date": {
+    "valeur": "2026-12-22",
+    "precision": "jour",
+    "nature": "annonce"
+   },
+   "date_publication": "2026-12-22",
+   "statut_operation": "realisee",
+   "modalites": [],
+   "classe": "hotellerie",
+   "sous_type": "Hôtel 4★ (91 chambres)",
+   "actif": {
+    "nom": "Mercure Paris Alésia",
+    "adresse": "boulevard Brune",
+    "commune": "Paris",
+    "arrondissements": [
+     14
+    ],
+    "zone": "paris",
+    "note": "Numéro non communiqué ; près de la porte d'Orléans."
+   },
+   "acquereurs": [],
+   "vendeurs": [
+    {
+     "nom": "EXTENDAM",
+     "type": "Société de gestion",
+     "precision": "Capital-investissement hôtelier ; hôtel détenu au travers d'une PME hôtelière avec Valotel",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "Valotel",
+     "type": "Partenaire hôtelier",
+     "precision": "Partenaire d'EXTENDAM dans la PME hôtelière propriétaire",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "conseils": [],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": null,
+     "statut": "nc",
+     "sources": [],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix non communiqué."
+    },
+    "cles": {
+     "valeur": 91,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "chambres"
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Classement",
+     "valeur": "4 étoiles",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Historique",
+     "valeur": "Entièrement rénové en 2014 lors de son passage sous l'enseigne Mercure ; acquis en 2022 au travers d'une PME hôtelière avec Valotel, puis remembrement des murs et du fonds de commerce",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Performance annoncée",
+     "valeur": "TRI supérieur aux objectifs initiaux, sans chiffre publié",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Sortie d'un investisseur en capital-investissement hôtelier après remembrement des murs et du fonds ; l'acquéreur et sa stratégie ne sont pas connus."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "Le 10 Minutes Hôtelier — communiqué d'EXTENDAM",
+     "titre": "EXTENDAM et Valotel cèdent le Mercure Paris Alésia, hôtel 4 étoiles de 91 chambres acquis en 2022 dans le 14e",
+     "url": "https://10minhotel.com/blog/2026/12/22/extendam-cede-mercure-paris-alesia-valotel/",
+     "date": "2026-12-22",
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral",
+     "note": "Communiqué publié tel que transmis par la société."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "L'acquéreur et le prix ne sont pas communiqués.",
+    "Le communiqué ne précise pas si la cession porte sur les murs, sur le fonds ou sur les titres de la société propriétaire."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-23",
+   "verifie_le": "2026-12-23",
+   "historique": [
+    {
+     "date": "2026-12-23",
+     "evenement": "Fiche créée par la veille"
+    }
+   ]
+  },
+  {
+   "id": "pdm-128",
+   "titre": "La SCI Territoires Avenir (Arkéa REIM) acquiert un immeuble résidentiel de vingt appartements rue Jean-Richepin (16e)",
+   "resume": "Arkéa REIM a annoncé le 26 mars 2024 l'acquisition, pour la SCI Territoires Avenir, d'un immeuble résidentiel post-haussmannien de plus de 2 600 m² situé rue Jean-Richepin. Construit en 1913, l'immeuble compte vingt appartements et constitue le premier actif résidentiel du véhicule. Le gestionnaire prévoit de relouer les logements vacants et d'embellir les parties communes, dans l'optique d'une détention à long terme ; le vendeur et le prix ne sont pas publiés.",
+   "date": {
+    "valeur": "2024-03-26",
+    "precision": "jour",
+    "nature": "annonce"
+   },
+   "date_publication": "2024-03-26",
+   "statut_operation": "realisee",
+   "modalites": [],
+   "classe": "residentiel",
+   "sous_type": "Immeuble résidentiel (20 appartements)",
+   "actif": {
+    "nom": "Immeuble de la rue Jean-Richepin",
+    "adresse": "rue Jean-Richepin",
+    "commune": "Paris",
+    "arrondissements": [
+     16
+    ],
+    "zone": "paris",
+    "note": "Numéro non communiqué ; immeuble post-haussmannien construit en 1913."
+   },
+   "acquereurs": [
+    {
+     "nom": "SCI Territoires Avenir",
+     "type": "SCI",
+     "gestionnaire": "Arkéa REIM",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "vendeurs": [],
+   "conseils": [
+    {
+     "nom": "R&D Notaires",
+     "cote": "acquereur",
+     "role": "Notaires",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "nom": "LPA-CGR",
+     "cote": "acquereur",
+     "role": "Juridique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "financement": [],
+   "autres_intervenants": [
+    {
+     "nom": "Onata",
+     "role": "Conseil technique de l'acquéreur",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "chiffres": {
+    "montant": {
+     "valeur": null,
+     "statut": "nc",
+     "sources": [],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix non communiqué."
+    },
+    "surface": {
+     "valeur": 2600,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "plus_de",
+     "unite": "m²"
+    },
+    "logements": {
+     "valeur": 20,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": null,
+     "libelle": "Appartements"
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Construction",
+     "valeur": "1913, style post-haussmannien",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Plan d'affaires",
+     "valeur": "Relocation immédiate des appartements vacants et embellissement des parties communes, pour une détention à long terme",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Contexte",
+     "valeur": "Premier actif résidentiel de la SCI Territoires Avenir",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": "core_plus",
+    "indices": [
+     "Relocation des appartements vacants et embellissement des parties communes annoncés",
+     "Programme de valorisation présenté par le gestionnaire pour une détention à long terme"
+    ],
+    "commentaire": "Aucune catégorie nommée par la source : « Core+ » est une hypothèse d'analyste."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "Club Patrimoine — contenu partenaire d'Arkéa REIM",
+     "titre": "Arkéa REIM : un premier actif résidentiel pour la SCI Territoires Avenir !",
+     "url": "https://www.clubpatrimoine.com/contenus/arkea-reim-premier-actif-residentiel-sci-territoires-avenir",
+     "date": "2024-03-26",
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral",
+     "note": "Texte publié par Arkéa REIM dans l'espace partenaires du site, avec un lien vers le communiqué de la société."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "Le vendeur, le prix et la date de l'acte ne sont pas publiés ; l'immeuble est présenté comme « récemment acquis »."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-23",
+   "verifie_le": "2026-12-23",
+   "historique": [
+    {
+     "date": "2026-12-23",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
   }
  ],
  "contexte": {
@@ -22532,6 +22838,16 @@
    "a_confirmer": 2,
    "sources_consultees": 23,
    "resume": "Quatre opérations ajoutées : la première acquisition du FPCI Perial Suites Value au 17 quai de Grenelle (15e) et l'accord de Retail Estates sur le retail park My Place à Sarcelles (53,6 M€), toutes deux à confirmer, puis, en rattrapage, les retail parks Pont-de-Pierre à Garges-lès-Gonesse (Redevco) et L'Oseraie à Osny (Retail Estates). La fiche du 17-21 rue Saint-Fiacre reçoit une nouvelle source ; trois pistes anciennes sont traitées."
+  },
+  {
+   "date": "2026-12-23T07:17:01+01:00",
+   "type": "veille_automatique",
+   "statut": "ok",
+   "ajoutees": 2,
+   "mises_a_jour": 0,
+   "a_confirmer": 0,
+   "sources_consultees": 13,
+   "resume": "Deux opérations ajoutées : la cession par EXTENDAM et Valotel du Mercure Paris Alésia (14e), annoncée le 22 décembre, et, en rattrapage, l'achat par la SCI Territoires Avenir d'un immeuble résidentiel rue Jean-Richepin (16e) en mars 2024. Deux pistes anciennes sont écartées car antérieures à 2024."
   }
  ]
 }
