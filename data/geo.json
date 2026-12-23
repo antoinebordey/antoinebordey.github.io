@@ -4,7 +4,7 @@
   "url": "https://geoservices.ign.fr/documentation/services/services-geoplateforme/geocodage",
   "licence": "Licence Ouverte 2.0"
  },
- "maj": "2026-12-21T06:24:05+00:00",
+ "maj": "2026-12-23T06:17:54+00:00",
  "methode": 2,
  "note": "Seules les fiches dont l'adresse est publiée par une source sont géolocalisées ; la première adresse citée est retenue, et seulement si la voie, le numéro et l'arrondissement trouvés correspondent.",
  "fiches": {
@@ -825,6 +825,26 @@
    "precision": "housenumber",
    "score": 0.98,
    "code_insee": "75115"
+  },
+  "pdm-127": {
+   "requete": "boulevard Brune 75014 Paris",
+   "trouve": true,
+   "lat": 48.82556,
+   "lon": 2.315334,
+   "libelle": "Boulevard Brune 75014 Paris",
+   "precision": "street",
+   "score": 0.981,
+   "code_insee": "75114"
+  },
+  "pdm-128": {
+   "requete": "rue Jean-Richepin Paris",
+   "trouve": true,
+   "lat": 48.861557,
+   "lon": 2.274428,
+   "libelle": "Rue Jean Richepin 75116 Paris",
+   "precision": "street",
+   "score": 0.972,
+   "code_insee": "75116"
   }
  }
 }
