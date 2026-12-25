@@ -2,8 +2,8 @@
  "modules": {
   "taux": {
    "statut": "ok",
-   "derniere_tentative": "2026-12-19T10:10:32+00:00",
-   "derniere_reussite": "2026-12-19T10:10:36+00:00",
+   "derniere_tentative": "2026-12-25T11:39:35+00:00",
+   "derniere_reussite": "2026-12-25T11:39:39+00:00",
    "resultat": {
     "points": 143,
     "dernier": {
@@ -82,8 +82,8 @@
    "erreur": null
   },
   "permis": {
-   "statut": "ok",
-   "derniere_tentative": "2026-12-18T10:39:29+00:00",
+   "statut": "erreur",
+   "derniere_tentative": "2026-12-25T11:39:39+00:00",
    "derniere_reussite": "2026-12-18T10:43:54+00:00",
    "resultat": {
     "lignes_lues": 802474,
@@ -267,9 +267,9 @@
      "Note de présentation de la base ouverte Sitadel [pdf]"
     ]
    },
-   "erreur": null
+   "erreur": "HTTPError: HTTP Error 400: Bad Request"
   }
  },
- "maj": "2026-12-25T06:18:59+00:00",
+ "maj": "2026-12-25T11:39:40+00:00",
  "note": "État des mises à jour automatiques des bases publiques du site."
 }
