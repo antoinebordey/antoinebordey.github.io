@@ -1,9 +1,9 @@
 {
  "meta": {
   "nom": "Paris Deal Monitor",
-  "version": 34,
+  "version": 35,
   "schema": 1,
-  "derniere_mise_a_jour": "2026-12-25T07:17:54+01:00",
+  "derniere_mise_a_jour": "2026-12-25T07:25:43+01:00",
   "perimetre": "Transactions publiques à Paris, La Défense et en Île-de-France, depuis janvier 2024",
   "rythme_veille": "Lundi, mercredi et vendredi, vers 7 h 15 (heure de Paris)",
   "prochain_id": 132
@@ -21372,6 +21372,14 @@
      "sources": [
       "S4"
      ]
+    },
+    {
+     "libelle": "Objectif du fonds",
+     "valeur": "TRI net cible de 11 %, non garanti",
+     "statut": "communique",
+     "sources": [
+      "S4"
+     ]
     }
    ],
    "strategie": {
@@ -21384,7 +21392,8 @@
     "hypothese": null,
     "indices": [
      "Bureaux acquis pour être transformés en suites hôtelières",
-     "Stratégie du fonds décrite en quatre étapes : acheter, transformer, exploiter puis vendre"
+     "Calendrier annoncé : huit mois de travaux, douze mois d'exploitation, puis cession en bloc des murs et du fonds",
+     "Objectif de TRI net de 11 %, non garanti"
     ],
     "commentaire": "Stratégie confirmée au niveau du véhicule : le communiqué présente Perial Suites Value comme un FPCI « Value-add »."
    },
@@ -21455,6 +21464,10 @@
     {
      "date": "2026-12-25",
      "evenement": "Communiqué de Perial Asset Management ajouté (repris par le Journal des Palaces le 21 décembre 2026) : acquéreur confirmé, stratégie Value-Add confirmée, fiche publiée"
+    },
+    {
+     "date": "2026-12-25",
+     "evenement": "Relecture du communiqué : objectif de rendement du fonds ajouté"
     }
    ]
   },
@@ -22407,7 +22420,7 @@
   {
    "id": "pdm-129",
    "titre": "Tishman Speyer acquiert auprès de MEAG l'immeuble de bureaux du 54 rue de Londres (8e), loué à IWG (Spaces)",
-   "resume": "Tishman Speyer a acquis auprès de MEAG, filiale d'investissement de Munich Re, l'immeuble de bureaux du 54 rue de Londres, dans le 8e arrondissement, selon la presse du 5 décembre 2025. Rénové en 2018, l'immeuble de six étages et de 4 622 m² est entièrement loué au groupe IWG sous l'enseigne Spaces. MEAG le détenait depuis plus de vingt ans ; le prix n'a pas été publié.",
+   "resume": "Tishman Speyer a acquis auprès de MEAG, filiale d'investissement de Munich Re, l'immeuble de bureaux du 54 rue de Londres, dans le 8e arrondissement, selon la presse du 5 décembre 2025. D'après le communiqué de Tishman Speyer, l'achat a été réalisé pour un nouveau mandat de gestion dédié d'un investisseur institutionnel allemand. Rénové en 2018, l'immeuble de six étages et de 4 622 m² est entièrement loué au groupe IWG sous l'enseigne Spaces. MEAG le détenait depuis plus de vingt ans ; le prix n'a pas été publié.",
    "date": {
     "valeur": "2025-12-05",
     "precision": "jour",
@@ -22436,7 +22449,8 @@
      "sources": [
       "S1",
       "S2"
-     ]
+     ],
+     "precision": "Acquisition pour un nouveau mandat de gestion dédié d'un investisseur institutionnel allemand, non nommé"
     }
    ],
    "vendeurs": [
@@ -22446,8 +22460,7 @@
      "precision": "Filiale d'investissement de Munich Re",
      "statut": "presse",
      "sources": [
-      "S2",
-      "S3"
+      "S2"
      ]
     }
    ],
@@ -22470,7 +22483,7 @@
      ]
     },
     {
-     "nom": "De Pardieu",
+     "nom": "De Pardieu Brocas Maffei",
      "cote": "acquereur",
      "role": null,
      "sources": [
@@ -22568,14 +22581,17 @@
     "niveau": null,
     "citation": null,
     "sources": [],
-    "hypothese": null,
-    "indices": [],
-    "commentaire": "Le dossier de vente était présenté avec un profil core/core+ (S3) ; le véhicule acquéreur et sa stratégie ne sont pas précisés."
+    "hypothese": "core_plus",
+    "indices": [
+     "Immeuble entièrement rénové en 2018 et loué en totalité à un seul preneur (IWG, enseigne Spaces)",
+     "Mandat acquéreur orienté vers des bureaux core-plus et value-add en Europe hors Allemagne, selon l'extrait lu du communiqué"
+    ],
+    "commentaire": "Le communiqué décrit la stratégie du mandat (bureaux core-plus et value-add) sans classer cette acquisition : « Core+ » est une hypothèse d'analyste."
    },
    "sources": [
     {
      "id": "S1",
-     "editeur": "IREI Newsline — communiqué de Tishman Speyer",
+     "editeur": "IREI — communiqué de Tishman Speyer",
      "titre": "Tishman Speyer acquires prime property in Paris",
      "url": "https://irei.com/?p=667035",
      "date": "2025-12-09",
@@ -22604,12 +22620,12 @@
      "niveau": "B",
      "nature": "presse",
      "acces": "extrait",
-     "note": "Article payant : seuls le titre et le chapô ont été consultés."
+     "note": "Article payant : seul le titre a été consulté."
     }
    ],
    "contradictions": [],
    "notes": [
-    "Le prix et le véhicule acquéreur ne sont pas publiés.",
+    "Le prix n'est pas publié ; l'investisseur institutionnel allemand pour lequel le mandat a été créé n'est pas nommé.",
     "Le communiqué de Tishman Speyer n'a été lu qu'en partie, l'article qui le reproduit étant réservé aux abonnés."
    ],
    "publication": {
@@ -22627,6 +22643,10 @@
     {
      "date": "2026-12-25",
      "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    },
+    {
+     "date": "2026-12-25",
+     "evenement": "Relecture des sources : mandat acquéreur décrit, nom complet du cabinet De Pardieu Brocas Maffei rétabli, mention non attestée retirée"
     }
    ]
   },
@@ -22697,7 +22717,8 @@
      "valeur": 1662,
      "statut": "communique",
      "sources": [
-      "S1"
+      "S1",
+      "S3"
      ],
      "qualificatif": "exact",
      "unite": "m²"
@@ -22735,18 +22756,27 @@
    "faits": [
     {
      "libelle": "Locataire",
-     "valeur": "Polypal France, bail ferme de 15 ans signé dans le cadre d'une cession-bail",
+     "valeur": "Polypal France, spécialiste des racks pour entrepôts logistiques, présent sur le site depuis sa construction en 1989 ; bail ferme de 15 ans signé dans le cadre d'une cession-bail",
      "statut": "communique",
      "sources": [
-      "S1"
+      "S1",
+      "S2"
      ]
     },
     {
      "libelle": "Contexte",
-     "valeur": "Retour de la SCPI sur le marché français, qui ne représentait alors que 7 % de son patrimoine",
+     "valeur": "Acquisition présentée comme le retour de la SCPI sur le marché français",
      "statut": "presse",
      "sources": [
       "S2"
+     ]
+    },
+    {
+     "libelle": "Rendement",
+     "valeur": "Taux acte en main de 8,46 % sur les six premières années",
+     "statut": "presse",
+     "sources": [
+      "S3"
      ]
     }
    ],
@@ -22766,23 +22796,24 @@
     {
      "id": "S1",
      "editeur": "Edmond de Rothschild REIM — bulletin trimestriel de la SCPI Edmond de Rothschild Europa (copie publiée par Fortuny Conseil)",
-     "titre": "Bulletin d'information du 1er trimestre 2026",
+     "titre": "Bulletin d'information n° 8 – 1er trimestre 2026",
      "url": "https://access.fortunyconseil.fr/api/v1/SCPI/files/bulletintrimestrielt12026_f80a878049f911f1975281f5c073fb98.pdf",
      "date": null,
      "niveau": "A",
      "nature": "document_financier",
      "acces": "integral",
-     "note": "Bulletin du 1er trimestre 2026 (situation au 31 mars 2026), valable du 1er avril au 30 juin 2026."
+     "note": "Bulletin du 1er trimestre 2026, valable du 1er avril au 30 juin 2026."
     },
     {
      "id": "S2",
      "editeur": "France SCPI",
      "titre": "La SCPI EdR Europa acquiert un actif à Grigny",
      "url": "https://francescpi.com/scpi/actualites-scpi/la-scpi-edr-europa-acquiert-un-actif-a-grigny-2026",
-     "date": null,
+     "date": "2026-04-07",
      "niveau": "B",
      "nature": "presse",
-     "acces": "extrait"
+     "acces": "extrait",
+     "note": "Date de mise à jour affichée par la page."
     },
     {
      "id": "S3",
@@ -22792,7 +22823,8 @@
      "date": "2026-04-03",
      "niveau": "B",
      "nature": "presse",
-     "acces": "extrait"
+     "acces": "extrait",
+     "note": "Date de mise à jour affichée par la page."
     }
    ],
    "contradictions": [
@@ -22819,7 +22851,7 @@
    ],
    "notes": [
     "Le vendeur n'est pas nommé ; le bulletin présente l'opération comme une cession-bail.",
-    "La presse arrondit la surface à près de 1 600 m²."
+    "France SCPI (S2) indique une surface de près de 1 600 m² ; le bulletin (S1) et MeilleureSCPI (S3) donnent 1 662 m²."
    ],
    "publication": {
     "statut": "a_confirmer",
@@ -22836,13 +22868,17 @@
     {
      "date": "2026-12-25",
      "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    },
+    {
+     "date": "2026-12-25",
+     "evenement": "Relecture des sources : locataire, rendement annoncé et dates des articles précisés"
     }
    ]
   },
   {
    "id": "pdm-131",
    "titre": "La SCPI NCap Régions acquiert un commerce de 698 m² loué à Roche Bobois à Montigny-lès-Cormeilles (95)",
-   "resume": "Norma Capital a acquis le 2 juin 2026, pour la SCPI NCap Régions, un local commercial de 698 m² situé dans la zone commerciale de la Patte d'Oie d'Herblay, à Montigny-lès-Cormeilles, dans le Val-d'Oise. L'actif est loué à l'enseigne d'ameublement Roche Bobois. Le prix s'élève à 1,7 M€ acte en main selon le bulletin trimestriel de la SCPI ; une promesse avait été signée le 5 mars 2026.",
+   "resume": "Norma Capital a acquis le 2 juin 2026, pour la SCPI NCap Régions, un local commercial de 698 m² situé dans la zone commerciale de la Patte d'Oie d'Herblay, à Montigny-lès-Cormeilles, dans le Val-d'Oise. L'actif est loué à l'enseigne d'ameublement Roche Bobois. Le prix s'élève à 1,7 M€ acte en main selon le bulletin trimestriel de la SCPI ; une promesse portant sur 686 m² selon la presse avait été signée le 5 mars 2026.",
    "date": {
     "valeur": "2026-06-02",
     "precision": "jour",
@@ -22927,7 +22963,7 @@
     },
     {
      "libelle": "Promesse",
-     "valeur": "Promesse d'acquisition signée le 5 mars 2026",
+     "valeur": "Promesse d'acquisition signée le 5 mars 2026, portant sur 686 m² selon S4",
      "statut": "presse",
      "sources": [
       "S4"
@@ -22958,12 +22994,13 @@
     {
      "id": "S2",
      "editeur": "La Centrale des SCPI",
-     "titre": "SCPI NCap Régions : fiche et actualité",
+     "titre": "SCPI NCAP REGIONS",
      "url": "https://www.centraledesscpi.com/article/avis-sur-scpi-vendome-regions",
-     "date": null,
+     "date": "2026-09-01",
      "niveau": "B",
      "nature": "presse",
-     "acces": "extrait"
+     "acces": "extrait",
+     "note": "Date de mise à jour affichée par la page."
     },
     {
      "id": "S3",
@@ -22980,23 +23017,44 @@
      "editeur": "France SCPI",
      "titre": "Près de 30 M€ investis en France pour NCap Régions",
      "url": "https://francescpi.com/scpi/actualites-scpi/ncap-regions-bulletin-1er-trimestre-2026",
-     "date": null,
+     "date": "2026-06-04",
      "niveau": "B",
      "nature": "presse",
      "acces": "extrait",
-     "note": "Synthèse du bulletin du 1er trimestre 2026."
+     "note": "Synthèse du bulletin du 1er trimestre 2026 ; date de mise à jour affichée par la page."
     }
    ],
-   "contradictions": [],
+   "contradictions": [
+    {
+     "champ": "surface",
+     "libelle": "Surface",
+     "valeurs": [
+      {
+       "valeur": "698 m² pour l'acquisition réalisée",
+       "sources": [
+        "S1",
+        "S2"
+       ]
+      },
+      {
+       "valeur": "686 m² au stade de la promesse",
+       "sources": [
+        "S4"
+       ]
+      }
+     ],
+     "note": "S4 décrit la promesse signée en mars 2026 ; le bulletin du 2e trimestre, source de niveau A, donne 698 m² pour l'acquisition réalisée."
+    }
+   ],
    "notes": [
     "Le vendeur n'est pas nommé."
    ],
    "publication": {
-    "statut": "publie_auto",
-    "preuve": "fort",
+    "statut": "a_confirmer",
+    "preuve": "moyen",
     "motifs": [
      "Source de niveau A consultée en intégralité",
-     "Aucune contradiction entre sources",
+     "Contradiction sur la surface entre le bulletin et la presse",
      "Date connue au jour"
     ]
    },
@@ -23006,6 +23064,10 @@
     {
      "date": "2026-12-25",
      "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    },
+    {
+     "date": "2026-12-25",
+     "evenement": "Relecture des sources : écart de surface relevé entre la promesse (686 m²) et l'acquisition (698 m²), fiche passée à confirmer"
     }
    ]
   }
@@ -23509,6 +23571,16 @@
    "a_confirmer": 2,
    "sources_consultees": 5,
    "resume": "Trois opérations ajoutées : l'achat par Tishman Speyer du 54 rue de Londres (8e) auprès de MEAG, à confirmer, puis, à partir de deux pistes, les acquisitions des SCPI Edmond de Rothschild Europa à Grigny (à confirmer) et NCap Régions à Montigny-lès-Cormeilles. La fiche de Perial Suites Value au 17 quai de Grenelle est désormais publiée grâce au communiqué de la société."
+  },
+  {
+   "date": "2026-12-25T07:25:43+01:00",
+   "type": "veille_automatique",
+   "statut": "ok",
+   "ajoutees": 0,
+   "mises_a_jour": 4,
+   "a_confirmer": 3,
+   "sources_consultees": 10,
+   "resume": "Relecture des sources des quatre fiches du jour. La fiche NCap Régions passe à confirmer : la presse donnait 686 m² au stade de la promesse, le bulletin de la SCPI 698 m² pour l'acquisition. Sur la fiche du 54 rue de Londres, le mandat acquéreur est décrit, le nom complet du cabinet De Pardieu Brocas Maffei est rétabli et une mention non attestée est retirée ; titres, dates et détails des sources sont précisés sur les autres fiches."
   }
  ]
 }
