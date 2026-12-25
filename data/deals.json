@@ -1,12 +1,12 @@
 {
  "meta": {
   "nom": "Paris Deal Monitor",
-  "version": 33,
+  "version": 34,
   "schema": 1,
-  "derniere_mise_a_jour": "2026-12-23T07:17:01+01:00",
+  "derniere_mise_a_jour": "2026-12-25T07:17:54+01:00",
   "perimetre": "Transactions publiques à Paris, La Défense et en Île-de-France, depuis janvier 2024",
   "rythme_veille": "Lundi, mercredi et vendredi, vers 7 h 15 (heure de Paris)",
-  "prochain_id": 129
+  "prochain_id": 132
  },
  "transactions": [
   {
@@ -21273,22 +21273,41 @@
      "nom": "Perial Suites Value",
      "type": "FPCI",
      "gestionnaire": "Perial Asset Management",
-     "statut": "presse",
+     "statut": "communique",
      "sources": [
       "S1",
       "S2",
-      "S3"
+      "S3",
+      "S4"
      ]
     }
    ],
    "vendeurs": [],
-   "conseils": [],
+   "conseils": [
+    {
+     "nom": "Nova Notaires",
+     "cote": "acquereur",
+     "role": "Notaires",
+     "sources": [
+      "S4"
+     ]
+    },
+    {
+     "nom": "Hébert Notaires",
+     "cote": "non_precise",
+     "role": "Conseil du prêteur",
+     "sources": [
+      "S4"
+     ]
+    }
+   ],
    "financement": [
     {
      "nom": "Socfim",
      "role": "Financement",
      "sources": [
-      "S1"
+      "S1",
+      "S4"
      ]
     }
    ],
@@ -21305,11 +21324,12 @@
     },
     "surface": {
      "valeur": 529,
-     "statut": "presse",
+     "statut": "communique",
      "sources": [
       "S1",
       "S2",
-      "S3"
+      "S3",
+      "S4"
      ],
      "qualificatif": "exact",
      "unite": "m²",
@@ -21319,19 +21339,21 @@
    "faits": [
     {
      "libelle": "Projet",
-     "valeur": "Transformation en trois unités totalisant 22 suites hôtelières, après environ huit mois de travaux ; ouverture prévue au troisième trimestre 2027 (en août 2027 selon S3)",
-     "statut": "presse",
+     "valeur": "Transformation en trois unités totalisant 22 suites hôtelières, pour une capacité de 45 personnes, après environ huit mois de travaux ; ouverture prévue au troisième trimestre 2027 (en août 2027 selon S3)",
+     "statut": "communique",
      "sources": [
       "S1",
-      "S3"
+      "S3",
+      "S4"
      ]
     },
     {
      "libelle": "État des lots",
      "valeur": "Plateaux vendus vides de leurs aménagements",
-     "statut": "presse",
+     "statut": "communique",
      "sources": [
-      "S1"
+      "S1",
+      "S4"
      ]
     },
     {
@@ -21342,19 +21364,29 @@
       "S1",
       "S2"
      ]
+    },
+    {
+     "libelle": "Calendrier",
+     "valeur": "Huit mois de travaux, douze mois d'exploitation par un opérateur hôtelier spécialisé, puis cession en bloc des murs et du fonds de commerce",
+     "statut": "communique",
+     "sources": [
+      "S4"
+     ]
     }
    ],
    "strategie": {
-    "confirmee": null,
-    "niveau": null,
-    "citation": null,
-    "sources": [],
-    "hypothese": "value_add",
+    "confirmee": "value_add",
+    "niveau": "vehicule",
+    "citation": "« FPCI « Value-add » de PERIAL Asset Management spécialisé dans les suites hôtelières haut de gamme à Paris »",
+    "sources": [
+     "S4"
+    ],
+    "hypothese": null,
     "indices": [
      "Bureaux acquis pour être transformés en suites hôtelières",
      "Stratégie du fonds décrite en quatre étapes : acheter, transformer, exploiter puis vendre"
     ],
-    "commentaire": "Aucune catégorie nommée par les sources : « Value-Add » est une hypothèse d'analyste, cohérente avec la stratégie de création de valeur décrite pour le fonds."
+    "commentaire": "Stratégie confirmée au niveau du véhicule : le communiqué présente Perial Suites Value comme un FPCI « Value-add »."
    },
    "sources": [
     {
@@ -21387,28 +21419,42 @@
      "nature": "presse",
      "acces": "integral",
      "note": "Article sur le lancement du fonds : l'opération du quai de Grenelle y est présentée comme signée sous promesse."
+    },
+    {
+     "id": "S4",
+     "editeur": "Le Journal des Palaces — communiqué de Perial Asset Management",
+     "titre": "Perial Suites Value réalise sa première acquisition à deux pas de la Tour Eiffel",
+     "url": "https://www.journaldespalaces.com/communique-80510-france-rachats-groupes-ou-hotels-perial-suites-value-realise-sa-premiere-acquisition-a-deux-pas-de-la-tour-eiffel.html",
+     "date": "2026-12-21",
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral"
     }
    ],
    "contradictions": [],
    "notes": [
     "Le vendeur, le prix et le montant du prêt ne sont pas publiés.",
-    "Aucun communiqué de Perial Asset Management n'a été trouvé : l'opération repose sur la presse spécialisée."
+    "Le communiqué de Perial Asset Management, reproduit par le Journal des Palaces le 21 décembre 2026, confirme l'acquisition ; il ne publie ni le vendeur ni le prix."
    ],
    "publication": {
-    "statut": "a_confirmer",
-    "preuve": "moyen",
+    "statut": "publie_auto",
+    "preuve": "fort",
     "motifs": [
-     "Aucune source de niveau A",
-     "Plusieurs sources de presse lues en intégralité",
-     "Opération non confirmée par un communiqué des parties"
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
     ]
    },
    "ajoute_le": "2026-12-21",
-   "verifie_le": "2026-12-21",
+   "verifie_le": "2026-12-25",
    "historique": [
     {
      "date": "2026-12-21",
      "evenement": "Fiche créée par la veille"
+    },
+    {
+     "date": "2026-12-25",
+     "evenement": "Communiqué de Perial Asset Management ajouté (repris par le Journal des Palaces le 21 décembre 2026) : acquéreur confirmé, stratégie Value-Add confirmée, fiche publiée"
     }
    ]
   },
@@ -22357,6 +22403,611 @@
      "evenement": "Fiche créée par la veille (rattrapage de la base)"
     }
    ]
+  },
+  {
+   "id": "pdm-129",
+   "titre": "Tishman Speyer acquiert auprès de MEAG l'immeuble de bureaux du 54 rue de Londres (8e), loué à IWG (Spaces)",
+   "resume": "Tishman Speyer a acquis auprès de MEAG, filiale d'investissement de Munich Re, l'immeuble de bureaux du 54 rue de Londres, dans le 8e arrondissement, selon la presse du 5 décembre 2025. Rénové en 2018, l'immeuble de six étages et de 4 622 m² est entièrement loué au groupe IWG sous l'enseigne Spaces. MEAG le détenait depuis plus de vingt ans ; le prix n'a pas été publié.",
+   "date": {
+    "valeur": "2025-12-05",
+    "precision": "jour",
+    "nature": "annonce"
+   },
+   "date_publication": "2025-12-05",
+   "statut_operation": "realisee",
+   "modalites": [],
+   "classe": "bureaux",
+   "sous_type": "Immeuble de bureaux",
+   "actif": {
+    "nom": "54 Londres",
+    "adresse": "54 rue de Londres",
+    "commune": "Paris",
+    "arrondissements": [
+     8
+    ],
+    "zone": "paris_qca",
+    "note": null
+   },
+   "acquereurs": [
+    {
+     "nom": "Tishman Speyer",
+     "type": "Investisseur",
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "vendeurs": [
+    {
+     "nom": "MEAG",
+     "type": "Société de gestion",
+     "precision": "Filiale d'investissement de Munich Re",
+     "statut": "presse",
+     "sources": [
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "conseils": [
+    {
+     "nom": "JLL",
+     "cote": "vendeur",
+     "role": "Conseil",
+     "sources": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "nom": "C&C Notaires",
+     "cote": "acquereur",
+     "role": "Notaires",
+     "sources": [
+      "S2"
+     ]
+    },
+    {
+     "nom": "De Pardieu",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S2"
+     ]
+    },
+    {
+     "nom": "Gleeds",
+     "cote": "acquereur",
+     "role": null,
+     "sources": [
+      "S2"
+     ]
+    },
+    {
+     "nom": "Cheuvreux",
+     "cote": "vendeur",
+     "role": null,
+     "sources": [
+      "S2"
+     ]
+    },
+    {
+     "nom": "LPA Law",
+     "cote": "vendeur",
+     "role": null,
+     "sources": [
+      "S2"
+     ]
+    }
+   ],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": null,
+     "statut": "nc",
+     "sources": [],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix non communiqué."
+    },
+    "surface": {
+     "valeur": 4622,
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "qualificatif": "exact",
+     "unite": "m²"
+    },
+    "occupation": {
+     "valeur": 100,
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "qualificatif": "exact",
+     "unite": "%"
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Locataire",
+     "valeur": "IWG, sous l'enseigne Spaces, sur la totalité de l'immeuble",
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "libelle": "Immeuble",
+     "valeur": "Six étages, entièrement rénové en 2018, avec cours paysagées et terrasses",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Historique",
+     "valeur": "Détenu par MEAG depuis plus de vingt ans ; mis en vente en mars 2025 avec un mandat exclusif confié à JLL",
+     "statut": "presse",
+     "sources": [
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Le dossier de vente était présenté avec un profil core/core+ (S3) ; le véhicule acquéreur et sa stratégie ne sont pas précisés."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "IREI Newsline — communiqué de Tishman Speyer",
+     "titre": "Tishman Speyer acquires prime property in Paris",
+     "url": "https://irei.com/?p=667035",
+     "date": "2025-12-09",
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "extrait",
+     "note": "Article réservé aux abonnés : seul le début du communiqué a été lu."
+    },
+    {
+     "id": "S2",
+     "editeur": "Cash. (cash-online.de)",
+     "titre": "Meag verkauft Pariser Bürohaus 54 Rue de Londres an Tishman Speyer",
+     "url": "https://www.cash-online.de/a/meag-verkauft-pariser-buerohaus-54-rue-de-londres-an-tishman-speyer-707667/",
+     "date": "2025-12-05",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral",
+     "note": "Article en allemand."
+    },
+    {
+     "id": "S3",
+     "editeur": "CoStar (Business Immo)",
+     "titre": "Paris 8e : JLL reçoit un mandat exclusif pour la vente du 54 Londres",
+     "url": "https://www.costar.com/article/620960845/paris-8e-jll-recoit-un-mandat-exclusif-pour-la-vente-du-54-londres",
+     "date": "2025-03-18",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "extrait",
+     "note": "Article payant : seuls le titre et le chapô ont été consultés."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "Le prix et le véhicule acquéreur ne sont pas publiés.",
+    "Le communiqué de Tishman Speyer n'a été lu qu'en partie, l'article qui le reproduit étant réservé aux abonnés."
+   ],
+   "publication": {
+    "statut": "a_confirmer",
+    "preuve": "moyen",
+    "motifs": [
+     "Source de niveau A lue seulement par extrait",
+     "Une source de presse lue en intégralité",
+     "Aucune contradiction entre sources"
+    ]
+   },
+   "ajoute_le": "2026-12-25",
+   "verifie_le": "2026-12-25",
+   "historique": [
+    {
+     "date": "2026-12-25",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
+  },
+  {
+   "id": "pdm-130",
+   "titre": "La SCPI Edmond de Rothschild Europa acquiert en cession-bail un bâtiment d'activités de 1 662 m² à Grigny (91), loué à Polypal France",
+   "resume": "Edmond de Rothschild REIM a acquis le 26 mars 2026, pour la SCPI Edmond de Rothschild Europa, un bâtiment d'activités de 1 662 m² à Grigny, dans l'Essonne. L'opération est une cession-bail : l'occupant, Polypal France, a signé un bail ferme de quinze ans pour un loyer annuel de 252 000 € HT. Le bulletin de la SCPI indique un prix de 2,9 M€ acte en main, quand la presse cite 2,7 M€ sans préciser la base.",
+   "date": {
+    "valeur": "2026-03-26",
+    "precision": "jour",
+    "nature": "realisation"
+   },
+   "statut_operation": "realisee",
+   "modalites": [
+    "Cession-bail"
+   ],
+   "classe": "activites",
+   "sous_type": "Bâtiment d'activités (logistique)",
+   "actif": {
+    "nom": "Bâtiment d'activités de Grigny",
+    "adresse": null,
+    "commune": "Grigny (91)",
+    "arrondissements": [],
+    "zone": "idf",
+    "note": "Adresse non communiquée."
+   },
+   "acquereurs": [
+    {
+     "nom": "SCPI Edmond de Rothschild Europa",
+     "type": "SCPI",
+     "gestionnaire": "Edmond de Rothschild REIM",
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "vendeurs": [],
+   "conseils": [],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": 2900000,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "environ",
+     "unite": "EUR",
+     "base": "DI",
+     "note": "Prix d'acquisition acte en main indiqué par le bulletin ; la presse cite 2,7 M€ (voir les contradictions)."
+    },
+    "prix_m2": {
+     "valeur": 1745,
+     "statut": "calcule",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "environ",
+     "unite": "€/m²",
+     "base": "DI",
+     "note": "2 900 000 € acte en main / 1 662 m² ≈ 1 745 €/m²."
+    },
+    "surface": {
+     "valeur": 1662,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "m²"
+    },
+    "loyer": {
+     "valeur": 252000,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "environ",
+     "unite": "EUR/an",
+     "note": "Loyer annuel hors taxes."
+    },
+    "duree_baux": {
+     "valeur": 15,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "ans",
+     "libelle": "Bail ferme"
+    },
+    "occupation": {
+     "valeur": 100,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "%"
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Locataire",
+     "valeur": "Polypal France, bail ferme de 15 ans signé dans le cadre d'une cession-bail",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Contexte",
+     "valeur": "Retour de la SCPI sur le marché français, qui ne représentait alors que 7 % de son patrimoine",
+     "statut": "presse",
+     "sources": [
+      "S2"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": "core",
+    "indices": [
+     "Bail ferme de 15 ans signé dans le cadre d'une cession-bail",
+     "Actif loué à 100 % à un seul locataire"
+    ],
+    "commentaire": "Aucune catégorie nommée par les sources : « Core » est une hypothèse d'analyste."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "Edmond de Rothschild REIM — bulletin trimestriel de la SCPI Edmond de Rothschild Europa (copie publiée par Fortuny Conseil)",
+     "titre": "Bulletin d'information du 1er trimestre 2026",
+     "url": "https://access.fortunyconseil.fr/api/v1/SCPI/files/bulletintrimestrielt12026_f80a878049f911f1975281f5c073fb98.pdf",
+     "date": null,
+     "niveau": "A",
+     "nature": "document_financier",
+     "acces": "integral",
+     "note": "Bulletin du 1er trimestre 2026 (situation au 31 mars 2026), valable du 1er avril au 30 juin 2026."
+    },
+    {
+     "id": "S2",
+     "editeur": "France SCPI",
+     "titre": "La SCPI EdR Europa acquiert un actif à Grigny",
+     "url": "https://francescpi.com/scpi/actualites-scpi/la-scpi-edr-europa-acquiert-un-actif-a-grigny-2026",
+     "date": null,
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "extrait"
+    },
+    {
+     "id": "S3",
+     "editeur": "MeilleureSCPI",
+     "titre": "Une nouvelle acquisition stratégique pour la SCPI Edmond de Rothschild EUROPA",
+     "url": "https://www.meilleurescpi.com/actualites/une-nouvelle-acquisition-strategique-pour-la-scpi-edmond-de-rothschild-europa/",
+     "date": "2026-04-03",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "extrait"
+    }
+   ],
+   "contradictions": [
+    {
+     "champ": "montant",
+     "libelle": "Prix d'acquisition",
+     "valeurs": [
+      {
+       "valeur": "2,9 M€ acte en main",
+       "sources": [
+        "S1"
+       ]
+      },
+      {
+       "valeur": "2,7 M€, base non précisée",
+       "sources": [
+        "S2",
+        "S3"
+       ]
+      }
+     ],
+     "note": "L'écart peut tenir à la base retenue (droits inclus ou non), que la presse ne précise pas."
+    }
+   ],
+   "notes": [
+    "Le vendeur n'est pas nommé ; le bulletin présente l'opération comme une cession-bail.",
+    "La presse arrondit la surface à près de 1 600 m²."
+   ],
+   "publication": {
+    "statut": "a_confirmer",
+    "preuve": "moyen",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Contradiction sur le prix entre le bulletin et la presse",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-25",
+   "verifie_le": "2026-12-25",
+   "historique": [
+    {
+     "date": "2026-12-25",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
+  },
+  {
+   "id": "pdm-131",
+   "titre": "La SCPI NCap Régions acquiert un commerce de 698 m² loué à Roche Bobois à Montigny-lès-Cormeilles (95)",
+   "resume": "Norma Capital a acquis le 2 juin 2026, pour la SCPI NCap Régions, un local commercial de 698 m² situé dans la zone commerciale de la Patte d'Oie d'Herblay, à Montigny-lès-Cormeilles, dans le Val-d'Oise. L'actif est loué à l'enseigne d'ameublement Roche Bobois. Le prix s'élève à 1,7 M€ acte en main selon le bulletin trimestriel de la SCPI ; une promesse avait été signée le 5 mars 2026.",
+   "date": {
+    "valeur": "2026-06-02",
+    "precision": "jour",
+    "nature": "realisation"
+   },
+   "statut_operation": "realisee",
+   "modalites": [
+    "Promesse signée le 5 mars 2026, acquisition réalisée le 2 juin 2026"
+   ],
+   "classe": "commerces",
+   "sous_type": "Commerce (ameublement)",
+   "actif": {
+    "nom": "Commerce de la Patte d'Oie d'Herblay",
+    "adresse": null,
+    "commune": "Montigny-lès-Cormeilles (95)",
+    "arrondissements": [],
+    "zone": "idf",
+    "note": "Zone commerciale de la Patte d'Oie d'Herblay ; adresse non communiquée."
+   },
+   "acquereurs": [
+    {
+     "nom": "SCPI NCap Régions",
+     "type": "SCPI",
+     "gestionnaire": "Norma Capital",
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "vendeurs": [],
+   "conseils": [],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": 1700000,
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "qualificatif": "environ",
+     "unite": "EUR",
+     "base": "DI",
+     "note": "Prix d'acquisition acte en main."
+    },
+    "prix_m2": {
+     "valeur": 2436,
+     "statut": "calcule",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "environ",
+     "unite": "€/m²",
+     "base": "DI",
+     "note": "1 700 000 € acte en main / 698 m² ≈ 2 436 €/m²."
+    },
+    "surface": {
+     "valeur": 698,
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "qualificatif": "exact",
+     "unite": "m²"
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Locataire",
+     "valeur": "Roche Bobois",
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "libelle": "Promesse",
+     "valeur": "Promesse d'acquisition signée le 5 mars 2026",
+     "statut": "presse",
+     "sources": [
+      "S4"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Aucune catégorie de stratégie nommée par les sources."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "Norma Capital — bulletin trimestriel de la SCPI NCap Régions (copie publiée par Primaliance)",
+     "titre": "Bulletin trimestriel d'information du 2e trimestre 2026 (n° 45)",
+     "url": "https://www.primaliance.com/sites/default/files/products/1702/NCAP_REGIONS-Bulletin_trimestriel-2026-2T.pdf",
+     "date": null,
+     "niveau": "A",
+     "nature": "document_financier",
+     "acces": "integral",
+     "note": "Bulletin du 2e trimestre 2026, valable du 1er juillet au 30 septembre 2026."
+    },
+    {
+     "id": "S2",
+     "editeur": "La Centrale des SCPI",
+     "titre": "SCPI NCap Régions : fiche et actualité",
+     "url": "https://www.centraledesscpi.com/article/avis-sur-scpi-vendome-regions",
+     "date": null,
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "extrait"
+    },
+    {
+     "id": "S3",
+     "editeur": "France SCPI",
+     "titre": "La SCPI NCap Régions fait son shopping au Val-d'Oise",
+     "url": "https://francescpi.com/scpi/actualites-scpi/la-scpi-ncap-regions-fait-son-shopping-au-val-doise-2026",
+     "date": null,
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "extrait"
+    },
+    {
+     "id": "S4",
+     "editeur": "France SCPI",
+     "titre": "Près de 30 M€ investis en France pour NCap Régions",
+     "url": "https://francescpi.com/scpi/actualites-scpi/ncap-regions-bulletin-1er-trimestre-2026",
+     "date": null,
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "extrait",
+     "note": "Synthèse du bulletin du 1er trimestre 2026."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "Le vendeur n'est pas nommé."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-25",
+   "verifie_le": "2026-12-25",
+   "historique": [
+    {
+     "date": "2026-12-25",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
   }
  ],
  "contexte": {
@@ -22848,6 +23499,16 @@
    "a_confirmer": 0,
    "sources_consultees": 13,
    "resume": "Deux opérations ajoutées : la cession par EXTENDAM et Valotel du Mercure Paris Alésia (14e), annoncée le 22 décembre, et, en rattrapage, l'achat par la SCI Territoires Avenir d'un immeuble résidentiel rue Jean-Richepin (16e) en mars 2024. Deux pistes anciennes sont écartées car antérieures à 2024."
+  },
+  {
+   "date": "2026-12-25T07:17:54+01:00",
+   "type": "veille_automatique",
+   "statut": "ok",
+   "ajoutees": 3,
+   "mises_a_jour": 1,
+   "a_confirmer": 2,
+   "sources_consultees": 5,
+   "resume": "Trois opérations ajoutées : l'achat par Tishman Speyer du 54 rue de Londres (8e) auprès de MEAG, à confirmer, puis, à partir de deux pistes, les acquisitions des SCPI Edmond de Rothschild Europa à Grigny (à confirmer) et NCap Régions à Montigny-lès-Cormeilles. La fiche de Perial Suites Value au 17 quai de Grenelle est désormais publiée grâce au communiqué de la société."
   }
  ]
 }
