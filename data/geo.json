@@ -4,7 +4,7 @@
   "url": "https://geoservices.ign.fr/documentation/services/services-geoplateforme/geocodage",
   "licence": "Licence Ouverte 2.0"
  },
- "maj": "2026-12-23T06:17:54+00:00",
+ "maj": "2026-12-25T06:18:59+00:00",
  "methode": 2,
  "note": "Seules les fiches dont l'adresse est publiée par une source sont géolocalisées ; la première adresse citée est retenue, et seulement si la voie, le numéro et l'arrondissement trouvés correspondent.",
  "fiches": {
@@ -845,6 +845,16 @@
    "precision": "street",
    "score": 0.972,
    "code_insee": "75116"
+  },
+  "pdm-129": {
+   "requete": "54 rue de Londres 75008 Paris",
+   "trouve": true,
+   "lat": 48.878478,
+   "lon": 2.325261,
+   "libelle": "54 Rue de Londres 75008 Paris",
+   "precision": "housenumber",
+   "score": 0.966,
+   "code_insee": "75108"
   }
  }
 }
