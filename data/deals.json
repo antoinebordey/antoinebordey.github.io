@@ -1,12 +1,12 @@
 {
  "meta": {
   "nom": "Paris Deal Monitor",
-  "version": 35,
+  "version": 36,
   "schema": 1,
-  "derniere_mise_a_jour": "2026-12-25T07:25:43+01:00",
+  "derniere_mise_a_jour": "2026-12-28T07:14:42+01:00",
   "perimetre": "Transactions publiques à Paris, La Défense et en Île-de-France, depuis janvier 2024",
   "rythme_veille": "Lundi, mercredi et vendredi, vers 7 h 15 (heure de Paris)",
-  "prochain_id": 132
+  "prochain_id": 135
  },
  "transactions": [
   {
@@ -23070,6 +23070,447 @@
      "evenement": "Relecture des sources : écart de surface relevé entre la promesse (686 m²) et l'acquisition (698 m²), fiche passée à confirmer"
     }
    ]
+  },
+  {
+   "id": "pdm-132",
+   "titre": "INEA cède le parc d'activités Innovespace de Lieusaint (77), 17 525 m², pour 23 M€",
+   "resume": "La foncière INEA a annoncé le 18 décembre 2026 la cession, par sa filiale Flex Park, du parc d'activités Innovespace à Lieusaint, en Seine-et-Marne. L'ensemble de 17 525 m² a été vendu 23 M€ ; c'est la dernière cession du programme d'arbitrages 2026 de la foncière, réalisé selon elle à la valeur d'expertise. L'acquéreur n'est pas nommé.",
+   "date": {
+    "valeur": "2026-12-18",
+    "precision": "jour",
+    "nature": "annonce"
+   },
+   "statut_operation": "realisee",
+   "modalites": [],
+   "classe": "activites",
+   "sous_type": "Parc d'activités",
+   "actif": {
+    "nom": "Innovespace Lieusaint",
+    "adresse": null,
+    "commune": "Lieusaint (77)",
+    "arrondissements": [],
+    "zone": "idf",
+    "note": "Adresse non communiquée."
+   },
+   "acquereurs": [],
+   "vendeurs": [
+    {
+     "nom": "INEA",
+     "type": "Foncière cotée",
+     "precision": "Vente réalisée par sa filiale Flex Park",
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "conseils": [],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": 23000000,
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "qualificatif": "environ",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix annoncé par le vendeur ; la base (droits inclus ou hors droits) n'est pas précisée."
+    },
+    "prix_m2": {
+     "valeur": 1312,
+     "statut": "calcule",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "environ",
+     "unite": "€/m²",
+     "base": "NC",
+     "note": "23 000 000 € / 17 525 m² ≈ 1 312 €/m² (base du prix non précisée)."
+    },
+    "surface": {
+     "valeur": 17525,
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "qualificatif": "exact",
+     "unite": "m²"
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Contexte",
+     "valeur": "Dernière cession du programme d'arbitrages 2026 d'INEA, qui atteint 43 M€ de cessions réalisées ou sécurisées sur l'année, toutes à la valeur d'expertise selon la foncière",
+     "statut": "communique",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Arbitrage d'une foncière cotée ; l'acquéreur et sa stratégie ne sont pas connus."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "INEA — communiqué diffusé par GlobeNewswire",
+     "titre": "INEA boucle avec succès son programme d'arbitrages 2026 avec la cession du parc d'activités Innovespace Lieusaint",
+     "url": "https://www.globenewswire.com/news-release/2026/12/18/3424600/0/fr/inea-boucle-avec-succ%C3%A8s-son-programme-d-arbitrages-2026-avec-la-cession-du-parc-d-activit%C3%A9s-innovespace-lieusaint.html",
+     "date": "2026-12-18",
+     "niveau": "A",
+     "nature": "communique_partie",
+     "acces": "integral"
+    },
+    {
+     "id": "S2",
+     "editeur": "Option Finance — info financière en continu (Zonebourse)",
+     "titre": "INEA atteint son objectif d'arbitrages pour 2026 avec une dernière cession",
+     "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-21-inea-atteint-son-objectif-darbitrages-pour-2026-avec-une-derniere-cession.html",
+     "date": "2026-12-21",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "extrait"
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "L'acquéreur n'est pas nommé.",
+    "La date exacte de la signature n'est pas précisée : la fiche retient la date du communiqué."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-28",
+   "verifie_le": "2026-12-28",
+   "historique": [
+    {
+     "date": "2026-12-28",
+     "evenement": "Fiche créée par la veille"
+    }
+   ]
+  },
+  {
+   "id": "pdm-133",
+   "titre": "La SCPI Immorente rachète les 20 % qui lui manquaient dans un immeuble de bureaux loué à Socotec à Guyancourt (78) et en devient seule propriétaire",
+   "resume": "Le 22 septembre 2026, la SCPI Immorente, gérée par Sofidy, a racheté la part de 20 % qu'elle ne détenait pas dans un immeuble de bureaux de la place des Frères-Montgolfier, à Guyancourt (Yvelines), dont elle devient seule propriétaire. L'immeuble est entièrement loué à Socotec, avec une durée ferme résiduelle de 7,5 ans. Le bulletin de la SCPI indique 2,97 M€ frais inclus et 1 478 m², « en quote-part » de la SCPI, pour un rendement de 7,9 % ; le vendeur n'est pas nommé.",
+   "date": {
+    "valeur": "2026-09-22",
+    "precision": "jour",
+    "nature": "realisation"
+   },
+   "statut_operation": "realisee",
+   "modalites": [
+    "Acquisition de la quote-part restante de 20 % (regroupement de la pleine propriété)"
+   ],
+   "classe": "bureaux",
+   "sous_type": "Immeuble de bureaux",
+   "actif": {
+    "nom": "Immeuble de la place des Frères-Montgolfier",
+    "adresse": "place des Frères-Montgolfier",
+    "commune": "Guyancourt (78)",
+    "arrondissements": [],
+    "zone": "idf",
+    "note": "Numéro non communiqué."
+   },
+   "acquereurs": [
+    {
+     "nom": "Immorente",
+     "type": "SCPI",
+     "gestionnaire": "Sofidy",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "vendeurs": [],
+   "conseils": [],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": 2968982,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "DI",
+     "note": "Montant frais inclus, donné « en quote-part » de la SCPI ; le bulletin cite aussi un montant total de 3,0 M€ sans préciser s'il porte sur les seuls 20 % acquis."
+    },
+    "surface": {
+     "valeur": 1478,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "m²",
+     "note": "Surface donnée « en quote-part » de la SCPI ; la surface totale de l'immeuble n'est pas indiquée."
+    },
+    "quote_part": {
+     "valeur": 20,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "%",
+     "libelle": "Quote-part acquise",
+     "note": "La SCPI détenait déjà 80 % de l'immeuble."
+    },
+    "rendement": {
+     "valeur": 7.9,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "%",
+     "libelle": "Rendement",
+     "note": "Taux de rendement indiqué par le bulletin pour cette opération."
+    },
+    "occupation": {
+     "valeur": 100,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "%"
+    },
+    "duree_baux": {
+     "valeur": 7.5,
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ],
+     "qualificatif": "exact",
+     "unite": "ans",
+     "libelle": "Durée ferme résiduelle du bail"
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Locataire",
+     "valeur": "Socotec, sur la totalité de l'immeuble ; durée ferme résiduelle de 7,5 ans",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    },
+    {
+     "libelle": "Opération",
+     "valeur": "Regroupement de la pleine propriété : la SCPI, qui détenait 80 % de l'actif, en devient propriétaire unique",
+     "statut": "communique",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": null,
+    "indices": [],
+    "commentaire": "Renforcement d'une participation existante par une SCPI de rendement ; aucune stratégie nommée par la source."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "Sofidy — bulletin trimestriel de la SCPI Immorente (copie publiée par France SCPI)",
+     "titre": "Bulletin trimestriel d'information n° 151 – 3e trimestre 2026",
+     "url": "https://francescpi.com/scpi-de-rendement/immorente/bi/immorente-bulletin-2026-t3.pdf",
+     "date": null,
+     "niveau": "A",
+     "nature": "document_financier",
+     "acces": "integral",
+     "note": "Bulletin du 3e trimestre 2026, valable du 1er octobre au 31 décembre 2026."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "Le vendeur de la quote-part de 20 % n'est pas nommé.",
+    "Le bulletin donne le prix et la surface « en quote-part » de la SCPI sans préciser s'ils portent sur les seuls 20 % acquis ; la surface totale de l'immeuble n'est pas indiquée."
+   ],
+   "publication": {
+    "statut": "publie_auto",
+    "preuve": "fort",
+    "motifs": [
+     "Source de niveau A consultée en intégralité",
+     "Aucune contradiction entre sources",
+     "Date connue au jour"
+    ]
+   },
+   "ajoute_le": "2026-12-28",
+   "verifie_le": "2026-12-28",
+   "historique": [
+    {
+     "date": "2026-12-28",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
+  },
+  {
+   "id": "pdm-134",
+   "titre": "EXTENDAM acquiert les murs et le fonds de l'hôtel Vice Versa, 4★ de 37 chambres dans le 15e, pour le repositionner",
+   "resume": "EXTENDAM, investisseur en capital-investissement hôtelier, a annoncé début octobre 2025 l'acquisition des murs et du fonds de commerce de l'hôtel Vice Versa, un 4 étoiles indépendant de 37 chambres situé rue de la Croix-Nivert, dans le 15e arrondissement, près du parc des expositions de la porte de Versailles. L'hôtel doit être rénové et repositionné en boutique-hôtel haut de gamme. Le vendeur et le prix ne sont pas publiés.",
+   "date": {
+    "valeur": "2025-10-08",
+    "precision": "jour",
+    "nature": "annonce"
+   },
+   "statut_operation": "realisee",
+   "modalites": [
+    "Acquisition des murs et du fonds de commerce"
+   ],
+   "classe": "hotellerie",
+   "sous_type": "Hôtel 4★ (37 chambres)",
+   "actif": {
+    "nom": "Hôtel Vice Versa",
+    "adresse": "213 rue de la Croix-Nivert",
+    "commune": "Paris",
+    "arrondissements": [
+     15
+    ],
+    "zone": "paris",
+    "note": "Adresse indiquée par CoStar (S2) ; près du parc des expositions de la porte de Versailles."
+   },
+   "acquereurs": [
+    {
+     "nom": "EXTENDAM",
+     "type": "Société de gestion",
+     "precision": "Capital-investissement dédié à l'hôtellerie",
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "vendeurs": [],
+   "conseils": [],
+   "financement": [],
+   "autres_intervenants": [],
+   "chiffres": {
+    "montant": {
+     "valeur": null,
+     "statut": "nc",
+     "sources": [],
+     "qualificatif": "exact",
+     "unite": "EUR",
+     "base": "NC",
+     "note": "Prix non communiqué."
+    },
+    "cles": {
+     "valeur": 37,
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "qualificatif": "exact",
+     "unite": "chambres"
+    }
+   },
+   "faits": [
+    {
+     "libelle": "Projet",
+     "valeur": "Rénovation et repositionnement en boutique-hôtel haut de gamme ; calendrier non précisé",
+     "statut": "presse",
+     "sources": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "libelle": "Hôtel",
+     "valeur": "Établissement indépendant ouvert en 2012",
+     "statut": "presse",
+     "sources": [
+      "S1"
+     ]
+    }
+   ],
+   "strategie": {
+    "confirmee": null,
+    "niveau": null,
+    "citation": null,
+    "sources": [],
+    "hypothese": "value_add",
+    "indices": [
+     "Rénovation et repositionnement en boutique-hôtel haut de gamme annoncés",
+     "Potentiel de revalorisation de l'hôtel mis en avant par l'acquéreur"
+    ],
+    "commentaire": "Aucune catégorie nommée par les sources : « Value-Add » est une hypothèse d'analyste."
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "editeur": "Hospitality ON",
+     "titre": "EXTENDAM renforce son portefeuille parisien avec l'acquisition de l'hôtel Vice Versa",
+     "url": "https://hospitality-on.com/fr/fusionacquisition/extendam-renforce-son-portefeuille-parisien-avec-lacquisition-de-lhotel-vice",
+     "date": "2025-10-09",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "integral"
+    },
+    {
+     "id": "S2",
+     "editeur": "CoStar (Business Immo)",
+     "titre": "Paris 15th: Extendam signs the 4-star Vice Versa hotel",
+     "url": "https://www.costar.com/article/1706981989/paris-15th-extendam-signs-the-4-star-vice-versa-hotel",
+     "date": "2025-10-08",
+     "niveau": "B",
+     "nature": "presse",
+     "acces": "extrait",
+     "note": "Article payant : seuls le titre et le chapô ont été consultés, dans la version anglaise."
+    }
+   ],
+   "contradictions": [],
+   "notes": [
+    "Le vendeur et le prix ne sont pas publiés.",
+    "La presse évoque une annonce d'EXTENDAM, dont le communiqué n'a pas été retrouvé."
+   ],
+   "publication": {
+    "statut": "a_confirmer",
+    "preuve": "moyen",
+    "motifs": [
+     "Aucune source de niveau A",
+     "Deux sources de presse concordantes, dont une lue en intégralité",
+     "Communiqué d'EXTENDAM non retrouvé"
+    ]
+   },
+   "ajoute_le": "2026-12-28",
+   "verifie_le": "2026-12-28",
+   "historique": [
+    {
+     "date": "2026-12-28",
+     "evenement": "Fiche créée par la veille (rattrapage de la base)"
+    }
+   ]
   }
  ],
  "contexte": {
@@ -23581,6 +24022,16 @@
    "a_confirmer": 3,
    "sources_consultees": 10,
    "resume": "Relecture des sources des quatre fiches du jour. La fiche NCap Régions passe à confirmer : la presse donnait 686 m² au stade de la promesse, le bulletin de la SCPI 698 m² pour l'acquisition. Sur la fiche du 54 rue de Londres, le mandat acquéreur est décrit, le nom complet du cabinet De Pardieu Brocas Maffei est rétabli et une mention non attestée est retirée ; titres, dates et détails des sources sont précisés sur les autres fiches."
+  },
+  {
+   "date": "2026-12-28T07:14:42+01:00",
+   "type": "veille_automatique",
+   "statut": "ok",
+   "ajoutees": 3,
+   "mises_a_jour": 0,
+   "a_confirmer": 1,
+   "sources_consultees": 5,
+   "resume": "Trois opérations ajoutées : la cession par INEA du parc d'activités Innovespace de Lieusaint (77) pour 23 M€ puis, à partir de deux pistes, le rachat par la SCPI Immorente des 20 % qui lui manquaient dans un immeuble loué à Socotec à Guyancourt (78) et l'acquisition par EXTENDAM de l'hôtel Vice Versa (15e), à confirmer. Les promesses suivies à Aubervilliers et à Sarcelles ne sont pas encore réalisées."
   }
  ]
 }
