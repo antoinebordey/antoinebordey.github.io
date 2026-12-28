@@ -4,7 +4,7 @@
   "url": "https://geoservices.ign.fr/documentation/services/services-geoplateforme/geocodage",
   "licence": "Licence Ouverte 2.0"
  },
- "maj": "2026-12-25T06:18:59+00:00",
+ "maj": "2026-12-28T06:16:01+00:00",
  "methode": 2,
  "note": "Seules les fiches dont l'adresse est publiée par une source sont géolocalisées ; la première adresse citée est retenue, et seulement si la voie, le numéro et l'arrondissement trouvés correspondent.",
  "fiches": {
@@ -855,6 +855,26 @@
    "precision": "housenumber",
    "score": 0.966,
    "code_insee": "75108"
+  },
+  "pdm-133": {
+   "requete": "place des Frères-Montgolfier Guyancourt",
+   "trouve": true,
+   "lat": 48.786678,
+   "lon": 2.052946,
+   "libelle": "Place des Frères Montgolfier 78280 Guyancourt",
+   "precision": "street",
+   "score": 0.957,
+   "code_insee": "78297"
+  },
+  "pdm-134": {
+   "requete": "213 rue de la Croix-Nivert 75015 Paris",
+   "trouve": true,
+   "lat": 48.836358,
+   "lon": 2.289716,
+   "libelle": "213 Rue de la Croix Nivert 75015 Paris",
+   "precision": "housenumber",
+   "score": 0.985,
+   "code_insee": "75115"
   }
  }
 }
