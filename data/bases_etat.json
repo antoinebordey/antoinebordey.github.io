@@ -2,8 +2,8 @@
  "modules": {
   "taux": {
    "statut": "ok",
-   "derniere_tentative": "2026-12-25T11:39:35+00:00",
-   "derniere_reussite": "2026-12-25T11:39:39+00:00",
+   "derniere_tentative": "2026-12-31T12:30:45+00:00",
+   "derniere_reussite": "2026-12-31T12:30:52+00:00",
    "resultat": {
     "points": 143,
     "dernier": {
@@ -270,6 +270,6 @@
    "erreur": null
   }
  },
- "maj": "2026-12-30T12:05:13+00:00",
+ "maj": "2026-12-31T12:30:52+00:00",
  "note": "État des mises à jour automatiques des bases publiques du site."
 }
